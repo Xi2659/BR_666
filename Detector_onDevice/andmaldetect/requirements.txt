@@ -1,0 +1,11 @@
+numpy==1.26.4
+torch==2.2.1
+torchdata==0.7.1
+pytorch-lightning==1.1.7
+androguard==3.4.0a1
+dgl
+pygtrie
+pyyaml
+psutil
+pandas
+pydantic

@@ -1,0 +1,102 @@
+{
+    "best_config_id": 124,
+    "config": {
+        "layer_config": {
+            "embeddings_folder": "${HOME}/snap/${PROJECT_DIR}/robust_copy/emd",
+            "checkpoint": true,
+            "batch_size": 16,
+            "shuffle": false,
+            "previous_layers_to_use": "1",
+            "concatenate_on_axis": 1,
+            "max_layers": 15,
+            "layers": 15,
+            "C": 10,
+            "A": 1,
+            "predictor": "pydgn.model.predictor.node_predictor.UnsupervisedProbabilisticNodeReadout",
+            "emission": "pydgn.model.distribution.emission.IsotropicGaussian",
+            "unibigram": false,
+            "aggregation": "mean",
+            "infer_with_posterior": false,
+            "epochs": 10,
+            "wrapper": "pydgn.training.engine.IncrementalTrainingEngine",
+            "loss": "pydgn.training.callback.loss.CGMMLoss",
+            "optimizer": "pydgn.training.callback.optimizer.CGMMOptimizer",
+            "scorer": {
+                "class_name": "pydgn.training.callback.score.MultiScore",
+                "args": {
+                    "main_scorer": "pydgn.training.callback.score.CGMMCompleteLikelihoodScore",
+                    "true_likelihood": "pydgn.training.callback.score.CGMMTrueLikelihoodScore"
+                }
+            },
+            "plotter": "pydgn.training.callback.plotter.Plotter",
+            "arbitrary_function_config": {
+                "shuffle": true,
+                "batch_size": 128,
+                "checkpoint": true,
+                "log_every": 1,
+                "num_dataloader_workers": 0,
+                "pin_memory": false,
+                "device": "cpu",
+                "epochs": 2000,
+                "hidden_units": 256,
+                "optimizer": {
+                    "class_name": "pydgn.training.callback.optimizer.Optimizer",
+                    "args": {
+                        "optimizer_class_name": "torch.optim.Adam",
+                        "lr": 0.01,
+                        "weight_decay": 1e-05
+                    }
+                },
+                "loss": "pydgn.training.callback.loss.MulticlassClassificationLoss",
+                "scorer": "pydgn.training.callback.score.MulticlassAccuracyScore",
+                "predictor": "pydgn.model.predictor.graph_predictor.SimpleMLPGraphPredictor",
+                "wrapper": "pydgn.training.engine.TrainingEngine",
+                "early_stopper": {
+                    "class_name": "pydgn.training.callback.early_stopping.PatienceEarlyStopper",
+                    "args": {
+                        "patience": 100,
+                        "monitor": "validation_Multiclass Accuracy",
+                        "mode": "max",
+                        "checkpoint": true
+                    }
+                },
+                "plotter": "pydgn.training.callback.plotter.Plotter"
+            }
+        },
+        "dataset": "CG",
+        "dataset_getter": "pydgn.data.provider.IncrementalDataProvider",
+        "dataset_class": "cnr_dataset.CNRMalwareDataset",
+        "data_root": "DATA_NOFEATS",
+        "model": "pydgn.model.dgn.cgmm.CGMM",
+        "device": "cpu",
+        "num_dataloader_workers": 1,
+        "pin_memory": true,
+        "experiment": "pydgn.experiment.cgmm_classifier_task.ClassifierCGMMTask",
+        "higher_results_are_better": true,
+        "log_every": 1,
+        "n_tasks": null,
+        "n_rehearsal_patterns_per_task": null
+    },
+    "folds": [
+        {
+            "training_Multiclass Accuracy": 73.78565979003906,
+            "validation_Multiclass Accuracy": 67.41767883300781,
+            "training_main_score": 73.78565979003906,
+            "validation_main_score": 67.41767883300781,
+            "training_score": 73.78565979003906,
+            "validation_score": 67.41767883300781
+        }
+    ],
+    "avg_training_score": 73.78565979003906,
+    "avg_validation_score": 67.41767883300781,
+    "std_training_score": 0.0,
+    "std_validation_score": 0.0,
+    "avg_training_Multiclass Accuracy": 73.78565979003906,
+    "std_training_Multiclass Accuracy": 0.0,
+    "avg_validation_Multiclass Accuracy": 67.41767883300781,
+    "std_validation_Multiclass Accuracy": 0.0,
+    "avg_training_main_score": 73.78565979003906,
+    "std_training_main_score": 0.0,
+    "avg_validation_main_score": 67.41767883300781,
+    "std_validation_main_score": 0.0
+}

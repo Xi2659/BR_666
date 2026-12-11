@@ -1,0 +1,10 @@
+{
+    "avg_training_Multiclass Accuracy": 71.22204971313477,
+    "std_training_Multiclass Accuracy": 0.0,
+    "avg_test_Multiclass Accuracy": 66.77066802978516,
+    "std_test_Multiclass Accuracy": 0.0,
+    "avg_training_main_score": 71.22204971313477,
+    "std_training_main_score": 0.0,
+    "avg_test_main_score": 66.77066802978516,
+    "std_test_main_score": 0.0
+}

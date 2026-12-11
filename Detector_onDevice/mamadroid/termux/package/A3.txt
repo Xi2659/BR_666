@@ -1,0 +1,109 @@
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	
+self-defined	self-defined	self-defined	android.app	
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	
+self-defined	self-defined	self-defined	self-defined	java.lang	self-defined	java.lang	java.lang	
+self-defined	self-defined	
+self-defined	self-defined	android.util	android.util	
+self-defined	java.lang	java.lang	
+self-defined	java.lang	
+self-defined	android.app	self-defined	
+self-defined	android.app	self-defined	
+self-defined	android.app	self-defined	
+self-defined	android.app	self-defined	
+self-defined	android.app	self-defined	
+self-defined	android.app	self-defined	
+self-defined	android.app	self-defined	
+self-defined	android.app	self-defined	
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	android.app	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	android.os	android.os	self-defined	self-defined	self-defined	java.util.concurrent	self-defined	self-defined	android.widget	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	self-defined	self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	
+self-defined	self-defined	
+self-defined	java.lang	
+self-defined	java.lang	
+self-defined	java.lang	
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	android.os	android.os	self-defined	android.app	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.util	self-defined	self-defined	
+self-defined	android.app	
+self-defined	self-defined	self-defined	
+self-defined	java.lang	
+self-defined	android.view	
+self-defined	java.lang	
+self-defined	java.lang	
+self-defined	java.lang	
+self-defined	self-defined	
+self-defined	android.telephony	
+self-defined	android.os	android.os	self-defined	android.os	
+self-defined	java.lang	
+self-defined	self-defined	
+self-defined	java.lang	
+self-defined	self-defined	java.lang	
+self-defined	self-defined	java.lang	java.lang	self-defined	java.lang	org.xmlpull.v1	java.lang	java.lang	java.io	java.io	java.io	self-defined	android.os	android.os	android.os	android.os	
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	android.os	android.os	
+self-defined	java.security	java.lang	java.lang	java.lang	java.io	java.io	java.io	java.io	java.io	
+self-defined	android.os	android.os	java.io	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.lang	java.io	java.io	java.io	java.util	
+self-defined	self-defined	android.view	
+self-defined	java.lang	
+self-defined	android.app	
+self-defined	self-defined	self-defined	
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	java.lang	self-defined	
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	java.lang	
+self-defined	self-defined	
+self-defined	android.os	android.os	
+self-defined	self-defined	
+self-defined	self-defined	self-defined	self-defined	
+self-defined	java.lang	
+self-defined	self-defined	self-defined	
+self-defined	self-defined	self-defined	self-defined	self-defined	
+self-defined	java.lang	
+self-defined	android.content	
+self-defined	self-defined	
+self-defined	self-defined	self-defined	
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	java.util.concurrent	java.util.concurrent	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	
+self-defined	java.lang	
+self-defined	java.lang	
+self-defined	self-defined	java.lang	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	
+self-defined	self-defined	self-defined	
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	
+self-defined	self-defined	self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	
+self-defined	java.lang	
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	
+self-defined	self-defined	self-defined	
+self-defined	self-defined	
+self-defined	java.lang	
+self-defined	self-defined	self-defined	self-defined	
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	self-defined	
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	
+self-defined	java.lang	
+self-defined	android.os	
+self-defined	self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	
+self-defined	java.lang	
+self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	self-defined	
+self-defined	java.lang	
+self-defined	self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	self-defined	self-defined	
+self-defined	self-defined	self-defined	
+self-defined	self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	self-defined	
+self-defined	java.lang	
+self-defined	self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	
+self-defined	self-defined	

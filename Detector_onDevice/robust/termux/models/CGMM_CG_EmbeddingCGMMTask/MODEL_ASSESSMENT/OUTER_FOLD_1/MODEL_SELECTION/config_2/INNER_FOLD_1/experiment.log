@@ -1,0 +1,1013 @@
+{
+    "outer_k": 0,
+    "inner_k": 0,
+    "exp_seed": 478163327,
+    "layer_config": {
+        "embeddings_folder": "/home/paras/snap/paras-robust/robust_copy/emd",
+        "checkpoint": true,
+        "batch_size": 16,
+        "shuffle": false,
+        "previous_layers_to_use": "1",
+        "concatenate_on_axis": 1,
+        "max_layers": 15,
+        "C": 10,
+        "A": 1,
+        "predictor": "pydgn.model.predictor.node_predictor.UnsupervisedProbabilisticNodeReadout",
+        "emission": "pydgn.model.distribution.emission.IsotropicGaussian",
+        "unibigram": false,
+        "aggregation": "mean",
+        "infer_with_posterior": false,
+        "epochs": 10,
+        "wrapper": "pydgn.training.engine.IncrementalTrainingEngine",
+        "loss": "pydgn.training.callback.loss.CGMMLoss",
+        "optimizer": "pydgn.training.callback.optimizer.CGMMOptimizer",
+        "scorer": {
+            "class_name": "pydgn.training.callback.score.MultiScore",
+            "args": {
+                "main_scorer": "pydgn.training.callback.score.CGMMCompleteLikelihoodScore",
+                "true_likelihood": "pydgn.training.callback.score.CGMMTrueLikelihoodScore"
+            }
+        },
+        "plotter": "pydgn.training.callback.plotter.Plotter"
+    },
+    "dataset": "CG",
+    "dataset_getter": "pydgn.data.provider.IncrementalDataProvider",
+    "dataset_class": "cnr_dataset.CNRMalwareDataset",
+    "data_root": "DATA_NOFEATS",
+    "model": "pydgn.model.dgn.cgmm.CGMM",
+    "device": "cuda",
+    "num_dataloader_workers": 2,
+    "pin_memory": true,
+    "experiment": "pydgn.experiment.cgmm_embedding_task.EmbeddingCGMMTask",
+    "higher_results_are_better": true,
+    "log_every": 1,
+    "n_tasks": null,
+    "n_rehearsal_patterns_per_task": null
+}
+Epoch: 0, TR loss: {'CGMM Loss': tensor(-3.2380), 'main_loss': tensor(-3.2380)} TR score: {'Complete Log Likelihood': tensor(-3.2380), 'True Log Likelihood': tensor(-1.3341), 'main_score': tensor(-3.2380)}, VL loss: {'CGMM Loss': tensor(-3.2378), 'main_loss': tensor(-3.2378)} VL score: {'Complete Log Likelihood': tensor(-3.2378), 'True Log Likelihood': tensor(-1.3334), 'main_score': tensor(-3.2378)}, TE loss: {'CGMM Loss': tensor(-3.2416), 'main_loss': tensor(-3.2416)} TE score: {'Complete Log Likelihood': tensor(-3.2416), 'True Log Likelihood': tensor(-1.3390), 'main_score': tensor(-3.2416)}
+Epoch: 1, TR loss: {'CGMM Loss': tensor(-3.1721), 'main_loss': tensor(-3.1721)} TR score: {'Complete Log Likelihood': tensor(-3.1721), 'True Log Likelihood': tensor(-1.2852), 'main_score': tensor(-3.1721)}, VL loss: {'CGMM Loss': tensor(-3.1721), 'main_loss': tensor(-3.1721)} VL score: {'Complete Log Likelihood': tensor(-3.1721), 'True Log Likelihood': tensor(-1.2847), 'main_score': tensor(-3.1721)}, TE loss: {'CGMM Loss': tensor(-3.1759), 'main_loss': tensor(-3.1759)} TE score: {'Complete Log Likelihood': tensor(-3.1759), 'True Log Likelihood': tensor(-1.2903), 'main_score': tensor(-3.1759)}
+Epoch: 2, TR loss: {'CGMM Loss': tensor(-3.1310), 'main_loss': tensor(-3.1310)} TR score: {'Complete Log Likelihood': tensor(-3.1310), 'True Log Likelihood': tensor(-1.2600), 'main_score': tensor(-3.1310)}, VL loss: {'CGMM Loss': tensor(-3.1311), 'main_loss': tensor(-3.1311)} VL score: {'Complete Log Likelihood': tensor(-3.1311), 'True Log Likelihood': tensor(-1.2596), 'main_score': tensor(-3.1311)}, TE loss: {'CGMM Loss': tensor(-3.1350), 'main_loss': tensor(-3.1350)} TE score: {'Complete Log Likelihood': tensor(-3.1350), 'True Log Likelihood': tensor(-1.2653), 'main_score': tensor(-3.1350)}
+Epoch: 3, TR loss: {'CGMM Loss': tensor(-3.1052), 'main_loss': tensor(-3.1052)} TR score: {'Complete Log Likelihood': tensor(-3.1052), 'True Log Likelihood': tensor(-1.2475), 'main_score': tensor(-3.1052)}, VL loss: {'CGMM Loss': tensor(-3.1054), 'main_loss': tensor(-3.1054)} VL score: {'Complete Log Likelihood': tensor(-3.1054), 'True Log Likelihood': tensor(-1.2471), 'main_score': tensor(-3.1054)}, TE loss: {'CGMM Loss': tensor(-3.1093), 'main_loss': tensor(-3.1093)} TE score: {'Complete Log Likelihood': tensor(-3.1093), 'True Log Likelihood': tensor(-1.2528), 'main_score': tensor(-3.1093)}
+Epoch: 4, TR loss: {'CGMM Loss': tensor(-3.0853), 'main_loss': tensor(-3.0853)} TR score: {'Complete Log Likelihood': tensor(-3.0853), 'True Log Likelihood': tensor(-1.2395), 'main_score': tensor(-3.0853)}, VL loss: {'CGMM Loss': tensor(-3.0855), 'main_loss': tensor(-3.0855)} VL score: {'Complete Log Likelihood': tensor(-3.0855), 'True Log Likelihood': tensor(-1.2391), 'main_score': tensor(-3.0855)}, TE loss: {'CGMM Loss': tensor(-3.0895), 'main_loss': tensor(-3.0895)} TE score: {'Complete Log Likelihood': tensor(-3.0895), 'True Log Likelihood': tensor(-1.2449), 'main_score': tensor(-3.0895)}
+Epoch: 5, TR loss: {'CGMM Loss': tensor(-3.0680), 'main_loss': tensor(-3.0680)} TR score: {'Complete Log Likelihood': tensor(-3.0680), 'True Log Likelihood': tensor(-1.2336), 'main_score': tensor(-3.0680)}, VL loss: {'CGMM Loss': tensor(-3.0683), 'main_loss': tensor(-3.0683)} VL score: {'Complete Log Likelihood': tensor(-3.0683), 'True Log Likelihood': tensor(-1.2333), 'main_score': tensor(-3.0683)}, TE loss: {'CGMM Loss': tensor(-3.0723), 'main_loss': tensor(-3.0723)} TE score: {'Complete Log Likelihood': tensor(-3.0723), 'True Log Likelihood': tensor(-1.2391), 'main_score': tensor(-3.0723)}
+Epoch: 6, TR loss: {'CGMM Loss': tensor(-3.0524), 'main_loss': tensor(-3.0524)} TR score: {'Complete Log Likelihood': tensor(-3.0524), 'True Log Likelihood': tensor(-1.2292), 'main_score': tensor(-3.0524)}, VL loss: {'CGMM Loss': tensor(-3.0527), 'main_loss': tensor(-3.0527)} VL score: {'Complete Log Likelihood': tensor(-3.0527), 'True Log Likelihood': tensor(-1.2289), 'main_score': tensor(-3.0527)}, TE loss: {'CGMM Loss': tensor(-3.0568), 'main_loss': tensor(-3.0568)} TE score: {'Complete Log Likelihood': tensor(-3.0568), 'True Log Likelihood': tensor(-1.2348), 'main_score': tensor(-3.0568)}
+Epoch: 7, TR loss: {'CGMM Loss': tensor(-3.0377), 'main_loss': tensor(-3.0377)} TR score: {'Complete Log Likelihood': tensor(-3.0377), 'True Log Likelihood': tensor(-1.2259), 'main_score': tensor(-3.0377)}, VL loss: {'CGMM Loss': tensor(-3.0381), 'main_loss': tensor(-3.0381)} VL score: {'Complete Log Likelihood': tensor(-3.0381), 'True Log Likelihood': tensor(-1.2256), 'main_score': tensor(-3.0381)}, TE loss: {'CGMM Loss': tensor(-3.0422), 'main_loss': tensor(-3.0422)} TE score: {'Complete Log Likelihood': tensor(-3.0422), 'True Log Likelihood': tensor(-1.2315), 'main_score': tensor(-3.0422)}
+Epoch: 8, TR loss: {'CGMM Loss': tensor(-3.0236), 'main_loss': tensor(-3.0236)} TR score: {'Complete Log Likelihood': tensor(-3.0236), 'True Log Likelihood': tensor(-1.2234), 'main_score': tensor(-3.0236)}, VL loss: {'CGMM Loss': tensor(-3.0240), 'main_loss': tensor(-3.0240)} VL score: {'Complete Log Likelihood': tensor(-3.0240), 'True Log Likelihood': tensor(-1.2231), 'main_score': tensor(-3.0240)}, TE loss: {'CGMM Loss': tensor(-3.0281), 'main_loss': tensor(-3.0281)} TE score: {'Complete Log Likelihood': tensor(-3.0281), 'True Log Likelihood': tensor(-1.2290), 'main_score': tensor(-3.0281)}
+Epoch: 9, TR loss: {'CGMM Loss': tensor(-3.0096), 'main_loss': tensor(-3.0096)} TR score: {'Complete Log Likelihood': tensor(-3.0096), 'True Log Likelihood': tensor(-1.2214), 'main_score': tensor(-3.0096)}, VL loss: {'CGMM Loss': tensor(-3.0100), 'main_loss': tensor(-3.0100)} VL score: {'Complete Log Likelihood': tensor(-3.0100), 'True Log Likelihood': tensor(-1.2212), 'main_score': tensor(-3.0100)}, TE loss: {'CGMM Loss': tensor(-3.0142), 'main_loss': tensor(-3.0142)} TE score: {'Complete Log Likelihood': tensor(-3.0142), 'True Log Likelihood': tensor(-1.2271), 'main_score': tensor(-3.0142)}
+Chosen is TR loss: {'CGMM Loss': tensor(-3.0096), 'main_loss': tensor(-3.0096)} TR score: {'Complete Log Likelihood': tensor(-3.0096), 'True Log Likelihood': tensor(-1.2214), 'main_score': tensor(-3.0096)}, VL loss: {'CGMM Loss': tensor(-3.0100), 'main_loss': tensor(-3.0100)} VL score: {'Complete Log Likelihood': tensor(-3.0100), 'True Log Likelihood': tensor(-1.2212), 'main_score': tensor(-3.0100)} TE loss: {'CGMM Loss': tensor(-3.0142), 'main_loss': tensor(-3.0142)} TE score: {'Complete Log Likelihood': tensor(-3.0142), 'True Log Likelihood': tensor(-1.2271), 'main_score': tensor(-3.0142)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_training_epoch_end --> Avg: 0.0019520998001098632 s, Total: 0:00:00.019521 
+	 on_eval_epoch_end --> Avg: 5.190300218986742e-05 s, Total: 0:00:00.001713 
+	 on_training_batch_end --> Avg: 3.174268282376803e-05 s, Total: 0:00:00.103164 
+	 on_eval_batch_end --> Avg: 2.6592034775114156e-05 s, Total: 0:00:00.117882 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 0.0001241622082224802 s, Total: 0:00:00.953938 
+	 on_training_epoch_end --> Avg: 6.413459777832031e-05 s, Total: 0:00:00.000641 
+	 on_eval_epoch_end --> Avg: 3.897060047496449e-05 s, Total: 0:00:00.001286 
+
+CGMMOptimizer 
+ 
+	 on_training_epoch_end --> Avg: 0.000504755973815918 s, Total: 0:00:00.005048 
+	 on_eval_epoch_end --> Avg: 1.5034820094253078e-05 s, Total: 0:00:00.000496 
+
+Plotter 
+ 
+	 on_epoch_end --> Avg: 0.0025994300842285155 s, Total: 0:00:00.025994 
+	 on_fit_end --> Avg: 0.0017185211181640625 s, Total: 0:00:00.001719 
+
+EngineCallback 
+ 
+	 on_epoch_end --> Avg: 0.017277288436889648 s, Total: 0:00:00.172773 
+	 on_forward --> Avg: 0.010914016573686363 s, Total: 0:01:23.852389 
+	 on_fetch_data --> Avg: 0.0020031788130996904 s, Total: 0:00:15.390423 
+
+Total time of the experiment: 0:01:40.646987 
+ 
+************************************************************
+Epoch: 0, TR loss: {'CGMM Loss': tensor(-5.9741), 'main_loss': tensor(-5.9741)} TR score: {'Complete Log Likelihood': tensor(-5.9741), 'True Log Likelihood': tensor(-1.3456), 'main_score': tensor(-5.9741)}, VL loss: {'CGMM Loss': tensor(-5.9714), 'main_loss': tensor(-5.9714)} VL score: {'Complete Log Likelihood': tensor(-5.9714), 'True Log Likelihood': tensor(-1.3449), 'main_score': tensor(-5.9714)}, TE loss: {'CGMM Loss': tensor(-5.9761), 'main_loss': tensor(-5.9761)} TE score: {'Complete Log Likelihood': tensor(-5.9761), 'True Log Likelihood': tensor(-1.3506), 'main_score': tensor(-5.9761)}
+Epoch: 1, TR loss: {'CGMM Loss': tensor(-5.9010), 'main_loss': tensor(-5.9010)} TR score: {'Complete Log Likelihood': tensor(-5.9010), 'True Log Likelihood': tensor(-1.2932), 'main_score': tensor(-5.9010)}, VL loss: {'CGMM Loss': tensor(-5.8986), 'main_loss': tensor(-5.8986)} VL score: {'Complete Log Likelihood': tensor(-5.8986), 'True Log Likelihood': tensor(-1.2926), 'main_score': tensor(-5.8986)}, TE loss: {'CGMM Loss': tensor(-5.9032), 'main_loss': tensor(-5.9032)} TE score: {'Complete Log Likelihood': tensor(-5.9032), 'True Log Likelihood': tensor(-1.2983), 'main_score': tensor(-5.9032)}
+Epoch: 2, TR loss: {'CGMM Loss': tensor(-5.8514), 'main_loss': tensor(-5.8514)} TR score: {'Complete Log Likelihood': tensor(-5.8514), 'True Log Likelihood': tensor(-1.2639), 'main_score': tensor(-5.8514)}, VL loss: {'CGMM Loss': tensor(-5.8491), 'main_loss': tensor(-5.8491)} VL score: {'Complete Log Likelihood': tensor(-5.8491), 'True Log Likelihood': tensor(-1.2634), 'main_score': tensor(-5.8491)}, TE loss: {'CGMM Loss': tensor(-5.8538), 'main_loss': tensor(-5.8538)} TE score: {'Complete Log Likelihood': tensor(-5.8538), 'True Log Likelihood': tensor(-1.2692), 'main_score': tensor(-5.8538)}
+Epoch: 3, TR loss: {'CGMM Loss': tensor(-5.8181), 'main_loss': tensor(-5.8181)} TR score: {'Complete Log Likelihood': tensor(-5.8181), 'True Log Likelihood': tensor(-1.2484), 'main_score': tensor(-5.8181)}, VL loss: {'CGMM Loss': tensor(-5.8159), 'main_loss': tensor(-5.8159)} VL score: {'Complete Log Likelihood': tensor(-5.8159), 'True Log Likelihood': tensor(-1.2480), 'main_score': tensor(-5.8159)}, TE loss: {'CGMM Loss': tensor(-5.8206), 'main_loss': tensor(-5.8206)} TE score: {'Complete Log Likelihood': tensor(-5.8206), 'True Log Likelihood': tensor(-1.2538), 'main_score': tensor(-5.8206)}
+Epoch: 4, TR loss: {'CGMM Loss': tensor(-5.7914), 'main_loss': tensor(-5.7914)} TR score: {'Complete Log Likelihood': tensor(-5.7914), 'True Log Likelihood': tensor(-1.2383), 'main_score': tensor(-5.7914)}, VL loss: {'CGMM Loss': tensor(-5.7893), 'main_loss': tensor(-5.7893)} VL score: {'Complete Log Likelihood': tensor(-5.7893), 'True Log Likelihood': tensor(-1.2379), 'main_score': tensor(-5.7893)}, TE loss: {'CGMM Loss': tensor(-5.7940), 'main_loss': tensor(-5.7940)} TE score: {'Complete Log Likelihood': tensor(-5.7940), 'True Log Likelihood': tensor(-1.2437), 'main_score': tensor(-5.7940)}
+Epoch: 5, TR loss: {'CGMM Loss': tensor(-5.7678), 'main_loss': tensor(-5.7678)} TR score: {'Complete Log Likelihood': tensor(-5.7678), 'True Log Likelihood': tensor(-1.2307), 'main_score': tensor(-5.7678)}, VL loss: {'CGMM Loss': tensor(-5.7658), 'main_loss': tensor(-5.7658)} VL score: {'Complete Log Likelihood': tensor(-5.7658), 'True Log Likelihood': tensor(-1.2303), 'main_score': tensor(-5.7658)}, TE loss: {'CGMM Loss': tensor(-5.7705), 'main_loss': tensor(-5.7705)} TE score: {'Complete Log Likelihood': tensor(-5.7705), 'True Log Likelihood': tensor(-1.2362), 'main_score': tensor(-5.7705)}
+Epoch: 6, TR loss: {'CGMM Loss': tensor(-5.7463), 'main_loss': tensor(-5.7463)} TR score: {'Complete Log Likelihood': tensor(-5.7463), 'True Log Likelihood': tensor(-1.2249), 'main_score': tensor(-5.7463)}, VL loss: {'CGMM Loss': tensor(-5.7443), 'main_loss': tensor(-5.7443)} VL score: {'Complete Log Likelihood': tensor(-5.7443), 'True Log Likelihood': tensor(-1.2246), 'main_score': tensor(-5.7443)}, TE loss: {'CGMM Loss': tensor(-5.7491), 'main_loss': tensor(-5.7491)} TE score: {'Complete Log Likelihood': tensor(-5.7491), 'True Log Likelihood': tensor(-1.2305), 'main_score': tensor(-5.7491)}
+Epoch: 7, TR loss: {'CGMM Loss': tensor(-5.7260), 'main_loss': tensor(-5.7260)} TR score: {'Complete Log Likelihood': tensor(-5.7260), 'True Log Likelihood': tensor(-1.2207), 'main_score': tensor(-5.7260)}, VL loss: {'CGMM Loss': tensor(-5.7240), 'main_loss': tensor(-5.7240)} VL score: {'Complete Log Likelihood': tensor(-5.7240), 'True Log Likelihood': tensor(-1.2204), 'main_score': tensor(-5.7240)}, TE loss: {'CGMM Loss': tensor(-5.7288), 'main_loss': tensor(-5.7288)} TE score: {'Complete Log Likelihood': tensor(-5.7288), 'True Log Likelihood': tensor(-1.2263), 'main_score': tensor(-5.7288)}
+Epoch: 8, TR loss: {'CGMM Loss': tensor(-5.7062), 'main_loss': tensor(-5.7062)} TR score: {'Complete Log Likelihood': tensor(-5.7062), 'True Log Likelihood': tensor(-1.2175), 'main_score': tensor(-5.7062)}, VL loss: {'CGMM Loss': tensor(-5.7043), 'main_loss': tensor(-5.7043)} VL score: {'Complete Log Likelihood': tensor(-5.7043), 'True Log Likelihood': tensor(-1.2172), 'main_score': tensor(-5.7043)}, TE loss: {'CGMM Loss': tensor(-5.7091), 'main_loss': tensor(-5.7091)} TE score: {'Complete Log Likelihood': tensor(-5.7091), 'True Log Likelihood': tensor(-1.2231), 'main_score': tensor(-5.7091)}
+Epoch: 9, TR loss: {'CGMM Loss': tensor(-5.6864), 'main_loss': tensor(-5.6864)} TR score: {'Complete Log Likelihood': tensor(-5.6864), 'True Log Likelihood': tensor(-1.2150), 'main_score': tensor(-5.6864)}, VL loss: {'CGMM Loss': tensor(-5.6846), 'main_loss': tensor(-5.6846)} VL score: {'Complete Log Likelihood': tensor(-5.6846), 'True Log Likelihood': tensor(-1.2147), 'main_score': tensor(-5.6846)}, TE loss: {'CGMM Loss': tensor(-5.6894), 'main_loss': tensor(-5.6894)} TE score: {'Complete Log Likelihood': tensor(-5.6894), 'True Log Likelihood': tensor(-1.2207), 'main_score': tensor(-5.6894)}
+Chosen is TR loss: {'CGMM Loss': tensor(-5.6864), 'main_loss': tensor(-5.6864)} TR score: {'Complete Log Likelihood': tensor(-5.6864), 'True Log Likelihood': tensor(-1.2150), 'main_score': tensor(-5.6864)}, VL loss: {'CGMM Loss': tensor(-5.6846), 'main_loss': tensor(-5.6846)} VL score: {'Complete Log Likelihood': tensor(-5.6846), 'True Log Likelihood': tensor(-1.2147), 'main_score': tensor(-5.6846)} TE loss: {'CGMM Loss': tensor(-5.6894), 'main_loss': tensor(-5.6894)} TE score: {'Complete Log Likelihood': tensor(-5.6894), 'True Log Likelihood': tensor(-1.2207), 'main_score': tensor(-5.6894)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_training_epoch_end --> Avg: 9.660720825195312e-05 s, Total: 0:00:00.000966 
+	 on_eval_epoch_end --> Avg: 5.428718798088305e-05 s, Total: 0:00:00.001791 
+	 on_training_batch_end --> Avg: 3.997619335467999e-05 s, Total: 0:00:00.129923 
+	 on_eval_batch_end --> Avg: 3.160705368486022e-05 s, Total: 0:00:00.140114 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 0.0018543126790082564 s, Total: 0:00:14.246684 
+	 on_training_epoch_end --> Avg: 5.676746368408203e-05 s, Total: 0:00:00.000568 
+	 on_eval_epoch_end --> Avg: 3.77134843306108e-05 s, Total: 0:00:00.001245 
+
+CGMMOptimizer 
+ 
+	 on_training_epoch_end --> Avg: 0.00046312808990478516 s, Total: 0:00:00.004631 
+	 on_eval_epoch_end --> Avg: 1.5316587505918562e-05 s, Total: 0:00:00.000505 
+
+Plotter 
+ 
+	 on_epoch_end --> Avg: 0.0014623403549194336 s, Total: 0:00:00.014623 
+	 on_fit_end --> Avg: 0.0014421939849853516 s, Total: 0:00:00.001442 
+
+EngineCallback 
+ 
+	 on_epoch_end --> Avg: 0.012389111518859863 s, Total: 0:00:00.123891 
+	 on_forward --> Avg: 0.012203266328004567 s, Total: 0:01:33.757695 
+	 on_fetch_data --> Avg: 0.007392861081895055 s, Total: 0:00:56.799352 
+
+Total time of the experiment: 0:02:45.223431 
+ 
+************************************************************
+Epoch: 0, TR loss: {'CGMM Loss': tensor(-5.7654), 'main_loss': tensor(-5.7654)} TR score: {'Complete Log Likelihood': tensor(-5.7654), 'True Log Likelihood': tensor(-1.3215), 'main_score': tensor(-5.7654)}, VL loss: {'CGMM Loss': tensor(-5.7633), 'main_loss': tensor(-5.7633)} VL score: {'Complete Log Likelihood': tensor(-5.7633), 'True Log Likelihood': tensor(-1.3208), 'main_score': tensor(-5.7633)}, TE loss: {'CGMM Loss': tensor(-5.7680), 'main_loss': tensor(-5.7680)} TE score: {'Complete Log Likelihood': tensor(-5.7680), 'True Log Likelihood': tensor(-1.3266), 'main_score': tensor(-5.7680)}
+Epoch: 1, TR loss: {'CGMM Loss': tensor(-5.6871), 'main_loss': tensor(-5.6871)} TR score: {'Complete Log Likelihood': tensor(-5.6871), 'True Log Likelihood': tensor(-1.2697), 'main_score': tensor(-5.6871)}, VL loss: {'CGMM Loss': tensor(-5.6852), 'main_loss': tensor(-5.6852)} VL score: {'Complete Log Likelihood': tensor(-5.6852), 'True Log Likelihood': tensor(-1.2692), 'main_score': tensor(-5.6852)}, TE loss: {'CGMM Loss': tensor(-5.6901), 'main_loss': tensor(-5.6901)} TE score: {'Complete Log Likelihood': tensor(-5.6901), 'True Log Likelihood': tensor(-1.2751), 'main_score': tensor(-5.6901)}
+Epoch: 2, TR loss: {'CGMM Loss': tensor(-5.6339), 'main_loss': tensor(-5.6339)} TR score: {'Complete Log Likelihood': tensor(-5.6339), 'True Log Likelihood': tensor(-1.2424), 'main_score': tensor(-5.6339)}, VL loss: {'CGMM Loss': tensor(-5.6322), 'main_loss': tensor(-5.6322)} VL score: {'Complete Log Likelihood': tensor(-5.6322), 'True Log Likelihood': tensor(-1.2420), 'main_score': tensor(-5.6322)}, TE loss: {'CGMM Loss': tensor(-5.6371), 'main_loss': tensor(-5.6371)} TE score: {'Complete Log Likelihood': tensor(-5.6371), 'True Log Likelihood': tensor(-1.2480), 'main_score': tensor(-5.6371)}
+Epoch: 3, TR loss: {'CGMM Loss': tensor(-5.5924), 'main_loss': tensor(-5.5924)} TR score: {'Complete Log Likelihood': tensor(-5.5924), 'True Log Likelihood': tensor(-1.2257), 'main_score': tensor(-5.5924)}, VL loss: {'CGMM Loss': tensor(-5.5910), 'main_loss': tensor(-5.5910)} VL score: {'Complete Log Likelihood': tensor(-5.5910), 'True Log Likelihood': tensor(-1.2254), 'main_score': tensor(-5.5910)}, TE loss: {'CGMM Loss': tensor(-5.5959), 'main_loss': tensor(-5.5959)} TE score: {'Complete Log Likelihood': tensor(-5.5959), 'True Log Likelihood': tensor(-1.2314), 'main_score': tensor(-5.5959)}
+Epoch: 4, TR loss: {'CGMM Loss': tensor(-5.5557), 'main_loss': tensor(-5.5557)} TR score: {'Complete Log Likelihood': tensor(-5.5557), 'True Log Likelihood': tensor(-1.2137), 'main_score': tensor(-5.5557)}, VL loss: {'CGMM Loss': tensor(-5.5544), 'main_loss': tensor(-5.5544)} VL score: {'Complete Log Likelihood': tensor(-5.5544), 'True Log Likelihood': tensor(-1.2135), 'main_score': tensor(-5.5544)}, TE loss: {'CGMM Loss': tensor(-5.5594), 'main_loss': tensor(-5.5594)} TE score: {'Complete Log Likelihood': tensor(-5.5594), 'True Log Likelihood': tensor(-1.2195), 'main_score': tensor(-5.5594)}
+Epoch: 5, TR loss: {'CGMM Loss': tensor(-5.5214), 'main_loss': tensor(-5.5214)} TR score: {'Complete Log Likelihood': tensor(-5.5214), 'True Log Likelihood': tensor(-1.2046), 'main_score': tensor(-5.5214)}, VL loss: {'CGMM Loss': tensor(-5.5203), 'main_loss': tensor(-5.5203)} VL score: {'Complete Log Likelihood': tensor(-5.5203), 'True Log Likelihood': tensor(-1.2045), 'main_score': tensor(-5.5203)}, TE loss: {'CGMM Loss': tensor(-5.5253), 'main_loss': tensor(-5.5253)} TE score: {'Complete Log Likelihood': tensor(-5.5253), 'True Log Likelihood': tensor(-1.2105), 'main_score': tensor(-5.5253)}
+Epoch: 6, TR loss: {'CGMM Loss': tensor(-5.4884), 'main_loss': tensor(-5.4884)} TR score: {'Complete Log Likelihood': tensor(-5.4884), 'True Log Likelihood': tensor(-1.1977), 'main_score': tensor(-5.4884)}, VL loss: {'CGMM Loss': tensor(-5.4875), 'main_loss': tensor(-5.4875)} VL score: {'Complete Log Likelihood': tensor(-5.4875), 'True Log Likelihood': tensor(-1.1977), 'main_score': tensor(-5.4875)}, TE loss: {'CGMM Loss': tensor(-5.4925), 'main_loss': tensor(-5.4925)} TE score: {'Complete Log Likelihood': tensor(-5.4925), 'True Log Likelihood': tensor(-1.2037), 'main_score': tensor(-5.4925)}
+Epoch: 7, TR loss: {'CGMM Loss': tensor(-5.4559), 'main_loss': tensor(-5.4559)} TR score: {'Complete Log Likelihood': tensor(-5.4559), 'True Log Likelihood': tensor(-1.1922), 'main_score': tensor(-5.4559)}, VL loss: {'CGMM Loss': tensor(-5.4551), 'main_loss': tensor(-5.4551)} VL score: {'Complete Log Likelihood': tensor(-5.4551), 'True Log Likelihood': tensor(-1.1923), 'main_score': tensor(-5.4551)}, TE loss: {'CGMM Loss': tensor(-5.4601), 'main_loss': tensor(-5.4601)} TE score: {'Complete Log Likelihood': tensor(-5.4601), 'True Log Likelihood': tensor(-1.1983), 'main_score': tensor(-5.4601)}
+Epoch: 8, TR loss: {'CGMM Loss': tensor(-5.4233), 'main_loss': tensor(-5.4233)} TR score: {'Complete Log Likelihood': tensor(-5.4233), 'True Log Likelihood': tensor(-1.1878), 'main_score': tensor(-5.4233)}, VL loss: {'CGMM Loss': tensor(-5.4226), 'main_loss': tensor(-5.4226)} VL score: {'Complete Log Likelihood': tensor(-5.4226), 'True Log Likelihood': tensor(-1.1879), 'main_score': tensor(-5.4226)}, TE loss: {'CGMM Loss': tensor(-5.4277), 'main_loss': tensor(-5.4277)} TE score: {'Complete Log Likelihood': tensor(-5.4277), 'True Log Likelihood': tensor(-1.1939), 'main_score': tensor(-5.4277)}
+Epoch: 9, TR loss: {'CGMM Loss': tensor(-5.3902), 'main_loss': tensor(-5.3902)} TR score: {'Complete Log Likelihood': tensor(-5.3902), 'True Log Likelihood': tensor(-1.1840), 'main_score': tensor(-5.3902)}, VL loss: {'CGMM Loss': tensor(-5.3895), 'main_loss': tensor(-5.3895)} VL score: {'Complete Log Likelihood': tensor(-5.3895), 'True Log Likelihood': tensor(-1.1842), 'main_score': tensor(-5.3895)}, TE loss: {'CGMM Loss': tensor(-5.3947), 'main_loss': tensor(-5.3947)} TE score: {'Complete Log Likelihood': tensor(-5.3947), 'True Log Likelihood': tensor(-1.1902), 'main_score': tensor(-5.3947)}
+Chosen is TR loss: {'CGMM Loss': tensor(-5.3902), 'main_loss': tensor(-5.3902)} TR score: {'Complete Log Likelihood': tensor(-5.3902), 'True Log Likelihood': tensor(-1.1840), 'main_score': tensor(-5.3902)}, VL loss: {'CGMM Loss': tensor(-5.3895), 'main_loss': tensor(-5.3895)} VL score: {'Complete Log Likelihood': tensor(-5.3895), 'True Log Likelihood': tensor(-1.1842), 'main_score': tensor(-5.3895)} TE loss: {'CGMM Loss': tensor(-5.3947), 'main_loss': tensor(-5.3947)} TE score: {'Complete Log Likelihood': tensor(-5.3947), 'True Log Likelihood': tensor(-1.1902), 'main_score': tensor(-5.3947)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_training_epoch_end --> Avg: 0.00010385513305664063 s, Total: 0:00:00.001039 
+	 on_eval_epoch_end --> Avg: 5.720600937352036e-05 s, Total: 0:00:00.001888 
+	 on_training_batch_end --> Avg: 4.612343127910908e-05 s, Total: 0:00:00.149901 
+	 on_eval_batch_end --> Avg: 3.4800561104190826e-05 s, Total: 0:00:00.154271 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 0.0019627076704707225 s, Total: 0:00:15.079483 
+	 on_training_epoch_end --> Avg: 5.9437751770019534e-05 s, Total: 0:00:00.000594 
+	 on_eval_epoch_end --> Avg: 3.678870923591383e-05 s, Total: 0:00:00.001214 
+
+CGMMOptimizer 
+ 
+	 on_training_epoch_end --> Avg: 0.00048744678497314453 s, Total: 0:00:00.004874 
+	 on_eval_epoch_end --> Avg: 1.4420711632930871e-05 s, Total: 0:00:00.000476 
+
+Plotter 
+ 
+	 on_fit_end --> Avg: 0.0017514228820800781 s, Total: 0:00:00.001751 
+	 on_epoch_end --> Avg: 0.0016135454177856445 s, Total: 0:00:00.016135 
+
+EngineCallback 
+ 
+	 on_forward --> Avg: 0.012496278975820783 s, Total: 0:01:36.008911 
+	 on_epoch_end --> Avg: 0.010581445693969727 s, Total: 0:00:00.105814 
+	 on_fetch_data --> Avg: 0.006577113232357527 s, Total: 0:00:50.531961 
+
+Total time of the experiment: 0:02:42.058314 
+ 
+************************************************************
+Epoch: 0, TR loss: {'CGMM Loss': tensor(-5.9564), 'main_loss': tensor(-5.9564)} TR score: {'Complete Log Likelihood': tensor(-5.9564), 'True Log Likelihood': tensor(-1.3642), 'main_score': tensor(-5.9564)}, VL loss: {'CGMM Loss': tensor(-5.9543), 'main_loss': tensor(-5.9543)} VL score: {'Complete Log Likelihood': tensor(-5.9543), 'True Log Likelihood': tensor(-1.3634), 'main_score': tensor(-5.9543)}, TE loss: {'CGMM Loss': tensor(-5.9588), 'main_loss': tensor(-5.9588)} TE score: {'Complete Log Likelihood': tensor(-5.9588), 'True Log Likelihood': tensor(-1.3692), 'main_score': tensor(-5.9588)}
+Epoch: 1, TR loss: {'CGMM Loss': tensor(-5.8771), 'main_loss': tensor(-5.8771)} TR score: {'Complete Log Likelihood': tensor(-5.8771), 'True Log Likelihood': tensor(-1.3042), 'main_score': tensor(-5.8771)}, VL loss: {'CGMM Loss': tensor(-5.8753), 'main_loss': tensor(-5.8753)} VL score: {'Complete Log Likelihood': tensor(-5.8753), 'True Log Likelihood': tensor(-1.3035), 'main_score': tensor(-5.8753)}, TE loss: {'CGMM Loss': tensor(-5.8797), 'main_loss': tensor(-5.8797)} TE score: {'Complete Log Likelihood': tensor(-5.8797), 'True Log Likelihood': tensor(-1.3092), 'main_score': tensor(-5.8797)}
+Epoch: 2, TR loss: {'CGMM Loss': tensor(-5.8249), 'main_loss': tensor(-5.8249)} TR score: {'Complete Log Likelihood': tensor(-5.8249), 'True Log Likelihood': tensor(-1.2712), 'main_score': tensor(-5.8249)}, VL loss: {'CGMM Loss': tensor(-5.8232), 'main_loss': tensor(-5.8232)} VL score: {'Complete Log Likelihood': tensor(-5.8232), 'True Log Likelihood': tensor(-1.2707), 'main_score': tensor(-5.8232)}, TE loss: {'CGMM Loss': tensor(-5.8276), 'main_loss': tensor(-5.8276)} TE score: {'Complete Log Likelihood': tensor(-5.8276), 'True Log Likelihood': tensor(-1.2764), 'main_score': tensor(-5.8276)}
+Epoch: 3, TR loss: {'CGMM Loss': tensor(-5.7887), 'main_loss': tensor(-5.7887)} TR score: {'Complete Log Likelihood': tensor(-5.7887), 'True Log Likelihood': tensor(-1.2529), 'main_score': tensor(-5.7887)}, VL loss: {'CGMM Loss': tensor(-5.7871), 'main_loss': tensor(-5.7871)} VL score: {'Complete Log Likelihood': tensor(-5.7871), 'True Log Likelihood': tensor(-1.2525), 'main_score': tensor(-5.7871)}, TE loss: {'CGMM Loss': tensor(-5.7916), 'main_loss': tensor(-5.7916)} TE score: {'Complete Log Likelihood': tensor(-5.7916), 'True Log Likelihood': tensor(-1.2583), 'main_score': tensor(-5.7916)}
+Epoch: 4, TR loss: {'CGMM Loss': tensor(-5.7597), 'main_loss': tensor(-5.7597)} TR score: {'Complete Log Likelihood': tensor(-5.7597), 'True Log Likelihood': tensor(-1.2409), 'main_score': tensor(-5.7597)}, VL loss: {'CGMM Loss': tensor(-5.7583), 'main_loss': tensor(-5.7583)} VL score: {'Complete Log Likelihood': tensor(-5.7583), 'True Log Likelihood': tensor(-1.2405), 'main_score': tensor(-5.7583)}, TE loss: {'CGMM Loss': tensor(-5.7628), 'main_loss': tensor(-5.7628)} TE score: {'Complete Log Likelihood': tensor(-5.7628), 'True Log Likelihood': tensor(-1.2464), 'main_score': tensor(-5.7628)}
+Epoch: 5, TR loss: {'CGMM Loss': tensor(-5.7341), 'main_loss': tensor(-5.7341)} TR score: {'Complete Log Likelihood': tensor(-5.7341), 'True Log Likelihood': tensor(-1.2317), 'main_score': tensor(-5.7341)}, VL loss: {'CGMM Loss': tensor(-5.7328), 'main_loss': tensor(-5.7328)} VL score: {'Complete Log Likelihood': tensor(-5.7328), 'True Log Likelihood': tensor(-1.2314), 'main_score': tensor(-5.7328)}, TE loss: {'CGMM Loss': tensor(-5.7373), 'main_loss': tensor(-5.7373)} TE score: {'Complete Log Likelihood': tensor(-5.7373), 'True Log Likelihood': tensor(-1.2373), 'main_score': tensor(-5.7373)}
+Epoch: 6, TR loss: {'CGMM Loss': tensor(-5.7105), 'main_loss': tensor(-5.7105)} TR score: {'Complete Log Likelihood': tensor(-5.7105), 'True Log Likelihood': tensor(-1.2245), 'main_score': tensor(-5.7105)}, VL loss: {'CGMM Loss': tensor(-5.7093), 'main_loss': tensor(-5.7093)} VL score: {'Complete Log Likelihood': tensor(-5.7093), 'True Log Likelihood': tensor(-1.2243), 'main_score': tensor(-5.7093)}, TE loss: {'CGMM Loss': tensor(-5.7138), 'main_loss': tensor(-5.7138)} TE score: {'Complete Log Likelihood': tensor(-5.7138), 'True Log Likelihood': tensor(-1.2302), 'main_score': tensor(-5.7138)}
+Epoch: 7, TR loss: {'CGMM Loss': tensor(-5.6881), 'main_loss': tensor(-5.6881)} TR score: {'Complete Log Likelihood': tensor(-5.6881), 'True Log Likelihood': tensor(-1.2190), 'main_score': tensor(-5.6881)}, VL loss: {'CGMM Loss': tensor(-5.6870), 'main_loss': tensor(-5.6870)} VL score: {'Complete Log Likelihood': tensor(-5.6870), 'True Log Likelihood': tensor(-1.2188), 'main_score': tensor(-5.6870)}, TE loss: {'CGMM Loss': tensor(-5.6915), 'main_loss': tensor(-5.6915)} TE score: {'Complete Log Likelihood': tensor(-5.6915), 'True Log Likelihood': tensor(-1.2248), 'main_score': tensor(-5.6915)}
+Epoch: 8, TR loss: {'CGMM Loss': tensor(-5.6659), 'main_loss': tensor(-5.6659)} TR score: {'Complete Log Likelihood': tensor(-5.6659), 'True Log Likelihood': tensor(-1.2147), 'main_score': tensor(-5.6659)}, VL loss: {'CGMM Loss': tensor(-5.6648), 'main_loss': tensor(-5.6648)} VL score: {'Complete Log Likelihood': tensor(-5.6648), 'True Log Likelihood': tensor(-1.2145), 'main_score': tensor(-5.6648)}, TE loss: {'CGMM Loss': tensor(-5.6694), 'main_loss': tensor(-5.6694)} TE score: {'Complete Log Likelihood': tensor(-5.6694), 'True Log Likelihood': tensor(-1.2205), 'main_score': tensor(-5.6694)}
+Epoch: 9, TR loss: {'CGMM Loss': tensor(-5.6432), 'main_loss': tensor(-5.6432)} TR score: {'Complete Log Likelihood': tensor(-5.6432), 'True Log Likelihood': tensor(-1.2112), 'main_score': tensor(-5.6432)}, VL loss: {'CGMM Loss': tensor(-5.6423), 'main_loss': tensor(-5.6423)} VL score: {'Complete Log Likelihood': tensor(-5.6423), 'True Log Likelihood': tensor(-1.2111), 'main_score': tensor(-5.6423)}, TE loss: {'CGMM Loss': tensor(-5.6468), 'main_loss': tensor(-5.6468)} TE score: {'Complete Log Likelihood': tensor(-5.6468), 'True Log Likelihood': tensor(-1.2170), 'main_score': tensor(-5.6468)}
+Chosen is TR loss: {'CGMM Loss': tensor(-5.6432), 'main_loss': tensor(-5.6432)} TR score: {'Complete Log Likelihood': tensor(-5.6432), 'True Log Likelihood': tensor(-1.2112), 'main_score': tensor(-5.6432)}, VL loss: {'CGMM Loss': tensor(-5.6423), 'main_loss': tensor(-5.6423)} VL score: {'Complete Log Likelihood': tensor(-5.6423), 'True Log Likelihood': tensor(-1.2111), 'main_score': tensor(-5.6423)} TE loss: {'CGMM Loss': tensor(-5.6468), 'main_loss': tensor(-5.6468)} TE score: {'Complete Log Likelihood': tensor(-5.6468), 'True Log Likelihood': tensor(-1.2170), 'main_score': tensor(-5.6468)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_training_epoch_end --> Avg: 0.0001100301742553711 s, Total: 0:00:00.001100 
+	 on_eval_epoch_end --> Avg: 5.8831590594667375e-05 s, Total: 0:00:00.001941 
+	 on_training_batch_end --> Avg: 3.915214538574219e-05 s, Total: 0:00:00.127244 
+	 on_eval_batch_end --> Avg: 3.388781540016813e-05 s, Total: 0:00:00.150225 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 0.0019684878702696204 s, Total: 0:00:15.123892 
+	 on_training_epoch_end --> Avg: 6.380081176757813e-05 s, Total: 0:00:00.000638 
+	 on_eval_epoch_end --> Avg: 3.8472088900479406e-05 s, Total: 0:00:00.001270 
+
+CGMMOptimizer 
+ 
+	 on_training_epoch_end --> Avg: 0.0004971742630004883 s, Total: 0:00:00.004972 
+	 on_eval_epoch_end --> Avg: 1.429066513523911e-05 s, Total: 0:00:00.000472 
+
+Plotter 
+ 
+	 on_fit_end --> Avg: 0.0017745494842529297 s, Total: 0:00:00.001775 
+	 on_epoch_end --> Avg: 0.001519775390625 s, Total: 0:00:00.015198 
+
+EngineCallback 
+ 
+	 on_forward --> Avg: 0.012334128678597527 s, Total: 0:01:34.763111 
+	 on_epoch_end --> Avg: 0.00995030403137207 s, Total: 0:00:00.099503 
+	 on_fetch_data --> Avg: 0.006757315536751251 s, Total: 0:00:51.916455 
+
+Total time of the experiment: 0:02:42.207795 
+ 
+************************************************************
+Epoch: 0, TR loss: {'CGMM Loss': tensor(-5.3327), 'main_loss': tensor(-5.3327)} TR score: {'Complete Log Likelihood': tensor(-5.3327), 'True Log Likelihood': tensor(-1.2886), 'main_score': tensor(-5.3327)}, VL loss: {'CGMM Loss': tensor(-5.3303), 'main_loss': tensor(-5.3303)} VL score: {'Complete Log Likelihood': tensor(-5.3303), 'True Log Likelihood': tensor(-1.2880), 'main_score': tensor(-5.3303)}, TE loss: {'CGMM Loss': tensor(-5.3351), 'main_loss': tensor(-5.3351)} TE score: {'Complete Log Likelihood': tensor(-5.3351), 'True Log Likelihood': tensor(-1.2938), 'main_score': tensor(-5.3351)}
+Epoch: 1, TR loss: {'CGMM Loss': tensor(-5.2796), 'main_loss': tensor(-5.2796)} TR score: {'Complete Log Likelihood': tensor(-5.2796), 'True Log Likelihood': tensor(-1.2541), 'main_score': tensor(-5.2796)}, VL loss: {'CGMM Loss': tensor(-5.2773), 'main_loss': tensor(-5.2773)} VL score: {'Complete Log Likelihood': tensor(-5.2773), 'True Log Likelihood': tensor(-1.2536), 'main_score': tensor(-5.2773)}, TE loss: {'CGMM Loss': tensor(-5.2824), 'main_loss': tensor(-5.2824)} TE score: {'Complete Log Likelihood': tensor(-5.2824), 'True Log Likelihood': tensor(-1.2596), 'main_score': tensor(-5.2824)}
+Epoch: 2, TR loss: {'CGMM Loss': tensor(-5.2386), 'main_loss': tensor(-5.2386)} TR score: {'Complete Log Likelihood': tensor(-5.2386), 'True Log Likelihood': tensor(-1.2310), 'main_score': tensor(-5.2386)}, VL loss: {'CGMM Loss': tensor(-5.2365), 'main_loss': tensor(-5.2365)} VL score: {'Complete Log Likelihood': tensor(-5.2365), 'True Log Likelihood': tensor(-1.2306), 'main_score': tensor(-5.2365)}, TE loss: {'CGMM Loss': tensor(-5.2416), 'main_loss': tensor(-5.2416)} TE score: {'Complete Log Likelihood': tensor(-5.2416), 'True Log Likelihood': tensor(-1.2367), 'main_score': tensor(-5.2416)}
+Epoch: 3, TR loss: {'CGMM Loss': tensor(-5.2038), 'main_loss': tensor(-5.2038)} TR score: {'Complete Log Likelihood': tensor(-5.2038), 'True Log Likelihood': tensor(-1.2134), 'main_score': tensor(-5.2038)}, VL loss: {'CGMM Loss': tensor(-5.2018), 'main_loss': tensor(-5.2018)} VL score: {'Complete Log Likelihood': tensor(-5.2018), 'True Log Likelihood': tensor(-1.2131), 'main_score': tensor(-5.2018)}, TE loss: {'CGMM Loss': tensor(-5.2070), 'main_loss': tensor(-5.2070)} TE score: {'Complete Log Likelihood': tensor(-5.2070), 'True Log Likelihood': tensor(-1.2193), 'main_score': tensor(-5.2070)}
+Epoch: 4, TR loss: {'CGMM Loss': tensor(-5.1740), 'main_loss': tensor(-5.1740)} TR score: {'Complete Log Likelihood': tensor(-5.1740), 'True Log Likelihood': tensor(-1.2006), 'main_score': tensor(-5.1740)}, VL loss: {'CGMM Loss': tensor(-5.1722), 'main_loss': tensor(-5.1722)} VL score: {'Complete Log Likelihood': tensor(-5.1722), 'True Log Likelihood': tensor(-1.2004), 'main_score': tensor(-5.1722)}, TE loss: {'CGMM Loss': tensor(-5.1774), 'main_loss': tensor(-5.1774)} TE score: {'Complete Log Likelihood': tensor(-5.1774), 'True Log Likelihood': tensor(-1.2066), 'main_score': tensor(-5.1774)}
+Epoch: 5, TR loss: {'CGMM Loss': tensor(-5.1476), 'main_loss': tensor(-5.1476)} TR score: {'Complete Log Likelihood': tensor(-5.1476), 'True Log Likelihood': tensor(-1.1914), 'main_score': tensor(-5.1476)}, VL loss: {'CGMM Loss': tensor(-5.1459), 'main_loss': tensor(-5.1459)} VL score: {'Complete Log Likelihood': tensor(-5.1459), 'True Log Likelihood': tensor(-1.1913), 'main_score': tensor(-5.1459)}, TE loss: {'CGMM Loss': tensor(-5.1511), 'main_loss': tensor(-5.1511)} TE score: {'Complete Log Likelihood': tensor(-5.1511), 'True Log Likelihood': tensor(-1.1975), 'main_score': tensor(-5.1511)}
+Epoch: 6, TR loss: {'CGMM Loss': tensor(-5.1231), 'main_loss': tensor(-5.1231)} TR score: {'Complete Log Likelihood': tensor(-5.1231), 'True Log Likelihood': tensor(-1.1847), 'main_score': tensor(-5.1231)}, VL loss: {'CGMM Loss': tensor(-5.1215), 'main_loss': tensor(-5.1215)} VL score: {'Complete Log Likelihood': tensor(-5.1215), 'True Log Likelihood': tensor(-1.1847), 'main_score': tensor(-5.1215)}, TE loss: {'CGMM Loss': tensor(-5.1267), 'main_loss': tensor(-5.1267)} TE score: {'Complete Log Likelihood': tensor(-5.1267), 'True Log Likelihood': tensor(-1.1908), 'main_score': tensor(-5.1267)}
+Epoch: 7, TR loss: {'CGMM Loss': tensor(-5.0994), 'main_loss': tensor(-5.0994)} TR score: {'Complete Log Likelihood': tensor(-5.0994), 'True Log Likelihood': tensor(-1.1797), 'main_score': tensor(-5.0994)}, VL loss: {'CGMM Loss': tensor(-5.0980), 'main_loss': tensor(-5.0980)} VL score: {'Complete Log Likelihood': tensor(-5.0980), 'True Log Likelihood': tensor(-1.1797), 'main_score': tensor(-5.0980)}, TE loss: {'CGMM Loss': tensor(-5.1032), 'main_loss': tensor(-5.1032)} TE score: {'Complete Log Likelihood': tensor(-5.1032), 'True Log Likelihood': tensor(-1.1858), 'main_score': tensor(-5.1032)}
+Epoch: 8, TR loss: {'CGMM Loss': tensor(-5.0755), 'main_loss': tensor(-5.0755)} TR score: {'Complete Log Likelihood': tensor(-5.0755), 'True Log Likelihood': tensor(-1.1756), 'main_score': tensor(-5.0755)}, VL loss: {'CGMM Loss': tensor(-5.0742), 'main_loss': tensor(-5.0742)} VL score: {'Complete Log Likelihood': tensor(-5.0742), 'True Log Likelihood': tensor(-1.1757), 'main_score': tensor(-5.0742)}, TE loss: {'CGMM Loss': tensor(-5.0794), 'main_loss': tensor(-5.0794)} TE score: {'Complete Log Likelihood': tensor(-5.0794), 'True Log Likelihood': tensor(-1.1818), 'main_score': tensor(-5.0794)}
+Epoch: 9, TR loss: {'CGMM Loss': tensor(-5.0504), 'main_loss': tensor(-5.0504)} TR score: {'Complete Log Likelihood': tensor(-5.0504), 'True Log Likelihood': tensor(-1.1720), 'main_score': tensor(-5.0504)}, VL loss: {'CGMM Loss': tensor(-5.0491), 'main_loss': tensor(-5.0491)} VL score: {'Complete Log Likelihood': tensor(-5.0491), 'True Log Likelihood': tensor(-1.1721), 'main_score': tensor(-5.0491)}, TE loss: {'CGMM Loss': tensor(-5.0544), 'main_loss': tensor(-5.0544)} TE score: {'Complete Log Likelihood': tensor(-5.0544), 'True Log Likelihood': tensor(-1.1783), 'main_score': tensor(-5.0544)}
+Chosen is TR loss: {'CGMM Loss': tensor(-5.0504), 'main_loss': tensor(-5.0504)} TR score: {'Complete Log Likelihood': tensor(-5.0504), 'True Log Likelihood': tensor(-1.1720), 'main_score': tensor(-5.0504)}, VL loss: {'CGMM Loss': tensor(-5.0491), 'main_loss': tensor(-5.0491)} VL score: {'Complete Log Likelihood': tensor(-5.0491), 'True Log Likelihood': tensor(-1.1721), 'main_score': tensor(-5.0491)} TE loss: {'CGMM Loss': tensor(-5.0544), 'main_loss': tensor(-5.0544)} TE score: {'Complete Log Likelihood': tensor(-5.0544), 'True Log Likelihood': tensor(-1.1783), 'main_score': tensor(-5.0544)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_training_epoch_end --> Avg: 0.0001071929931640625 s, Total: 0:00:00.001072 
+	 on_eval_epoch_end --> Avg: 6.105683066628195e-05 s, Total: 0:00:00.002015 
+	 on_eval_batch_end --> Avg: 3.61547549691126e-05 s, Total: 0:00:00.160274 
+	 on_training_batch_end --> Avg: 3.608373495248648e-05 s, Total: 0:00:00.117272 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 0.001968344471564163 s, Total: 0:00:15.122791 
+	 on_training_epoch_end --> Avg: 5.941390991210937e-05 s, Total: 0:00:00.000594 
+	 on_eval_epoch_end --> Avg: 3.8782755533854164e-05 s, Total: 0:00:00.001280 
+
+CGMMOptimizer 
+ 
+	 on_training_epoch_end --> Avg: 0.00048363208770751953 s, Total: 0:00:00.004836 
+	 on_eval_epoch_end --> Avg: 1.3568184592507102e-05 s, Total: 0:00:00.000448 
+
+Plotter 
+ 
+	 on_fit_end --> Avg: 0.0019364356994628906 s, Total: 0:00:00.001936 
+	 on_epoch_end --> Avg: 0.0016530752182006836 s, Total: 0:00:00.016531 
+
+EngineCallback 
+ 
+	 on_forward --> Avg: 0.012338040164558741 s, Total: 0:01:34.793163 
+	 on_fetch_data --> Avg: 0.0071948616048189 s, Total: 0:00:55.278122 
+	 on_epoch_end --> Avg: 0.0047762393951416016 s, Total: 0:00:00.047762 
+
+Total time of the experiment: 0:02:45.548095 
+ 
+************************************************************
+Epoch: 0, TR loss: {'CGMM Loss': tensor(-5.8659), 'main_loss': tensor(-5.8659)} TR score: {'Complete Log Likelihood': tensor(-5.8659), 'True Log Likelihood': tensor(-1.3443), 'main_score': tensor(-5.8659)}, VL loss: {'CGMM Loss': tensor(-5.8638), 'main_loss': tensor(-5.8638)} VL score: {'Complete Log Likelihood': tensor(-5.8638), 'True Log Likelihood': tensor(-1.3434), 'main_score': tensor(-5.8638)}, TE loss: {'CGMM Loss': tensor(-5.8677), 'main_loss': tensor(-5.8677)} TE score: {'Complete Log Likelihood': tensor(-5.8677), 'True Log Likelihood': tensor(-1.3492), 'main_score': tensor(-5.8677)}
+Epoch: 1, TR loss: {'CGMM Loss': tensor(-5.7998), 'main_loss': tensor(-5.7998)} TR score: {'Complete Log Likelihood': tensor(-5.7998), 'True Log Likelihood': tensor(-1.2947), 'main_score': tensor(-5.7998)}, VL loss: {'CGMM Loss': tensor(-5.7978), 'main_loss': tensor(-5.7978)} VL score: {'Complete Log Likelihood': tensor(-5.7978), 'True Log Likelihood': tensor(-1.2940), 'main_score': tensor(-5.7978)}, TE loss: {'CGMM Loss': tensor(-5.8016), 'main_loss': tensor(-5.8016)} TE score: {'Complete Log Likelihood': tensor(-5.8016), 'True Log Likelihood': tensor(-1.2997), 'main_score': tensor(-5.8016)}
+Epoch: 2, TR loss: {'CGMM Loss': tensor(-5.7540), 'main_loss': tensor(-5.7540)} TR score: {'Complete Log Likelihood': tensor(-5.7540), 'True Log Likelihood': tensor(-1.2660), 'main_score': tensor(-5.7540)}, VL loss: {'CGMM Loss': tensor(-5.7522), 'main_loss': tensor(-5.7522)} VL score: {'Complete Log Likelihood': tensor(-5.7522), 'True Log Likelihood': tensor(-1.2654), 'main_score': tensor(-5.7522)}, TE loss: {'CGMM Loss': tensor(-5.7560), 'main_loss': tensor(-5.7560)} TE score: {'Complete Log Likelihood': tensor(-5.7560), 'True Log Likelihood': tensor(-1.2712), 'main_score': tensor(-5.7560)}
+Epoch: 3, TR loss: {'CGMM Loss': tensor(-5.7225), 'main_loss': tensor(-5.7225)} TR score: {'Complete Log Likelihood': tensor(-5.7225), 'True Log Likelihood': tensor(-1.2494), 'main_score': tensor(-5.7225)}, VL loss: {'CGMM Loss': tensor(-5.7208), 'main_loss': tensor(-5.7208)} VL score: {'Complete Log Likelihood': tensor(-5.7208), 'True Log Likelihood': tensor(-1.2490), 'main_score': tensor(-5.7208)}, TE loss: {'CGMM Loss': tensor(-5.7246), 'main_loss': tensor(-5.7246)} TE score: {'Complete Log Likelihood': tensor(-5.7246), 'True Log Likelihood': tensor(-1.2548), 'main_score': tensor(-5.7246)}
+Epoch: 4, TR loss: {'CGMM Loss': tensor(-5.6976), 'main_loss': tensor(-5.6976)} TR score: {'Complete Log Likelihood': tensor(-5.6976), 'True Log Likelihood': tensor(-1.2381), 'main_score': tensor(-5.6976)}, VL loss: {'CGMM Loss': tensor(-5.6960), 'main_loss': tensor(-5.6960)} VL score: {'Complete Log Likelihood': tensor(-5.6960), 'True Log Likelihood': tensor(-1.2377), 'main_score': tensor(-5.6960)}, TE loss: {'CGMM Loss': tensor(-5.6999), 'main_loss': tensor(-5.6999)} TE score: {'Complete Log Likelihood': tensor(-5.6999), 'True Log Likelihood': tensor(-1.2435), 'main_score': tensor(-5.6999)}
+Epoch: 5, TR loss: {'CGMM Loss': tensor(-5.6759), 'main_loss': tensor(-5.6759)} TR score: {'Complete Log Likelihood': tensor(-5.6759), 'True Log Likelihood': tensor(-1.2294), 'main_score': tensor(-5.6759)}, VL loss: {'CGMM Loss': tensor(-5.6744), 'main_loss': tensor(-5.6744)} VL score: {'Complete Log Likelihood': tensor(-5.6744), 'True Log Likelihood': tensor(-1.2290), 'main_score': tensor(-5.6744)}, TE loss: {'CGMM Loss': tensor(-5.6783), 'main_loss': tensor(-5.6783)} TE score: {'Complete Log Likelihood': tensor(-5.6783), 'True Log Likelihood': tensor(-1.2349), 'main_score': tensor(-5.6783)}
+Epoch: 6, TR loss: {'CGMM Loss': tensor(-5.6559), 'main_loss': tensor(-5.6559)} TR score: {'Complete Log Likelihood': tensor(-5.6559), 'True Log Likelihood': tensor(-1.2226), 'main_score': tensor(-5.6559)}, VL loss: {'CGMM Loss': tensor(-5.6545), 'main_loss': tensor(-5.6545)} VL score: {'Complete Log Likelihood': tensor(-5.6545), 'True Log Likelihood': tensor(-1.2223), 'main_score': tensor(-5.6545)}, TE loss: {'CGMM Loss': tensor(-5.6584), 'main_loss': tensor(-5.6584)} TE score: {'Complete Log Likelihood': tensor(-5.6584), 'True Log Likelihood': tensor(-1.2282), 'main_score': tensor(-5.6584)}
+Epoch: 7, TR loss: {'CGMM Loss': tensor(-5.6361), 'main_loss': tensor(-5.6361)} TR score: {'Complete Log Likelihood': tensor(-5.6361), 'True Log Likelihood': tensor(-1.2171), 'main_score': tensor(-5.6361)}, VL loss: {'CGMM Loss': tensor(-5.6349), 'main_loss': tensor(-5.6349)} VL score: {'Complete Log Likelihood': tensor(-5.6349), 'True Log Likelihood': tensor(-1.2168), 'main_score': tensor(-5.6349)}, TE loss: {'CGMM Loss': tensor(-5.6388), 'main_loss': tensor(-5.6388)} TE score: {'Complete Log Likelihood': tensor(-5.6388), 'True Log Likelihood': tensor(-1.2228), 'main_score': tensor(-5.6388)}
+Epoch: 8, TR loss: {'CGMM Loss': tensor(-5.6156), 'main_loss': tensor(-5.6156)} TR score: {'Complete Log Likelihood': tensor(-5.6156), 'True Log Likelihood': tensor(-1.2125), 'main_score': tensor(-5.6156)}, VL loss: {'CGMM Loss': tensor(-5.6143), 'main_loss': tensor(-5.6143)} VL score: {'Complete Log Likelihood': tensor(-5.6143), 'True Log Likelihood': tensor(-1.2123), 'main_score': tensor(-5.6143)}, TE loss: {'CGMM Loss': tensor(-5.6183), 'main_loss': tensor(-5.6183)} TE score: {'Complete Log Likelihood': tensor(-5.6183), 'True Log Likelihood': tensor(-1.2182), 'main_score': tensor(-5.6183)}
+Epoch: 9, TR loss: {'CGMM Loss': tensor(-5.5933), 'main_loss': tensor(-5.5933)} TR score: {'Complete Log Likelihood': tensor(-5.5933), 'True Log Likelihood': tensor(-1.2084), 'main_score': tensor(-5.5933)}, VL loss: {'CGMM Loss': tensor(-5.5922), 'main_loss': tensor(-5.5922)} VL score: {'Complete Log Likelihood': tensor(-5.5922), 'True Log Likelihood': tensor(-1.2082), 'main_score': tensor(-5.5922)}, TE loss: {'CGMM Loss': tensor(-5.5961), 'main_loss': tensor(-5.5961)} TE score: {'Complete Log Likelihood': tensor(-5.5961), 'True Log Likelihood': tensor(-1.2142), 'main_score': tensor(-5.5961)}
+Chosen is TR loss: {'CGMM Loss': tensor(-5.5933), 'main_loss': tensor(-5.5933)} TR score: {'Complete Log Likelihood': tensor(-5.5933), 'True Log Likelihood': tensor(-1.2084), 'main_score': tensor(-5.5933)}, VL loss: {'CGMM Loss': tensor(-5.5922), 'main_loss': tensor(-5.5922)} VL score: {'Complete Log Likelihood': tensor(-5.5922), 'True Log Likelihood': tensor(-1.2082), 'main_score': tensor(-5.5922)} TE loss: {'CGMM Loss': tensor(-5.5961), 'main_loss': tensor(-5.5961)} TE score: {'Complete Log Likelihood': tensor(-5.5961), 'True Log Likelihood': tensor(-1.2142), 'main_score': tensor(-5.5961)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_training_epoch_end --> Avg: 0.00010855197906494141 s, Total: 0:00:00.001086 
+	 on_eval_epoch_end --> Avg: 5.931565255829782e-05 s, Total: 0:00:00.001957 
+	 on_eval_batch_end --> Avg: 3.594010833044932e-05 s, Total: 0:00:00.159323 
+	 on_training_batch_end --> Avg: 3.552092038668119e-05 s, Total: 0:00:00.115443 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 0.001965816390556267 s, Total: 0:00:15.103367 
+	 on_training_epoch_end --> Avg: 5.9938430786132814e-05 s, Total: 0:00:00.000599 
+	 on_eval_epoch_end --> Avg: 3.7843530828302555e-05 s, Total: 0:00:00.001249 
+
+CGMMOptimizer 
+ 
+	 on_training_epoch_end --> Avg: 0.0004879951477050781 s, Total: 0:00:00.004880 
+	 on_eval_epoch_end --> Avg: 1.329364198626894e-05 s, Total: 0:00:00.000439 
+
+Plotter 
+ 
+	 on_fit_end --> Avg: 0.00174713134765625 s, Total: 0:00:00.001747 
+	 on_epoch_end --> Avg: 0.00155029296875 s, Total: 0:00:00.015503 
+
+EngineCallback 
+ 
+	 on_forward --> Avg: 0.012318481958953567 s, Total: 0:01:34.642897 
+	 on_epoch_end --> Avg: 0.0076127290725708004 s, Total: 0:00:00.076127 
+	 on_fetch_data --> Avg: 0.006846494760330838 s, Total: 0:00:52.601619 
+
+Total time of the experiment: 0:02:42.726236 
+ 
+************************************************************
+Epoch: 0, TR loss: {'CGMM Loss': tensor(-6.0186), 'main_loss': tensor(-6.0186)} TR score: {'Complete Log Likelihood': tensor(-6.0186), 'True Log Likelihood': tensor(-1.3447), 'main_score': tensor(-6.0186)}, VL loss: {'CGMM Loss': tensor(-6.0155), 'main_loss': tensor(-6.0155)} VL score: {'Complete Log Likelihood': tensor(-6.0155), 'True Log Likelihood': tensor(-1.3439), 'main_score': tensor(-6.0155)}, TE loss: {'CGMM Loss': tensor(-6.0201), 'main_loss': tensor(-6.0201)} TE score: {'Complete Log Likelihood': tensor(-6.0201), 'True Log Likelihood': tensor(-1.3497), 'main_score': tensor(-6.0201)}
+Epoch: 1, TR loss: {'CGMM Loss': tensor(-5.9467), 'main_loss': tensor(-5.9467)} TR score: {'Complete Log Likelihood': tensor(-5.9467), 'True Log Likelihood': tensor(-1.2932), 'main_score': tensor(-5.9467)}, VL loss: {'CGMM Loss': tensor(-5.9438), 'main_loss': tensor(-5.9438)} VL score: {'Complete Log Likelihood': tensor(-5.9438), 'True Log Likelihood': tensor(-1.2925), 'main_score': tensor(-5.9438)}, TE loss: {'CGMM Loss': tensor(-5.9483), 'main_loss': tensor(-5.9483)} TE score: {'Complete Log Likelihood': tensor(-5.9483), 'True Log Likelihood': tensor(-1.2982), 'main_score': tensor(-5.9483)}
+Epoch: 2, TR loss: {'CGMM Loss': tensor(-5.8976), 'main_loss': tensor(-5.8976)} TR score: {'Complete Log Likelihood': tensor(-5.8976), 'True Log Likelihood': tensor(-1.2646), 'main_score': tensor(-5.8976)}, VL loss: {'CGMM Loss': tensor(-5.8949), 'main_loss': tensor(-5.8949)} VL score: {'Complete Log Likelihood': tensor(-5.8949), 'True Log Likelihood': tensor(-1.2640), 'main_score': tensor(-5.8949)}, TE loss: {'CGMM Loss': tensor(-5.8995), 'main_loss': tensor(-5.8995)} TE score: {'Complete Log Likelihood': tensor(-5.8995), 'True Log Likelihood': tensor(-1.2698), 'main_score': tensor(-5.8995)}
+Epoch: 3, TR loss: {'CGMM Loss': tensor(-5.8626), 'main_loss': tensor(-5.8626)} TR score: {'Complete Log Likelihood': tensor(-5.8626), 'True Log Likelihood': tensor(-1.2483), 'main_score': tensor(-5.8626)}, VL loss: {'CGMM Loss': tensor(-5.8600), 'main_loss': tensor(-5.8600)} VL score: {'Complete Log Likelihood': tensor(-5.8600), 'True Log Likelihood': tensor(-1.2478), 'main_score': tensor(-5.8600)}, TE loss: {'CGMM Loss': tensor(-5.8646), 'main_loss': tensor(-5.8646)} TE score: {'Complete Log Likelihood': tensor(-5.8646), 'True Log Likelihood': tensor(-1.2536), 'main_score': tensor(-5.8646)}
+Epoch: 4, TR loss: {'CGMM Loss': tensor(-5.8344), 'main_loss': tensor(-5.8344)} TR score: {'Complete Log Likelihood': tensor(-5.8344), 'True Log Likelihood': tensor(-1.2373), 'main_score': tensor(-5.8344)}, VL loss: {'CGMM Loss': tensor(-5.8319), 'main_loss': tensor(-5.8319)} VL score: {'Complete Log Likelihood': tensor(-5.8319), 'True Log Likelihood': tensor(-1.2369), 'main_score': tensor(-5.8319)}, TE loss: {'CGMM Loss': tensor(-5.8365), 'main_loss': tensor(-5.8365)} TE score: {'Complete Log Likelihood': tensor(-5.8365), 'True Log Likelihood': tensor(-1.2427), 'main_score': tensor(-5.8365)}
+Epoch: 5, TR loss: {'CGMM Loss': tensor(-5.8101), 'main_loss': tensor(-5.8101)} TR score: {'Complete Log Likelihood': tensor(-5.8101), 'True Log Likelihood': tensor(-1.2289), 'main_score': tensor(-5.8101)}, VL loss: {'CGMM Loss': tensor(-5.8077), 'main_loss': tensor(-5.8077)} VL score: {'Complete Log Likelihood': tensor(-5.8077), 'True Log Likelihood': tensor(-1.2286), 'main_score': tensor(-5.8077)}, TE loss: {'CGMM Loss': tensor(-5.8123), 'main_loss': tensor(-5.8123)} TE score: {'Complete Log Likelihood': tensor(-5.8123), 'True Log Likelihood': tensor(-1.2345), 'main_score': tensor(-5.8123)}
+Epoch: 6, TR loss: {'CGMM Loss': tensor(-5.7889), 'main_loss': tensor(-5.7889)} TR score: {'Complete Log Likelihood': tensor(-5.7889), 'True Log Likelihood': tensor(-1.2226), 'main_score': tensor(-5.7889)}, VL loss: {'CGMM Loss': tensor(-5.7865), 'main_loss': tensor(-5.7865)} VL score: {'Complete Log Likelihood': tensor(-5.7865), 'True Log Likelihood': tensor(-1.2223), 'main_score': tensor(-5.7865)}, TE loss: {'CGMM Loss': tensor(-5.7912), 'main_loss': tensor(-5.7912)} TE score: {'Complete Log Likelihood': tensor(-5.7912), 'True Log Likelihood': tensor(-1.2282), 'main_score': tensor(-5.7912)}
+Epoch: 7, TR loss: {'CGMM Loss': tensor(-5.7702), 'main_loss': tensor(-5.7702)} TR score: {'Complete Log Likelihood': tensor(-5.7702), 'True Log Likelihood': tensor(-1.2179), 'main_score': tensor(-5.7702)}, VL loss: {'CGMM Loss': tensor(-5.7680), 'main_loss': tensor(-5.7680)} VL score: {'Complete Log Likelihood': tensor(-5.7680), 'True Log Likelihood': tensor(-1.2177), 'main_score': tensor(-5.7680)}, TE loss: {'CGMM Loss': tensor(-5.7727), 'main_loss': tensor(-5.7727)} TE score: {'Complete Log Likelihood': tensor(-5.7727), 'True Log Likelihood': tensor(-1.2236), 'main_score': tensor(-5.7727)}
+Epoch: 8, TR loss: {'CGMM Loss': tensor(-5.7536), 'main_loss': tensor(-5.7536)} TR score: {'Complete Log Likelihood': tensor(-5.7536), 'True Log Likelihood': tensor(-1.2145), 'main_score': tensor(-5.7536)}, VL loss: {'CGMM Loss': tensor(-5.7514), 'main_loss': tensor(-5.7514)} VL score: {'Complete Log Likelihood': tensor(-5.7514), 'True Log Likelihood': tensor(-1.2143), 'main_score': tensor(-5.7514)}, TE loss: {'CGMM Loss': tensor(-5.7561), 'main_loss': tensor(-5.7561)} TE score: {'Complete Log Likelihood': tensor(-5.7561), 'True Log Likelihood': tensor(-1.2202), 'main_score': tensor(-5.7561)}
+Epoch: 9, TR loss: {'CGMM Loss': tensor(-5.7382), 'main_loss': tensor(-5.7382)} TR score: {'Complete Log Likelihood': tensor(-5.7382), 'True Log Likelihood': tensor(-1.2121), 'main_score': tensor(-5.7382)}, VL loss: {'CGMM Loss': tensor(-5.7360), 'main_loss': tensor(-5.7360)} VL score: {'Complete Log Likelihood': tensor(-5.7360), 'True Log Likelihood': tensor(-1.2119), 'main_score': tensor(-5.7360)}, TE loss: {'CGMM Loss': tensor(-5.7408), 'main_loss': tensor(-5.7408)} TE score: {'Complete Log Likelihood': tensor(-5.7408), 'True Log Likelihood': tensor(-1.2178), 'main_score': tensor(-5.7408)}
+Chosen is TR loss: {'CGMM Loss': tensor(-5.7382), 'main_loss': tensor(-5.7382)} TR score: {'Complete Log Likelihood': tensor(-5.7382), 'True Log Likelihood': tensor(-1.2121), 'main_score': tensor(-5.7382)}, VL loss: {'CGMM Loss': tensor(-5.7360), 'main_loss': tensor(-5.7360)} VL score: {'Complete Log Likelihood': tensor(-5.7360), 'True Log Likelihood': tensor(-1.2119), 'main_score': tensor(-5.7360)} TE loss: {'CGMM Loss': tensor(-5.7408), 'main_loss': tensor(-5.7408)} TE score: {'Complete Log Likelihood': tensor(-5.7408), 'True Log Likelihood': tensor(-1.2178), 'main_score': tensor(-5.7408)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_training_epoch_end --> Avg: 0.0001176595687866211 s, Total: 0:00:00.001177 
+	 on_eval_epoch_end --> Avg: 6.323872190533262e-05 s, Total: 0:00:00.002087 
+	 on_training_batch_end --> Avg: 3.645662161020132e-05 s, Total: 0:00:00.118484 
+	 on_eval_batch_end --> Avg: 3.2965765294118685e-05 s, Total: 0:00:00.146137 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 0.0018418578140812895 s, Total: 0:00:14.150994 
+	 on_training_epoch_end --> Avg: 6.194114685058594e-05 s, Total: 0:00:00.000619 
+	 on_eval_epoch_end --> Avg: 3.96930810176965e-05 s, Total: 0:00:00.001310 
+
+CGMMOptimizer 
+ 
+	 on_training_epoch_end --> Avg: 0.0004799127578735352 s, Total: 0:00:00.004799 
+	 on_eval_epoch_end --> Avg: 1.4846975153142756e-05 s, Total: 0:00:00.000490 
+
+Plotter 
+ 
+	 on_fit_end --> Avg: 0.0018241405487060547 s, Total: 0:00:00.001824 
+	 on_epoch_end --> Avg: 0.0014200448989868165 s, Total: 0:00:00.014200 
+
+EngineCallback 
+ 
+	 on_epoch_end --> Avg: 0.01936385631561279 s, Total: 0:00:00.193639 
+	 on_forward --> Avg: 0.012034111526908314 s, Total: 0:01:32.458079 
+	 on_fetch_data --> Avg: 0.007892407648547558 s, Total: 0:01:00.637368 
+
+Total time of the experiment: 0:02:47.731207 
+ 
+************************************************************
+Epoch: 0, TR loss: {'CGMM Loss': tensor(-5.8463), 'main_loss': tensor(-5.8463)} TR score: {'Complete Log Likelihood': tensor(-5.8463), 'True Log Likelihood': tensor(-1.3695), 'main_score': tensor(-5.8463)}, VL loss: {'CGMM Loss': tensor(-5.8442), 'main_loss': tensor(-5.8442)} VL score: {'Complete Log Likelihood': tensor(-5.8442), 'True Log Likelihood': tensor(-1.3686), 'main_score': tensor(-5.8442)}, TE loss: {'CGMM Loss': tensor(-5.8489), 'main_loss': tensor(-5.8489)} TE score: {'Complete Log Likelihood': tensor(-5.8489), 'True Log Likelihood': tensor(-1.3744), 'main_score': tensor(-5.8489)}
+Epoch: 1, TR loss: {'CGMM Loss': tensor(-5.7670), 'main_loss': tensor(-5.7670)} TR score: {'Complete Log Likelihood': tensor(-5.7670), 'True Log Likelihood': tensor(-1.3104), 'main_score': tensor(-5.7670)}, VL loss: {'CGMM Loss': tensor(-5.7651), 'main_loss': tensor(-5.7651)} VL score: {'Complete Log Likelihood': tensor(-5.7651), 'True Log Likelihood': tensor(-1.3097), 'main_score': tensor(-5.7651)}, TE loss: {'CGMM Loss': tensor(-5.7697), 'main_loss': tensor(-5.7697)} TE score: {'Complete Log Likelihood': tensor(-5.7697), 'True Log Likelihood': tensor(-1.3154), 'main_score': tensor(-5.7697)}
+Epoch: 2, TR loss: {'CGMM Loss': tensor(-5.7127), 'main_loss': tensor(-5.7127)} TR score: {'Complete Log Likelihood': tensor(-5.7127), 'True Log Likelihood': tensor(-1.2773), 'main_score': tensor(-5.7127)}, VL loss: {'CGMM Loss': tensor(-5.7110), 'main_loss': tensor(-5.7110)} VL score: {'Complete Log Likelihood': tensor(-5.7110), 'True Log Likelihood': tensor(-1.2766), 'main_score': tensor(-5.7110)}, TE loss: {'CGMM Loss': tensor(-5.7156), 'main_loss': tensor(-5.7156)} TE score: {'Complete Log Likelihood': tensor(-5.7156), 'True Log Likelihood': tensor(-1.2824), 'main_score': tensor(-5.7156)}
+Epoch: 3, TR loss: {'CGMM Loss': tensor(-5.6703), 'main_loss': tensor(-5.6703)} TR score: {'Complete Log Likelihood': tensor(-5.6703), 'True Log Likelihood': tensor(-1.2574), 'main_score': tensor(-5.6703)}, VL loss: {'CGMM Loss': tensor(-5.6688), 'main_loss': tensor(-5.6688)} VL score: {'Complete Log Likelihood': tensor(-5.6688), 'True Log Likelihood': tensor(-1.2568), 'main_score': tensor(-5.6688)}, TE loss: {'CGMM Loss': tensor(-5.6735), 'main_loss': tensor(-5.6735)} TE score: {'Complete Log Likelihood': tensor(-5.6735), 'True Log Likelihood': tensor(-1.2627), 'main_score': tensor(-5.6735)}
+Epoch: 4, TR loss: {'CGMM Loss': tensor(-5.6323), 'main_loss': tensor(-5.6323)} TR score: {'Complete Log Likelihood': tensor(-5.6323), 'True Log Likelihood': tensor(-1.2437), 'main_score': tensor(-5.6323)}, VL loss: {'CGMM Loss': tensor(-5.6309), 'main_loss': tensor(-5.6309)} VL score: {'Complete Log Likelihood': tensor(-5.6309), 'True Log Likelihood': tensor(-1.2433), 'main_score': tensor(-5.6309)}, TE loss: {'CGMM Loss': tensor(-5.6356), 'main_loss': tensor(-5.6356)} TE score: {'Complete Log Likelihood': tensor(-5.6356), 'True Log Likelihood': tensor(-1.2492), 'main_score': tensor(-5.6356)}
+Epoch: 5, TR loss: {'CGMM Loss': tensor(-5.5950), 'main_loss': tensor(-5.5950)} TR score: {'Complete Log Likelihood': tensor(-5.5950), 'True Log Likelihood': tensor(-1.2332), 'main_score': tensor(-5.5950)}, VL loss: {'CGMM Loss': tensor(-5.5938), 'main_loss': tensor(-5.5938)} VL score: {'Complete Log Likelihood': tensor(-5.5938), 'True Log Likelihood': tensor(-1.2329), 'main_score': tensor(-5.5938)}, TE loss: {'CGMM Loss': tensor(-5.5984), 'main_loss': tensor(-5.5984)} TE score: {'Complete Log Likelihood': tensor(-5.5984), 'True Log Likelihood': tensor(-1.2388), 'main_score': tensor(-5.5984)}
+Epoch: 6, TR loss: {'CGMM Loss': tensor(-5.5567), 'main_loss': tensor(-5.5567)} TR score: {'Complete Log Likelihood': tensor(-5.5567), 'True Log Likelihood': tensor(-1.2246), 'main_score': tensor(-5.5567)}, VL loss: {'CGMM Loss': tensor(-5.5557), 'main_loss': tensor(-5.5557)} VL score: {'Complete Log Likelihood': tensor(-5.5557), 'True Log Likelihood': tensor(-1.2243), 'main_score': tensor(-5.5557)}, TE loss: {'CGMM Loss': tensor(-5.5603), 'main_loss': tensor(-5.5603)} TE score: {'Complete Log Likelihood': tensor(-5.5603), 'True Log Likelihood': tensor(-1.2303), 'main_score': tensor(-5.5603)}
+Epoch: 7, TR loss: {'CGMM Loss': tensor(-5.5170), 'main_loss': tensor(-5.5170)} TR score: {'Complete Log Likelihood': tensor(-5.5170), 'True Log Likelihood': tensor(-1.2173), 'main_score': tensor(-5.5170)}, VL loss: {'CGMM Loss': tensor(-5.5161), 'main_loss': tensor(-5.5161)} VL score: {'Complete Log Likelihood': tensor(-5.5161), 'True Log Likelihood': tensor(-1.2171), 'main_score': tensor(-5.5161)}, TE loss: {'CGMM Loss': tensor(-5.5208), 'main_loss': tensor(-5.5208)} TE score: {'Complete Log Likelihood': tensor(-5.5208), 'True Log Likelihood': tensor(-1.2231), 'main_score': tensor(-5.5208)}
+Epoch: 8, TR loss: {'CGMM Loss': tensor(-5.4758), 'main_loss': tensor(-5.4758)} TR score: {'Complete Log Likelihood': tensor(-5.4758), 'True Log Likelihood': tensor(-1.2112), 'main_score': tensor(-5.4758)}, VL loss: {'CGMM Loss': tensor(-5.4751), 'main_loss': tensor(-5.4751)} VL score: {'Complete Log Likelihood': tensor(-5.4751), 'True Log Likelihood': tensor(-1.2111), 'main_score': tensor(-5.4751)}, TE loss: {'CGMM Loss': tensor(-5.4798), 'main_loss': tensor(-5.4798)} TE score: {'Complete Log Likelihood': tensor(-5.4798), 'True Log Likelihood': tensor(-1.2171), 'main_score': tensor(-5.4798)}
+Epoch: 9, TR loss: {'CGMM Loss': tensor(-5.4334), 'main_loss': tensor(-5.4334)} TR score: {'Complete Log Likelihood': tensor(-5.4334), 'True Log Likelihood': tensor(-1.2062), 'main_score': tensor(-5.4334)}, VL loss: {'CGMM Loss': tensor(-5.4329), 'main_loss': tensor(-5.4329)} VL score: {'Complete Log Likelihood': tensor(-5.4329), 'True Log Likelihood': tensor(-1.2061), 'main_score': tensor(-5.4329)}, TE loss: {'CGMM Loss': tensor(-5.4375), 'main_loss': tensor(-5.4375)} TE score: {'Complete Log Likelihood': tensor(-5.4375), 'True Log Likelihood': tensor(-1.2121), 'main_score': tensor(-5.4375)}
+Chosen is TR loss: {'CGMM Loss': tensor(-5.4334), 'main_loss': tensor(-5.4334)} TR score: {'Complete Log Likelihood': tensor(-5.4334), 'True Log Likelihood': tensor(-1.2062), 'main_score': tensor(-5.4334)}, VL loss: {'CGMM Loss': tensor(-5.4329), 'main_loss': tensor(-5.4329)} VL score: {'Complete Log Likelihood': tensor(-5.4329), 'True Log Likelihood': tensor(-1.2061), 'main_score': tensor(-5.4329)} TE loss: {'CGMM Loss': tensor(-5.4375), 'main_loss': tensor(-5.4375)} TE score: {'Complete Log Likelihood': tensor(-5.4375), 'True Log Likelihood': tensor(-1.2121), 'main_score': tensor(-5.4375)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_training_epoch_end --> Avg: 0.00010268688201904297 s, Total: 0:00:00.001027 
+	 on_eval_epoch_end --> Avg: 6.062334234064276e-05 s, Total: 0:00:00.002001 
+	 on_training_batch_end --> Avg: 3.638428908128005e-05 s, Total: 0:00:00.118249 
+	 on_eval_batch_end --> Avg: 2.990165898043174e-05 s, Total: 0:00:00.132554 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 0.0019183630560363906 s, Total: 0:00:14.738783 
+	 on_training_epoch_end --> Avg: 6.153583526611329e-05 s, Total: 0:00:00.000615 
+	 on_eval_epoch_end --> Avg: 3.873218189586293e-05 s, Total: 0:00:00.001278 
+
+CGMMOptimizer 
+ 
+	 on_training_epoch_end --> Avg: 0.0005032539367675782 s, Total: 0:00:00.005033 
+	 on_eval_epoch_end --> Avg: 1.5172091397372158e-05 s, Total: 0:00:00.000501 
+
+Plotter 
+ 
+	 on_fit_end --> Avg: 0.0017330646514892578 s, Total: 0:00:00.001733 
+	 on_epoch_end --> Avg: 0.0014409542083740235 s, Total: 0:00:00.014410 
+
+EngineCallback 
+ 
+	 on_forward --> Avg: 0.01221872443537158 s, Total: 0:01:33.876460 
+	 on_fetch_data --> Avg: 0.007349046493405152 s, Total: 0:00:56.462724 
+	 on_epoch_end --> Avg: 0.005301618576049804 s, Total: 0:00:00.053016 
+
+Total time of the experiment: 0:02:45.408383 
+ 
+************************************************************
+Epoch: 0, TR loss: {'CGMM Loss': tensor(-5.6611), 'main_loss': tensor(-5.6611)} TR score: {'Complete Log Likelihood': tensor(-5.6611), 'True Log Likelihood': tensor(-1.3111), 'main_score': tensor(-5.6611)}, VL loss: {'CGMM Loss': tensor(-5.6600), 'main_loss': tensor(-5.6600)} VL score: {'Complete Log Likelihood': tensor(-5.6600), 'True Log Likelihood': tensor(-1.3107), 'main_score': tensor(-5.6600)}, TE loss: {'CGMM Loss': tensor(-5.6637), 'main_loss': tensor(-5.6637)} TE score: {'Complete Log Likelihood': tensor(-5.6637), 'True Log Likelihood': tensor(-1.3163), 'main_score': tensor(-5.6637)}
+Epoch: 1, TR loss: {'CGMM Loss': tensor(-5.5790), 'main_loss': tensor(-5.5790)} TR score: {'Complete Log Likelihood': tensor(-5.5790), 'True Log Likelihood': tensor(-1.2582), 'main_score': tensor(-5.5790)}, VL loss: {'CGMM Loss': tensor(-5.5781), 'main_loss': tensor(-5.5781)} VL score: {'Complete Log Likelihood': tensor(-5.5781), 'True Log Likelihood': tensor(-1.2579), 'main_score': tensor(-5.5781)}, TE loss: {'CGMM Loss': tensor(-5.5820), 'main_loss': tensor(-5.5820)} TE score: {'Complete Log Likelihood': tensor(-5.5820), 'True Log Likelihood': tensor(-1.2636), 'main_score': tensor(-5.5820)}
+Epoch: 2, TR loss: {'CGMM Loss': tensor(-5.5227), 'main_loss': tensor(-5.5227)} TR score: {'Complete Log Likelihood': tensor(-5.5227), 'True Log Likelihood': tensor(-1.2309), 'main_score': tensor(-5.5227)}, VL loss: {'CGMM Loss': tensor(-5.5219), 'main_loss': tensor(-5.5219)} VL score: {'Complete Log Likelihood': tensor(-5.5219), 'True Log Likelihood': tensor(-1.2307), 'main_score': tensor(-5.5219)}, TE loss: {'CGMM Loss': tensor(-5.5259), 'main_loss': tensor(-5.5259)} TE score: {'Complete Log Likelihood': tensor(-5.5259), 'True Log Likelihood': tensor(-1.2365), 'main_score': tensor(-5.5259)}
+Epoch: 3, TR loss: {'CGMM Loss': tensor(-5.4731), 'main_loss': tensor(-5.4731)} TR score: {'Complete Log Likelihood': tensor(-5.4731), 'True Log Likelihood': tensor(-1.2112), 'main_score': tensor(-5.4731)}, VL loss: {'CGMM Loss': tensor(-5.4726), 'main_loss': tensor(-5.4726)} VL score: {'Complete Log Likelihood': tensor(-5.4726), 'True Log Likelihood': tensor(-1.2111), 'main_score': tensor(-5.4726)}, TE loss: {'CGMM Loss': tensor(-5.4767), 'main_loss': tensor(-5.4767)} TE score: {'Complete Log Likelihood': tensor(-5.4767), 'True Log Likelihood': tensor(-1.2171), 'main_score': tensor(-5.4767)}
+Epoch: 4, TR loss: {'CGMM Loss': tensor(-5.4260), 'main_loss': tensor(-5.4260)} TR score: {'Complete Log Likelihood': tensor(-5.4260), 'True Log Likelihood': tensor(-1.1958), 'main_score': tensor(-5.4260)}, VL loss: {'CGMM Loss': tensor(-5.4257), 'main_loss': tensor(-5.4257)} VL score: {'Complete Log Likelihood': tensor(-5.4257), 'True Log Likelihood': tensor(-1.1959), 'main_score': tensor(-5.4257)}, TE loss: {'CGMM Loss': tensor(-5.4299), 'main_loss': tensor(-5.4299)} TE score: {'Complete Log Likelihood': tensor(-5.4299), 'True Log Likelihood': tensor(-1.2018), 'main_score': tensor(-5.4299)}
+Epoch: 5, TR loss: {'CGMM Loss': tensor(-5.3809), 'main_loss': tensor(-5.3809)} TR score: {'Complete Log Likelihood': tensor(-5.3809), 'True Log Likelihood': tensor(-1.1843), 'main_score': tensor(-5.3809)}, VL loss: {'CGMM Loss': tensor(-5.3808), 'main_loss': tensor(-5.3808)} VL score: {'Complete Log Likelihood': tensor(-5.3808), 'True Log Likelihood': tensor(-1.1845), 'main_score': tensor(-5.3808)}, TE loss: {'CGMM Loss': tensor(-5.3850), 'main_loss': tensor(-5.3850)} TE score: {'Complete Log Likelihood': tensor(-5.3850), 'True Log Likelihood': tensor(-1.1904), 'main_score': tensor(-5.3850)}
+Epoch: 6, TR loss: {'CGMM Loss': tensor(-5.3369), 'main_loss': tensor(-5.3369)} TR score: {'Complete Log Likelihood': tensor(-5.3369), 'True Log Likelihood': tensor(-1.1759), 'main_score': tensor(-5.3369)}, VL loss: {'CGMM Loss': tensor(-5.3370), 'main_loss': tensor(-5.3370)} VL score: {'Complete Log Likelihood': tensor(-5.3370), 'True Log Likelihood': tensor(-1.1761), 'main_score': tensor(-5.3370)}, TE loss: {'CGMM Loss': tensor(-5.3413), 'main_loss': tensor(-5.3413)} TE score: {'Complete Log Likelihood': tensor(-5.3413), 'True Log Likelihood': tensor(-1.1821), 'main_score': tensor(-5.3413)}
+Epoch: 7, TR loss: {'CGMM Loss': tensor(-5.2936), 'main_loss': tensor(-5.2936)} TR score: {'Complete Log Likelihood': tensor(-5.2936), 'True Log Likelihood': tensor(-1.1698), 'main_score': tensor(-5.2936)}, VL loss: {'CGMM Loss': tensor(-5.2938), 'main_loss': tensor(-5.2938)} VL score: {'Complete Log Likelihood': tensor(-5.2938), 'True Log Likelihood': tensor(-1.1701), 'main_score': tensor(-5.2938)}, TE loss: {'CGMM Loss': tensor(-5.2981), 'main_loss': tensor(-5.2981)} TE score: {'Complete Log Likelihood': tensor(-5.2981), 'True Log Likelihood': tensor(-1.1761), 'main_score': tensor(-5.2981)}
+Epoch: 8, TR loss: {'CGMM Loss': tensor(-5.2506), 'main_loss': tensor(-5.2506)} TR score: {'Complete Log Likelihood': tensor(-5.2506), 'True Log Likelihood': tensor(-1.1654), 'main_score': tensor(-5.2506)}, VL loss: {'CGMM Loss': tensor(-5.2510), 'main_loss': tensor(-5.2510)} VL score: {'Complete Log Likelihood': tensor(-5.2510), 'True Log Likelihood': tensor(-1.1658), 'main_score': tensor(-5.2510)}, TE loss: {'CGMM Loss': tensor(-5.2553), 'main_loss': tensor(-5.2553)} TE score: {'Complete Log Likelihood': tensor(-5.2553), 'True Log Likelihood': tensor(-1.1718), 'main_score': tensor(-5.2553)}
+Epoch: 9, TR loss: {'CGMM Loss': tensor(-5.2078), 'main_loss': tensor(-5.2078)} TR score: {'Complete Log Likelihood': tensor(-5.2078), 'True Log Likelihood': tensor(-1.1621), 'main_score': tensor(-5.2078)}, VL loss: {'CGMM Loss': tensor(-5.2083), 'main_loss': tensor(-5.2083)} VL score: {'Complete Log Likelihood': tensor(-5.2083), 'True Log Likelihood': tensor(-1.1625), 'main_score': tensor(-5.2083)}, TE loss: {'CGMM Loss': tensor(-5.2127), 'main_loss': tensor(-5.2127)} TE score: {'Complete Log Likelihood': tensor(-5.2127), 'True Log Likelihood': tensor(-1.1685), 'main_score': tensor(-5.2127)}
+Chosen is TR loss: {'CGMM Loss': tensor(-5.2078), 'main_loss': tensor(-5.2078)} TR score: {'Complete Log Likelihood': tensor(-5.2078), 'True Log Likelihood': tensor(-1.1621), 'main_score': tensor(-5.2078)}, VL loss: {'CGMM Loss': tensor(-5.2083), 'main_loss': tensor(-5.2083)} VL score: {'Complete Log Likelihood': tensor(-5.2083), 'True Log Likelihood': tensor(-1.1625), 'main_score': tensor(-5.2083)} TE loss: {'CGMM Loss': tensor(-5.2127), 'main_loss': tensor(-5.2127)} TE score: {'Complete Log Likelihood': tensor(-5.2127), 'True Log Likelihood': tensor(-1.1685), 'main_score': tensor(-5.2127)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_training_epoch_end --> Avg: 0.00010559558868408203 s, Total: 0:00:00.001056 
+	 on_eval_epoch_end --> Avg: 6.228504758892637e-05 s, Total: 0:00:00.002055 
+	 on_training_batch_end --> Avg: 3.6791214576134314e-05 s, Total: 0:00:00.119571 
+	 on_eval_batch_end --> Avg: 3.150949192025606e-05 s, Total: 0:00:00.139682 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 0.0019154524129768003 s, Total: 0:00:14.716421 
+	 on_training_epoch_end --> Avg: 6.327629089355468e-05 s, Total: 0:00:00.000633 
+	 on_eval_epoch_end --> Avg: 3.892725164240057e-05 s, Total: 0:00:00.001285 
+
+CGMMOptimizer 
+ 
+	 on_training_epoch_end --> Avg: 0.0004753828048706055 s, Total: 0:00:00.004754 
+	 on_eval_epoch_end --> Avg: 1.4557982936049953e-05 s, Total: 0:00:00.000480 
+
+Plotter 
+ 
+	 on_fit_end --> Avg: 0.0014536380767822266 s, Total: 0:00:00.001454 
+	 on_epoch_end --> Avg: 0.0013795137405395509 s, Total: 0:00:00.013795 
+
+EngineCallback 
+ 
+	 on_forward --> Avg: 0.012206307553568498 s, Total: 0:01:33.781061 
+	 on_epoch_end --> Avg: 0.011347508430480957 s, Total: 0:00:00.113475 
+	 on_fetch_data --> Avg: 0.008053870618801074 s, Total: 0:01:01.877888 
+
+Total time of the experiment: 0:02:50.773610 
+ 
+************************************************************
+Epoch: 0, TR loss: {'CGMM Loss': tensor(-5.7858), 'main_loss': tensor(-5.7858)} TR score: {'Complete Log Likelihood': tensor(-5.7858), 'True Log Likelihood': tensor(-1.3138), 'main_score': tensor(-5.7858)}, VL loss: {'CGMM Loss': tensor(-5.7835), 'main_loss': tensor(-5.7835)} VL score: {'Complete Log Likelihood': tensor(-5.7835), 'True Log Likelihood': tensor(-1.3132), 'main_score': tensor(-5.7835)}, TE loss: {'CGMM Loss': tensor(-5.7887), 'main_loss': tensor(-5.7887)} TE score: {'Complete Log Likelihood': tensor(-5.7887), 'True Log Likelihood': tensor(-1.3189), 'main_score': tensor(-5.7887)}
+Epoch: 1, TR loss: {'CGMM Loss': tensor(-5.7119), 'main_loss': tensor(-5.7119)} TR score: {'Complete Log Likelihood': tensor(-5.7119), 'True Log Likelihood': tensor(-1.2650), 'main_score': tensor(-5.7119)}, VL loss: {'CGMM Loss': tensor(-5.7099), 'main_loss': tensor(-5.7099)} VL score: {'Complete Log Likelihood': tensor(-5.7099), 'True Log Likelihood': tensor(-1.2645), 'main_score': tensor(-5.7099)}, TE loss: {'CGMM Loss': tensor(-5.7152), 'main_loss': tensor(-5.7152)} TE score: {'Complete Log Likelihood': tensor(-5.7152), 'True Log Likelihood': tensor(-1.2703), 'main_score': tensor(-5.7152)}
+Epoch: 2, TR loss: {'CGMM Loss': tensor(-5.6678), 'main_loss': tensor(-5.6678)} TR score: {'Complete Log Likelihood': tensor(-5.6678), 'True Log Likelihood': tensor(-1.2432), 'main_score': tensor(-5.6678)}, VL loss: {'CGMM Loss': tensor(-5.6659), 'main_loss': tensor(-5.6659)} VL score: {'Complete Log Likelihood': tensor(-5.6659), 'True Log Likelihood': tensor(-1.2428), 'main_score': tensor(-5.6659)}, TE loss: {'CGMM Loss': tensor(-5.6712), 'main_loss': tensor(-5.6712)} TE score: {'Complete Log Likelihood': tensor(-5.6712), 'True Log Likelihood': tensor(-1.2487), 'main_score': tensor(-5.6712)}
+Epoch: 3, TR loss: {'CGMM Loss': tensor(-5.6330), 'main_loss': tensor(-5.6330)} TR score: {'Complete Log Likelihood': tensor(-5.6330), 'True Log Likelihood': tensor(-1.2291), 'main_score': tensor(-5.6330)}, VL loss: {'CGMM Loss': tensor(-5.6313), 'main_loss': tensor(-5.6313)} VL score: {'Complete Log Likelihood': tensor(-5.6313), 'True Log Likelihood': tensor(-1.2288), 'main_score': tensor(-5.6313)}, TE loss: {'CGMM Loss': tensor(-5.6366), 'main_loss': tensor(-5.6366)} TE score: {'Complete Log Likelihood': tensor(-5.6366), 'True Log Likelihood': tensor(-1.2348), 'main_score': tensor(-5.6366)}
+Epoch: 4, TR loss: {'CGMM Loss': tensor(-5.6019), 'main_loss': tensor(-5.6019)} TR score: {'Complete Log Likelihood': tensor(-5.6019), 'True Log Likelihood': tensor(-1.2188), 'main_score': tensor(-5.6019)}, VL loss: {'CGMM Loss': tensor(-5.6004), 'main_loss': tensor(-5.6004)} VL score: {'Complete Log Likelihood': tensor(-5.6004), 'True Log Likelihood': tensor(-1.2186), 'main_score': tensor(-5.6004)}, TE loss: {'CGMM Loss': tensor(-5.6057), 'main_loss': tensor(-5.6057)} TE score: {'Complete Log Likelihood': tensor(-5.6057), 'True Log Likelihood': tensor(-1.2246), 'main_score': tensor(-5.6057)}
+Epoch: 5, TR loss: {'CGMM Loss': tensor(-5.5717), 'main_loss': tensor(-5.5717)} TR score: {'Complete Log Likelihood': tensor(-5.5717), 'True Log Likelihood': tensor(-1.2109), 'main_score': tensor(-5.5717)}, VL loss: {'CGMM Loss': tensor(-5.5703), 'main_loss': tensor(-5.5703)} VL score: {'Complete Log Likelihood': tensor(-5.5703), 'True Log Likelihood': tensor(-1.2107), 'main_score': tensor(-5.5703)}, TE loss: {'CGMM Loss': tensor(-5.5756), 'main_loss': tensor(-5.5756)} TE score: {'Complete Log Likelihood': tensor(-5.5756), 'True Log Likelihood': tensor(-1.2168), 'main_score': tensor(-5.5756)}
+Epoch: 6, TR loss: {'CGMM Loss': tensor(-5.5399), 'main_loss': tensor(-5.5399)} TR score: {'Complete Log Likelihood': tensor(-5.5399), 'True Log Likelihood': tensor(-1.2044), 'main_score': tensor(-5.5399)}, VL loss: {'CGMM Loss': tensor(-5.5386), 'main_loss': tensor(-5.5386)} VL score: {'Complete Log Likelihood': tensor(-5.5386), 'True Log Likelihood': tensor(-1.2043), 'main_score': tensor(-5.5386)}, TE loss: {'CGMM Loss': tensor(-5.5440), 'main_loss': tensor(-5.5440)} TE score: {'Complete Log Likelihood': tensor(-5.5440), 'True Log Likelihood': tensor(-1.2103), 'main_score': tensor(-5.5440)}
+Epoch: 7, TR loss: {'CGMM Loss': tensor(-5.5044), 'main_loss': tensor(-5.5044)} TR score: {'Complete Log Likelihood': tensor(-5.5044), 'True Log Likelihood': tensor(-1.1986), 'main_score': tensor(-5.5044)}, VL loss: {'CGMM Loss': tensor(-5.5034), 'main_loss': tensor(-5.5034)} VL score: {'Complete Log Likelihood': tensor(-5.5034), 'True Log Likelihood': tensor(-1.1985), 'main_score': tensor(-5.5034)}, TE loss: {'CGMM Loss': tensor(-5.5087), 'main_loss': tensor(-5.5087)} TE score: {'Complete Log Likelihood': tensor(-5.5087), 'True Log Likelihood': tensor(-1.2045), 'main_score': tensor(-5.5087)}
+Epoch: 8, TR loss: {'CGMM Loss': tensor(-5.4639), 'main_loss': tensor(-5.4639)} TR score: {'Complete Log Likelihood': tensor(-5.4639), 'True Log Likelihood': tensor(-1.1931), 'main_score': tensor(-5.4639)}, VL loss: {'CGMM Loss': tensor(-5.4631), 'main_loss': tensor(-5.4631)} VL score: {'Complete Log Likelihood': tensor(-5.4631), 'True Log Likelihood': tensor(-1.1931), 'main_score': tensor(-5.4631)}, TE loss: {'CGMM Loss': tensor(-5.4684), 'main_loss': tensor(-5.4684)} TE score: {'Complete Log Likelihood': tensor(-5.4684), 'True Log Likelihood': tensor(-1.1991), 'main_score': tensor(-5.4684)}
+Epoch: 9, TR loss: {'CGMM Loss': tensor(-5.4175), 'main_loss': tensor(-5.4175)} TR score: {'Complete Log Likelihood': tensor(-5.4175), 'True Log Likelihood': tensor(-1.1877), 'main_score': tensor(-5.4175)}, VL loss: {'CGMM Loss': tensor(-5.4169), 'main_loss': tensor(-5.4169)} VL score: {'Complete Log Likelihood': tensor(-5.4169), 'True Log Likelihood': tensor(-1.1878), 'main_score': tensor(-5.4169)}, TE loss: {'CGMM Loss': tensor(-5.4223), 'main_loss': tensor(-5.4223)} TE score: {'Complete Log Likelihood': tensor(-5.4223), 'True Log Likelihood': tensor(-1.1938), 'main_score': tensor(-5.4223)}
+Chosen is TR loss: {'CGMM Loss': tensor(-5.4175), 'main_loss': tensor(-5.4175)} TR score: {'Complete Log Likelihood': tensor(-5.4175), 'True Log Likelihood': tensor(-1.1877), 'main_score': tensor(-5.4175)}, VL loss: {'CGMM Loss': tensor(-5.4169), 'main_loss': tensor(-5.4169)} VL score: {'Complete Log Likelihood': tensor(-5.4169), 'True Log Likelihood': tensor(-1.1878), 'main_score': tensor(-5.4169)} TE loss: {'CGMM Loss': tensor(-5.4223), 'main_loss': tensor(-5.4223)} TE score: {'Complete Log Likelihood': tensor(-5.4223), 'True Log Likelihood': tensor(-1.1938), 'main_score': tensor(-5.4223)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_training_epoch_end --> Avg: 0.00010528564453125 s, Total: 0:00:00.001053 
+	 on_eval_epoch_end --> Avg: 6.0406598177823156e-05 s, Total: 0:00:00.001993 
+	 on_training_batch_end --> Avg: 3.599247565636268e-05 s, Total: 0:00:00.116976 
+	 on_eval_batch_end --> Avg: 2.9719335726844035e-05 s, Total: 0:00:00.131746 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 0.001974510926218466 s, Total: 0:00:15.170167 
+	 on_training_epoch_end --> Avg: 6.31570816040039e-05 s, Total: 0:00:00.000632 
+	 on_eval_epoch_end --> Avg: 3.915844541607481e-05 s, Total: 0:00:00.001292 
+
+CGMMOptimizer 
+ 
+	 on_training_epoch_end --> Avg: 0.0004947900772094727 s, Total: 0:00:00.004948 
+	 on_eval_epoch_end --> Avg: 1.4500184492631393e-05 s, Total: 0:00:00.000479 
+
+Plotter 
+ 
+	 on_fit_end --> Avg: 0.0016722679138183594 s, Total: 0:00:00.001672 
+	 on_epoch_end --> Avg: 0.0014740943908691407 s, Total: 0:00:00.014741 
+
+EngineCallback 
+ 
+	 on_forward --> Avg: 0.012427449086735556 s, Total: 0:01:35.480091 
+	 on_fetch_data --> Avg: 0.006938072289245041 s, Total: 0:00:53.305209 
+	 on_epoch_end --> Avg: 0.003518366813659668 s, Total: 0:00:00.035184 
+
+Total time of the experiment: 0:02:44.266183 
+ 
+************************************************************
+Epoch: 0, TR loss: {'CGMM Loss': tensor(-5.8802), 'main_loss': tensor(-5.8802)} TR score: {'Complete Log Likelihood': tensor(-5.8802), 'True Log Likelihood': tensor(-1.4007), 'main_score': tensor(-5.8802)}, VL loss: {'CGMM Loss': tensor(-5.8772), 'main_loss': tensor(-5.8772)} VL score: {'Complete Log Likelihood': tensor(-5.8772), 'True Log Likelihood': tensor(-1.3995), 'main_score': tensor(-5.8772)}, TE loss: {'CGMM Loss': tensor(-5.8827), 'main_loss': tensor(-5.8827)} TE score: {'Complete Log Likelihood': tensor(-5.8827), 'True Log Likelihood': tensor(-1.4062), 'main_score': tensor(-5.8827)}
+Epoch: 1, TR loss: {'CGMM Loss': tensor(-5.7961), 'main_loss': tensor(-5.7961)} TR score: {'Complete Log Likelihood': tensor(-5.7961), 'True Log Likelihood': tensor(-1.3347), 'main_score': tensor(-5.7961)}, VL loss: {'CGMM Loss': tensor(-5.7936), 'main_loss': tensor(-5.7936)} VL score: {'Complete Log Likelihood': tensor(-5.7936), 'True Log Likelihood': tensor(-1.3339), 'main_score': tensor(-5.7936)}, TE loss: {'CGMM Loss': tensor(-5.7981), 'main_loss': tensor(-5.7981)} TE score: {'Complete Log Likelihood': tensor(-5.7981), 'True Log Likelihood': tensor(-1.3398), 'main_score': tensor(-5.7981)}
+Epoch: 2, TR loss: {'CGMM Loss': tensor(-5.7305), 'main_loss': tensor(-5.7305)} TR score: {'Complete Log Likelihood': tensor(-5.7305), 'True Log Likelihood': tensor(-1.2943), 'main_score': tensor(-5.7305)}, VL loss: {'CGMM Loss': tensor(-5.7284), 'main_loss': tensor(-5.7284)} VL score: {'Complete Log Likelihood': tensor(-5.7284), 'True Log Likelihood': tensor(-1.2937), 'main_score': tensor(-5.7284)}, TE loss: {'CGMM Loss': tensor(-5.7326), 'main_loss': tensor(-5.7326)} TE score: {'Complete Log Likelihood': tensor(-5.7326), 'True Log Likelihood': tensor(-1.2995), 'main_score': tensor(-5.7326)}
+Epoch: 3, TR loss: {'CGMM Loss': tensor(-5.6784), 'main_loss': tensor(-5.6784)} TR score: {'Complete Log Likelihood': tensor(-5.6784), 'True Log Likelihood': tensor(-1.2696), 'main_score': tensor(-5.6784)}, VL loss: {'CGMM Loss': tensor(-5.6766), 'main_loss': tensor(-5.6766)} VL score: {'Complete Log Likelihood': tensor(-5.6766), 'True Log Likelihood': tensor(-1.2692), 'main_score': tensor(-5.6766)}, TE loss: {'CGMM Loss': tensor(-5.6808), 'main_loss': tensor(-5.6808)} TE score: {'Complete Log Likelihood': tensor(-5.6808), 'True Log Likelihood': tensor(-1.2749), 'main_score': tensor(-5.6808)}
+Epoch: 4, TR loss: {'CGMM Loss': tensor(-5.6353), 'main_loss': tensor(-5.6353)} TR score: {'Complete Log Likelihood': tensor(-5.6353), 'True Log Likelihood': tensor(-1.2544), 'main_score': tensor(-5.6353)}, VL loss: {'CGMM Loss': tensor(-5.6337), 'main_loss': tensor(-5.6337)} VL score: {'Complete Log Likelihood': tensor(-5.6337), 'True Log Likelihood': tensor(-1.2542), 'main_score': tensor(-5.6337)}, TE loss: {'CGMM Loss': tensor(-5.6378), 'main_loss': tensor(-5.6378)} TE score: {'Complete Log Likelihood': tensor(-5.6378), 'True Log Likelihood': tensor(-1.2598), 'main_score': tensor(-5.6378)}
+Epoch: 5, TR loss: {'CGMM Loss': tensor(-5.5971), 'main_loss': tensor(-5.5971)} TR score: {'Complete Log Likelihood': tensor(-5.5971), 'True Log Likelihood': tensor(-1.2443), 'main_score': tensor(-5.5971)}, VL loss: {'CGMM Loss': tensor(-5.5957), 'main_loss': tensor(-5.5957)} VL score: {'Complete Log Likelihood': tensor(-5.5957), 'True Log Likelihood': tensor(-1.2441), 'main_score': tensor(-5.5957)}, TE loss: {'CGMM Loss': tensor(-5.5998), 'main_loss': tensor(-5.5998)} TE score: {'Complete Log Likelihood': tensor(-5.5998), 'True Log Likelihood': tensor(-1.2498), 'main_score': tensor(-5.5998)}
+Epoch: 6, TR loss: {'CGMM Loss': tensor(-5.5617), 'main_loss': tensor(-5.5617)} TR score: {'Complete Log Likelihood': tensor(-5.5617), 'True Log Likelihood': tensor(-1.2369), 'main_score': tensor(-5.5617)}, VL loss: {'CGMM Loss': tensor(-5.5604), 'main_loss': tensor(-5.5604)} VL score: {'Complete Log Likelihood': tensor(-5.5604), 'True Log Likelihood': tensor(-1.2369), 'main_score': tensor(-5.5604)}, TE loss: {'CGMM Loss': tensor(-5.5645), 'main_loss': tensor(-5.5645)} TE score: {'Complete Log Likelihood': tensor(-5.5645), 'True Log Likelihood': tensor(-1.2425), 'main_score': tensor(-5.5645)}
+Epoch: 7, TR loss: {'CGMM Loss': tensor(-5.5285), 'main_loss': tensor(-5.5285)} TR score: {'Complete Log Likelihood': tensor(-5.5285), 'True Log Likelihood': tensor(-1.2314), 'main_score': tensor(-5.5285)}, VL loss: {'CGMM Loss': tensor(-5.5272), 'main_loss': tensor(-5.5272)} VL score: {'Complete Log Likelihood': tensor(-5.5272), 'True Log Likelihood': tensor(-1.2314), 'main_score': tensor(-5.5272)}, TE loss: {'CGMM Loss': tensor(-5.5314), 'main_loss': tensor(-5.5314)} TE score: {'Complete Log Likelihood': tensor(-5.5314), 'True Log Likelihood': tensor(-1.2370), 'main_score': tensor(-5.5314)}
+Epoch: 8, TR loss: {'CGMM Loss': tensor(-5.4967), 'main_loss': tensor(-5.4967)} TR score: {'Complete Log Likelihood': tensor(-5.4967), 'True Log Likelihood': tensor(-1.2272), 'main_score': tensor(-5.4967)}, VL loss: {'CGMM Loss': tensor(-5.4956), 'main_loss': tensor(-5.4956)} VL score: {'Complete Log Likelihood': tensor(-5.4956), 'True Log Likelihood': tensor(-1.2272), 'main_score': tensor(-5.4956)}, TE loss: {'CGMM Loss': tensor(-5.4998), 'main_loss': tensor(-5.4998)} TE score: {'Complete Log Likelihood': tensor(-5.4998), 'True Log Likelihood': tensor(-1.2328), 'main_score': tensor(-5.4998)}
+Epoch: 9, TR loss: {'CGMM Loss': tensor(-5.4658), 'main_loss': tensor(-5.4658)} TR score: {'Complete Log Likelihood': tensor(-5.4658), 'True Log Likelihood': tensor(-1.2238), 'main_score': tensor(-5.4658)}, VL loss: {'CGMM Loss': tensor(-5.4647), 'main_loss': tensor(-5.4647)} VL score: {'Complete Log Likelihood': tensor(-5.4647), 'True Log Likelihood': tensor(-1.2239), 'main_score': tensor(-5.4647)}, TE loss: {'CGMM Loss': tensor(-5.4690), 'main_loss': tensor(-5.4690)} TE score: {'Complete Log Likelihood': tensor(-5.4690), 'True Log Likelihood': tensor(-1.2295), 'main_score': tensor(-5.4690)}
+Chosen is TR loss: {'CGMM Loss': tensor(-5.4658), 'main_loss': tensor(-5.4658)} TR score: {'Complete Log Likelihood': tensor(-5.4658), 'True Log Likelihood': tensor(-1.2238), 'main_score': tensor(-5.4658)}, VL loss: {'CGMM Loss': tensor(-5.4647), 'main_loss': tensor(-5.4647)} VL score: {'Complete Log Likelihood': tensor(-5.4647), 'True Log Likelihood': tensor(-1.2239), 'main_score': tensor(-5.4647)} TE loss: {'CGMM Loss': tensor(-5.4690), 'main_loss': tensor(-5.4690)} TE score: {'Complete Log Likelihood': tensor(-5.4690), 'True Log Likelihood': tensor(-1.2295), 'main_score': tensor(-5.4690)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_training_epoch_end --> Avg: 0.00010306835174560547 s, Total: 0:00:00.001031 
+	 on_eval_epoch_end --> Avg: 6.229949719978102e-05 s, Total: 0:00:00.002056 
+	 on_training_batch_end --> Avg: 3.9460108830378606e-05 s, Total: 0:00:00.128245 
+	 on_eval_batch_end --> Avg: 3.261886706826597e-05 s, Total: 0:00:00.144599 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 0.0019512098933761976 s, Total: 0:00:14.991146 
+	 on_training_epoch_end --> Avg: 6.458759307861328e-05 s, Total: 0:00:00.000646 
+	 on_eval_epoch_end --> Avg: 3.981590270996094e-05 s, Total: 0:00:00.001314 
+
+CGMMOptimizer 
+ 
+	 on_training_epoch_end --> Avg: 0.00047607421875 s, Total: 0:00:00.004761 
+	 on_eval_epoch_end --> Avg: 1.4919223207415957e-05 s, Total: 0:00:00.000492 
+
+Plotter 
+ 
+	 on_fit_end --> Avg: 0.0017817020416259766 s, Total: 0:00:00.001782 
+	 on_epoch_end --> Avg: 0.0014327049255371093 s, Total: 0:00:00.014327 
+
+EngineCallback 
+ 
+	 on_forward --> Avg: 0.012346179166002136 s, Total: 0:01:34.855695 
+	 on_epoch_end --> Avg: 0.00919482707977295 s, Total: 0:00:00.091948 
+	 on_fetch_data --> Avg: 0.007813404209365854 s, Total: 0:01:00.030385 
+
+Total time of the experiment: 0:02:50.268426 
+ 
+************************************************************
+Epoch: 0, TR loss: {'CGMM Loss': tensor(-5.8024), 'main_loss': tensor(-5.8024)} TR score: {'Complete Log Likelihood': tensor(-5.8024), 'True Log Likelihood': tensor(-1.3118), 'main_score': tensor(-5.8024)}, VL loss: {'CGMM Loss': tensor(-5.8008), 'main_loss': tensor(-5.8008)} VL score: {'Complete Log Likelihood': tensor(-5.8008), 'True Log Likelihood': tensor(-1.3113), 'main_score': tensor(-5.8008)}, TE loss: {'CGMM Loss': tensor(-5.8050), 'main_loss': tensor(-5.8050)} TE score: {'Complete Log Likelihood': tensor(-5.8050), 'True Log Likelihood': tensor(-1.3169), 'main_score': tensor(-5.8050)}
+Epoch: 1, TR loss: {'CGMM Loss': tensor(-5.7279), 'main_loss': tensor(-5.7279)} TR score: {'Complete Log Likelihood': tensor(-5.7279), 'True Log Likelihood': tensor(-1.2630), 'main_score': tensor(-5.7279)}, VL loss: {'CGMM Loss': tensor(-5.7264), 'main_loss': tensor(-5.7264)} VL score: {'Complete Log Likelihood': tensor(-5.7264), 'True Log Likelihood': tensor(-1.2626), 'main_score': tensor(-5.7264)}, TE loss: {'CGMM Loss': tensor(-5.7308), 'main_loss': tensor(-5.7308)} TE score: {'Complete Log Likelihood': tensor(-5.7308), 'True Log Likelihood': tensor(-1.2684), 'main_score': tensor(-5.7308)}
+Epoch: 2, TR loss: {'CGMM Loss': tensor(-5.6812), 'main_loss': tensor(-5.6812)} TR score: {'Complete Log Likelihood': tensor(-5.6812), 'True Log Likelihood': tensor(-1.2393), 'main_score': tensor(-5.6812)}, VL loss: {'CGMM Loss': tensor(-5.6799), 'main_loss': tensor(-5.6799)} VL score: {'Complete Log Likelihood': tensor(-5.6799), 'True Log Likelihood': tensor(-1.2390), 'main_score': tensor(-5.6799)}, TE loss: {'CGMM Loss': tensor(-5.6843), 'main_loss': tensor(-5.6843)} TE score: {'Complete Log Likelihood': tensor(-5.6843), 'True Log Likelihood': tensor(-1.2449), 'main_score': tensor(-5.6843)}
+Epoch: 3, TR loss: {'CGMM Loss': tensor(-5.6451), 'main_loss': tensor(-5.6451)} TR score: {'Complete Log Likelihood': tensor(-5.6451), 'True Log Likelihood': tensor(-1.2239), 'main_score': tensor(-5.6451)}, VL loss: {'CGMM Loss': tensor(-5.6439), 'main_loss': tensor(-5.6439)} VL score: {'Complete Log Likelihood': tensor(-5.6439), 'True Log Likelihood': tensor(-1.2237), 'main_score': tensor(-5.6439)}, TE loss: {'CGMM Loss': tensor(-5.6484), 'main_loss': tensor(-5.6484)} TE score: {'Complete Log Likelihood': tensor(-5.6484), 'True Log Likelihood': tensor(-1.2296), 'main_score': tensor(-5.6484)}
+Epoch: 4, TR loss: {'CGMM Loss': tensor(-5.6145), 'main_loss': tensor(-5.6145)} TR score: {'Complete Log Likelihood': tensor(-5.6145), 'True Log Likelihood': tensor(-1.2126), 'main_score': tensor(-5.6145)}, VL loss: {'CGMM Loss': tensor(-5.6134), 'main_loss': tensor(-5.6134)} VL score: {'Complete Log Likelihood': tensor(-5.6134), 'True Log Likelihood': tensor(-1.2124), 'main_score': tensor(-5.6134)}, TE loss: {'CGMM Loss': tensor(-5.6179), 'main_loss': tensor(-5.6179)} TE score: {'Complete Log Likelihood': tensor(-5.6179), 'True Log Likelihood': tensor(-1.2184), 'main_score': tensor(-5.6179)}
+Epoch: 5, TR loss: {'CGMM Loss': tensor(-5.5875), 'main_loss': tensor(-5.5875)} TR score: {'Complete Log Likelihood': tensor(-5.5875), 'True Log Likelihood': tensor(-1.2045), 'main_score': tensor(-5.5875)}, VL loss: {'CGMM Loss': tensor(-5.5865), 'main_loss': tensor(-5.5865)} VL score: {'Complete Log Likelihood': tensor(-5.5865), 'True Log Likelihood': tensor(-1.2044), 'main_score': tensor(-5.5865)}, TE loss: {'CGMM Loss': tensor(-5.5911), 'main_loss': tensor(-5.5911)} TE score: {'Complete Log Likelihood': tensor(-5.5911), 'True Log Likelihood': tensor(-1.2104), 'main_score': tensor(-5.5911)}
+Epoch: 6, TR loss: {'CGMM Loss': tensor(-5.5626), 'main_loss': tensor(-5.5626)} TR score: {'Complete Log Likelihood': tensor(-5.5626), 'True Log Likelihood': tensor(-1.1986), 'main_score': tensor(-5.5626)}, VL loss: {'CGMM Loss': tensor(-5.5616), 'main_loss': tensor(-5.5616)} VL score: {'Complete Log Likelihood': tensor(-5.5616), 'True Log Likelihood': tensor(-1.1985), 'main_score': tensor(-5.5616)}, TE loss: {'CGMM Loss': tensor(-5.5663), 'main_loss': tensor(-5.5663)} TE score: {'Complete Log Likelihood': tensor(-5.5663), 'True Log Likelihood': tensor(-1.2046), 'main_score': tensor(-5.5663)}
+Epoch: 7, TR loss: {'CGMM Loss': tensor(-5.5381), 'main_loss': tensor(-5.5381)} TR score: {'Complete Log Likelihood': tensor(-5.5381), 'True Log Likelihood': tensor(-1.1941), 'main_score': tensor(-5.5381)}, VL loss: {'CGMM Loss': tensor(-5.5372), 'main_loss': tensor(-5.5372)} VL score: {'Complete Log Likelihood': tensor(-5.5372), 'True Log Likelihood': tensor(-1.1941), 'main_score': tensor(-5.5372)}, TE loss: {'CGMM Loss': tensor(-5.5419), 'main_loss': tensor(-5.5419)} TE score: {'Complete Log Likelihood': tensor(-5.5419), 'True Log Likelihood': tensor(-1.2001), 'main_score': tensor(-5.5419)}
+Epoch: 8, TR loss: {'CGMM Loss': tensor(-5.5131), 'main_loss': tensor(-5.5131)} TR score: {'Complete Log Likelihood': tensor(-5.5131), 'True Log Likelihood': tensor(-1.1904), 'main_score': tensor(-5.5131)}, VL loss: {'CGMM Loss': tensor(-5.5122), 'main_loss': tensor(-5.5122)} VL score: {'Complete Log Likelihood': tensor(-5.5122), 'True Log Likelihood': tensor(-1.1904), 'main_score': tensor(-5.5122)}, TE loss: {'CGMM Loss': tensor(-5.5170), 'main_loss': tensor(-5.5170)} TE score: {'Complete Log Likelihood': tensor(-5.5170), 'True Log Likelihood': tensor(-1.1965), 'main_score': tensor(-5.5170)}
+Epoch: 9, TR loss: {'CGMM Loss': tensor(-5.4868), 'main_loss': tensor(-5.4868)} TR score: {'Complete Log Likelihood': tensor(-5.4868), 'True Log Likelihood': tensor(-1.1872), 'main_score': tensor(-5.4868)}, VL loss: {'CGMM Loss': tensor(-5.4860), 'main_loss': tensor(-5.4860)} VL score: {'Complete Log Likelihood': tensor(-5.4860), 'True Log Likelihood': tensor(-1.1872), 'main_score': tensor(-5.4860)}, TE loss: {'CGMM Loss': tensor(-5.4908), 'main_loss': tensor(-5.4908)} TE score: {'Complete Log Likelihood': tensor(-5.4908), 'True Log Likelihood': tensor(-1.1933), 'main_score': tensor(-5.4908)}
+Chosen is TR loss: {'CGMM Loss': tensor(-5.4868), 'main_loss': tensor(-5.4868)} TR score: {'Complete Log Likelihood': tensor(-5.4868), 'True Log Likelihood': tensor(-1.1872), 'main_score': tensor(-5.4868)}, VL loss: {'CGMM Loss': tensor(-5.4860), 'main_loss': tensor(-5.4860)} VL score: {'Complete Log Likelihood': tensor(-5.4860), 'True Log Likelihood': tensor(-1.1872), 'main_score': tensor(-5.4860)} TE loss: {'CGMM Loss': tensor(-5.4908), 'main_loss': tensor(-5.4908)} TE score: {'Complete Log Likelihood': tensor(-5.4908), 'True Log Likelihood': tensor(-1.1933), 'main_score': tensor(-5.4908)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_training_epoch_end --> Avg: 0.00010385513305664063 s, Total: 0:00:00.001039 
+	 on_eval_epoch_end --> Avg: 6.23283964214903e-05 s, Total: 0:00:00.002057 
+	 on_training_batch_end --> Avg: 3.784788571871244e-05 s, Total: 0:00:00.123006 
+	 on_eval_batch_end --> Avg: 3.5032256849458036e-05 s, Total: 0:00:00.155298 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 0.0019570646319525264 s, Total: 0:00:15.036128 
+	 on_training_epoch_end --> Avg: 6.120204925537109e-05 s, Total: 0:00:00.000612 
+	 on_eval_epoch_end --> Avg: 3.8999499696673766e-05 s, Total: 0:00:00.001287 
+
+CGMMOptimizer 
+ 
+	 on_training_epoch_end --> Avg: 0.0004992485046386719 s, Total: 0:00:00.004992 
+	 on_eval_epoch_end --> Avg: 1.4702479044596354e-05 s, Total: 0:00:00.000485 
+
+Plotter 
+ 
+	 on_fit_end --> Avg: 0.001577138900756836 s, Total: 0:00:00.001577 
+	 on_epoch_end --> Avg: 0.0015395879745483398 s, Total: 0:00:00.015396 
+
+EngineCallback 
+ 
+	 on_forward --> Avg: 0.0123077699111865 s, Total: 0:01:34.560596 
+	 on_epoch_end --> Avg: 0.011221575736999511 s, Total: 0:00:00.112216 
+	 on_fetch_data --> Avg: 0.007397677832308899 s, Total: 0:00:56.836359 
+
+Total time of the experiment: 0:02:46.851047 
+ 
+************************************************************
+Epoch: 0, TR loss: {'CGMM Loss': tensor(-5.7208), 'main_loss': tensor(-5.7208)} TR score: {'Complete Log Likelihood': tensor(-5.7208), 'True Log Likelihood': tensor(-1.3094), 'main_score': tensor(-5.7208)}, VL loss: {'CGMM Loss': tensor(-5.7189), 'main_loss': tensor(-5.7189)} VL score: {'Complete Log Likelihood': tensor(-5.7189), 'True Log Likelihood': tensor(-1.3089), 'main_score': tensor(-5.7189)}, TE loss: {'CGMM Loss': tensor(-5.7238), 'main_loss': tensor(-5.7238)} TE score: {'Complete Log Likelihood': tensor(-5.7238), 'True Log Likelihood': tensor(-1.3145), 'main_score': tensor(-5.7238)}
+Epoch: 1, TR loss: {'CGMM Loss': tensor(-5.6320), 'main_loss': tensor(-5.6320)} TR score: {'Complete Log Likelihood': tensor(-5.6320), 'True Log Likelihood': tensor(-1.2561), 'main_score': tensor(-5.6320)}, VL loss: {'CGMM Loss': tensor(-5.6301), 'main_loss': tensor(-5.6301)} VL score: {'Complete Log Likelihood': tensor(-5.6301), 'True Log Likelihood': tensor(-1.2555), 'main_score': tensor(-5.6301)}, TE loss: {'CGMM Loss': tensor(-5.6354), 'main_loss': tensor(-5.6354)} TE score: {'Complete Log Likelihood': tensor(-5.6354), 'True Log Likelihood': tensor(-1.2615), 'main_score': tensor(-5.6354)}
+Epoch: 2, TR loss: {'CGMM Loss': tensor(-5.5757), 'main_loss': tensor(-5.5757)} TR score: {'Complete Log Likelihood': tensor(-5.5757), 'True Log Likelihood': tensor(-1.2294), 'main_score': tensor(-5.5757)}, VL loss: {'CGMM Loss': tensor(-5.5740), 'main_loss': tensor(-5.5740)} VL score: {'Complete Log Likelihood': tensor(-5.5740), 'True Log Likelihood': tensor(-1.2289), 'main_score': tensor(-5.5740)}, TE loss: {'CGMM Loss': tensor(-5.5794), 'main_loss': tensor(-5.5794)} TE score: {'Complete Log Likelihood': tensor(-5.5794), 'True Log Likelihood': tensor(-1.2351), 'main_score': tensor(-5.5794)}
+Epoch: 3, TR loss: {'CGMM Loss': tensor(-5.5322), 'main_loss': tensor(-5.5322)} TR score: {'Complete Log Likelihood': tensor(-5.5322), 'True Log Likelihood': tensor(-1.2110), 'main_score': tensor(-5.5322)}, VL loss: {'CGMM Loss': tensor(-5.5307), 'main_loss': tensor(-5.5307)} VL score: {'Complete Log Likelihood': tensor(-5.5307), 'True Log Likelihood': tensor(-1.2107), 'main_score': tensor(-5.5307)}, TE loss: {'CGMM Loss': tensor(-5.5361), 'main_loss': tensor(-5.5361)} TE score: {'Complete Log Likelihood': tensor(-5.5361), 'True Log Likelihood': tensor(-1.2168), 'main_score': tensor(-5.5361)}
+Epoch: 4, TR loss: {'CGMM Loss': tensor(-5.4979), 'main_loss': tensor(-5.4979)} TR score: {'Complete Log Likelihood': tensor(-5.4979), 'True Log Likelihood': tensor(-1.1985), 'main_score': tensor(-5.4979)}, VL loss: {'CGMM Loss': tensor(-5.4964), 'main_loss': tensor(-5.4964)} VL score: {'Complete Log Likelihood': tensor(-5.4964), 'True Log Likelihood': tensor(-1.1982), 'main_score': tensor(-5.4964)}, TE loss: {'CGMM Loss': tensor(-5.5019), 'main_loss': tensor(-5.5019)} TE score: {'Complete Log Likelihood': tensor(-5.5019), 'True Log Likelihood': tensor(-1.2044), 'main_score': tensor(-5.5019)}
+Epoch: 5, TR loss: {'CGMM Loss': tensor(-5.4685), 'main_loss': tensor(-5.4685)} TR score: {'Complete Log Likelihood': tensor(-5.4685), 'True Log Likelihood': tensor(-1.1892), 'main_score': tensor(-5.4685)}, VL loss: {'CGMM Loss': tensor(-5.4671), 'main_loss': tensor(-5.4671)} VL score: {'Complete Log Likelihood': tensor(-5.4671), 'True Log Likelihood': tensor(-1.1890), 'main_score': tensor(-5.4671)}, TE loss: {'CGMM Loss': tensor(-5.4726), 'main_loss': tensor(-5.4726)} TE score: {'Complete Log Likelihood': tensor(-5.4726), 'True Log Likelihood': tensor(-1.1953), 'main_score': tensor(-5.4726)}
+Epoch: 6, TR loss: {'CGMM Loss': tensor(-5.4413), 'main_loss': tensor(-5.4413)} TR score: {'Complete Log Likelihood': tensor(-5.4413), 'True Log Likelihood': tensor(-1.1817), 'main_score': tensor(-5.4413)}, VL loss: {'CGMM Loss': tensor(-5.4400), 'main_loss': tensor(-5.4400)} VL score: {'Complete Log Likelihood': tensor(-5.4400), 'True Log Likelihood': tensor(-1.1816), 'main_score': tensor(-5.4400)}, TE loss: {'CGMM Loss': tensor(-5.4455), 'main_loss': tensor(-5.4455)} TE score: {'Complete Log Likelihood': tensor(-5.4455), 'True Log Likelihood': tensor(-1.1878), 'main_score': tensor(-5.4455)}
+Epoch: 7, TR loss: {'CGMM Loss': tensor(-5.4143), 'main_loss': tensor(-5.4143)} TR score: {'Complete Log Likelihood': tensor(-5.4143), 'True Log Likelihood': tensor(-1.1749), 'main_score': tensor(-5.4143)}, VL loss: {'CGMM Loss': tensor(-5.4132), 'main_loss': tensor(-5.4132)} VL score: {'Complete Log Likelihood': tensor(-5.4132), 'True Log Likelihood': tensor(-1.1748), 'main_score': tensor(-5.4132)}, TE loss: {'CGMM Loss': tensor(-5.4186), 'main_loss': tensor(-5.4186)} TE score: {'Complete Log Likelihood': tensor(-5.4186), 'True Log Likelihood': tensor(-1.1810), 'main_score': tensor(-5.4186)}
+Epoch: 8, TR loss: {'CGMM Loss': tensor(-5.3867), 'main_loss': tensor(-5.3867)} TR score: {'Complete Log Likelihood': tensor(-5.3867), 'True Log Likelihood': tensor(-1.1683), 'main_score': tensor(-5.3867)}, VL loss: {'CGMM Loss': tensor(-5.3856), 'main_loss': tensor(-5.3856)} VL score: {'Complete Log Likelihood': tensor(-5.3856), 'True Log Likelihood': tensor(-1.1683), 'main_score': tensor(-5.3856)}, TE loss: {'CGMM Loss': tensor(-5.3911), 'main_loss': tensor(-5.3911)} TE score: {'Complete Log Likelihood': tensor(-5.3911), 'True Log Likelihood': tensor(-1.1745), 'main_score': tensor(-5.3911)}
+Epoch: 9, TR loss: {'CGMM Loss': tensor(-5.3580), 'main_loss': tensor(-5.3580)} TR score: {'Complete Log Likelihood': tensor(-5.3580), 'True Log Likelihood': tensor(-1.1619), 'main_score': tensor(-5.3580)}, VL loss: {'CGMM Loss': tensor(-5.3570), 'main_loss': tensor(-5.3570)} VL score: {'Complete Log Likelihood': tensor(-5.3570), 'True Log Likelihood': tensor(-1.1619), 'main_score': tensor(-5.3570)}, TE loss: {'CGMM Loss': tensor(-5.3625), 'main_loss': tensor(-5.3625)} TE score: {'Complete Log Likelihood': tensor(-5.3625), 'True Log Likelihood': tensor(-1.1681), 'main_score': tensor(-5.3625)}
+Chosen is TR loss: {'CGMM Loss': tensor(-5.3580), 'main_loss': tensor(-5.3580)} TR score: {'Complete Log Likelihood': tensor(-5.3580), 'True Log Likelihood': tensor(-1.1619), 'main_score': tensor(-5.3580)}, VL loss: {'CGMM Loss': tensor(-5.3570), 'main_loss': tensor(-5.3570)} VL score: {'Complete Log Likelihood': tensor(-5.3570), 'True Log Likelihood': tensor(-1.1619), 'main_score': tensor(-5.3570)} TE loss: {'CGMM Loss': tensor(-5.3625), 'main_loss': tensor(-5.3625)} TE score: {'Complete Log Likelihood': tensor(-5.3625), 'True Log Likelihood': tensor(-1.1681), 'main_score': tensor(-5.3625)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_training_epoch_end --> Avg: 0.00010547637939453124 s, Total: 0:00:00.001055 
+	 on_eval_epoch_end --> Avg: 5.917838125517874e-05 s, Total: 0:00:00.001953 
+	 on_training_batch_end --> Avg: 3.439441094031701e-05 s, Total: 0:00:00.111782 
+	 on_eval_batch_end --> Avg: 3.321542445139129e-05 s, Total: 0:00:00.147244 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 0.0019256727592749288 s, Total: 0:00:14.794944 
+	 on_training_epoch_end --> Avg: 6.344318389892579e-05 s, Total: 0:00:00.000634 
+	 on_eval_epoch_end --> Avg: 4.1853297840465196e-05 s, Total: 0:00:00.001381 
+
+CGMMOptimizer 
+ 
+	 on_training_epoch_end --> Avg: 0.0004695892333984375 s, Total: 0:00:00.004696 
+	 on_eval_epoch_end --> Avg: 1.3705455895626184e-05 s, Total: 0:00:00.000452 
+
+Plotter 
+ 
+	 on_fit_end --> Avg: 0.0014057159423828125 s, Total: 0:00:00.001406 
+	 on_epoch_end --> Avg: 0.001354384422302246 s, Total: 0:00:00.013544 
+
+EngineCallback 
+ 
+	 on_forward --> Avg: 0.01229387643544233 s, Total: 0:01:34.453853 
+	 on_fetch_data --> Avg: 0.008100805409203186 s, Total: 0:01:02.238488 
+	 on_epoch_end --> Avg: 0.006351184844970703 s, Total: 0:00:00.063512 
+
+Total time of the experiment: 0:02:51.834943 
+ 
+************************************************************
+Epoch: 0, TR loss: {'CGMM Loss': tensor(-5.5100), 'main_loss': tensor(-5.5100)} TR score: {'Complete Log Likelihood': tensor(-5.5100), 'True Log Likelihood': tensor(-1.3149), 'main_score': tensor(-5.5100)}, VL loss: {'CGMM Loss': tensor(-5.5073), 'main_loss': tensor(-5.5073)} VL score: {'Complete Log Likelihood': tensor(-5.5073), 'True Log Likelihood': tensor(-1.3142), 'main_score': tensor(-5.5073)}, TE loss: {'CGMM Loss': tensor(-5.5127), 'main_loss': tensor(-5.5127)} TE score: {'Complete Log Likelihood': tensor(-5.5127), 'True Log Likelihood': tensor(-1.3202), 'main_score': tensor(-5.5127)}
+Epoch: 1, TR loss: {'CGMM Loss': tensor(-5.4070), 'main_loss': tensor(-5.4070)} TR score: {'Complete Log Likelihood': tensor(-5.4070), 'True Log Likelihood': tensor(-1.2409), 'main_score': tensor(-5.4070)}, VL loss: {'CGMM Loss': tensor(-5.4046), 'main_loss': tensor(-5.4046)} VL score: {'Complete Log Likelihood': tensor(-5.4046), 'True Log Likelihood': tensor(-1.2404), 'main_score': tensor(-5.4046)}, TE loss: {'CGMM Loss': tensor(-5.4101), 'main_loss': tensor(-5.4101)} TE score: {'Complete Log Likelihood': tensor(-5.4101), 'True Log Likelihood': tensor(-1.2465), 'main_score': tensor(-5.4101)}
+Epoch: 2, TR loss: {'CGMM Loss': tensor(-5.3499), 'main_loss': tensor(-5.3499)} TR score: {'Complete Log Likelihood': tensor(-5.3499), 'True Log Likelihood': tensor(-1.2078), 'main_score': tensor(-5.3499)}, VL loss: {'CGMM Loss': tensor(-5.3478), 'main_loss': tensor(-5.3478)} VL score: {'Complete Log Likelihood': tensor(-5.3478), 'True Log Likelihood': tensor(-1.2075), 'main_score': tensor(-5.3478)}, TE loss: {'CGMM Loss': tensor(-5.3533), 'main_loss': tensor(-5.3533)} TE score: {'Complete Log Likelihood': tensor(-5.3533), 'True Log Likelihood': tensor(-1.2137), 'main_score': tensor(-5.3533)}
+Epoch: 3, TR loss: {'CGMM Loss': tensor(-5.3044), 'main_loss': tensor(-5.3044)} TR score: {'Complete Log Likelihood': tensor(-5.3044), 'True Log Likelihood': tensor(-1.1854), 'main_score': tensor(-5.3044)}, VL loss: {'CGMM Loss': tensor(-5.3026), 'main_loss': tensor(-5.3026)} VL score: {'Complete Log Likelihood': tensor(-5.3026), 'True Log Likelihood': tensor(-1.1853), 'main_score': tensor(-5.3026)}, TE loss: {'CGMM Loss': tensor(-5.3081), 'main_loss': tensor(-5.3081)} TE score: {'Complete Log Likelihood': tensor(-5.3081), 'True Log Likelihood': tensor(-1.1915), 'main_score': tensor(-5.3081)}
+Epoch: 4, TR loss: {'CGMM Loss': tensor(-5.2664), 'main_loss': tensor(-5.2664)} TR score: {'Complete Log Likelihood': tensor(-5.2664), 'True Log Likelihood': tensor(-1.1697), 'main_score': tensor(-5.2664)}, VL loss: {'CGMM Loss': tensor(-5.2648), 'main_loss': tensor(-5.2648)} VL score: {'Complete Log Likelihood': tensor(-5.2648), 'True Log Likelihood': tensor(-1.1698), 'main_score': tensor(-5.2648)}, TE loss: {'CGMM Loss': tensor(-5.2703), 'main_loss': tensor(-5.2703)} TE score: {'Complete Log Likelihood': tensor(-5.2703), 'True Log Likelihood': tensor(-1.1760), 'main_score': tensor(-5.2703)}
+Epoch: 5, TR loss: {'CGMM Loss': tensor(-5.2338), 'main_loss': tensor(-5.2338)} TR score: {'Complete Log Likelihood': tensor(-5.2338), 'True Log Likelihood': tensor(-1.1587), 'main_score': tensor(-5.2338)}, VL loss: {'CGMM Loss': tensor(-5.2324), 'main_loss': tensor(-5.2324)} VL score: {'Complete Log Likelihood': tensor(-5.2324), 'True Log Likelihood': tensor(-1.1589), 'main_score': tensor(-5.2324)}, TE loss: {'CGMM Loss': tensor(-5.2379), 'main_loss': tensor(-5.2379)} TE score: {'Complete Log Likelihood': tensor(-5.2379), 'True Log Likelihood': tensor(-1.1651), 'main_score': tensor(-5.2379)}
+Epoch: 6, TR loss: {'CGMM Loss': tensor(-5.2051), 'main_loss': tensor(-5.2051)} TR score: {'Complete Log Likelihood': tensor(-5.2051), 'True Log Likelihood': tensor(-1.1510), 'main_score': tensor(-5.2051)}, VL loss: {'CGMM Loss': tensor(-5.2039), 'main_loss': tensor(-5.2039)} VL score: {'Complete Log Likelihood': tensor(-5.2039), 'True Log Likelihood': tensor(-1.1513), 'main_score': tensor(-5.2039)}, TE loss: {'CGMM Loss': tensor(-5.2094), 'main_loss': tensor(-5.2094)} TE score: {'Complete Log Likelihood': tensor(-5.2094), 'True Log Likelihood': tensor(-1.1574), 'main_score': tensor(-5.2094)}
+Epoch: 7, TR loss: {'CGMM Loss': tensor(-5.1791), 'main_loss': tensor(-5.1791)} TR score: {'Complete Log Likelihood': tensor(-5.1791), 'True Log Likelihood': tensor(-1.1454), 'main_score': tensor(-5.1791)}, VL loss: {'CGMM Loss': tensor(-5.1780), 'main_loss': tensor(-5.1780)} VL score: {'Complete Log Likelihood': tensor(-5.1780), 'True Log Likelihood': tensor(-1.1458), 'main_score': tensor(-5.1780)}, TE loss: {'CGMM Loss': tensor(-5.1835), 'main_loss': tensor(-5.1835)} TE score: {'Complete Log Likelihood': tensor(-5.1835), 'True Log Likelihood': tensor(-1.1519), 'main_score': tensor(-5.1835)}
+Epoch: 8, TR loss: {'CGMM Loss': tensor(-5.1549), 'main_loss': tensor(-5.1549)} TR score: {'Complete Log Likelihood': tensor(-5.1549), 'True Log Likelihood': tensor(-1.1414), 'main_score': tensor(-5.1549)}, VL loss: {'CGMM Loss': tensor(-5.1539), 'main_loss': tensor(-5.1539)} VL score: {'Complete Log Likelihood': tensor(-5.1539), 'True Log Likelihood': tensor(-1.1418), 'main_score': tensor(-5.1539)}, TE loss: {'CGMM Loss': tensor(-5.1594), 'main_loss': tensor(-5.1594)} TE score: {'Complete Log Likelihood': tensor(-5.1594), 'True Log Likelihood': tensor(-1.1479), 'main_score': tensor(-5.1594)}
+Epoch: 9, TR loss: {'CGMM Loss': tensor(-5.1318), 'main_loss': tensor(-5.1318)} TR score: {'Complete Log Likelihood': tensor(-5.1318), 'True Log Likelihood': tensor(-1.1384), 'main_score': tensor(-5.1318)}, VL loss: {'CGMM Loss': tensor(-5.1309), 'main_loss': tensor(-5.1309)} VL score: {'Complete Log Likelihood': tensor(-5.1309), 'True Log Likelihood': tensor(-1.1388), 'main_score': tensor(-5.1309)}, TE loss: {'CGMM Loss': tensor(-5.1364), 'main_loss': tensor(-5.1364)} TE score: {'Complete Log Likelihood': tensor(-5.1364), 'True Log Likelihood': tensor(-1.1449), 'main_score': tensor(-5.1364)}
+Chosen is TR loss: {'CGMM Loss': tensor(-5.1318), 'main_loss': tensor(-5.1318)} TR score: {'Complete Log Likelihood': tensor(-5.1318), 'True Log Likelihood': tensor(-1.1384), 'main_score': tensor(-5.1318)}, VL loss: {'CGMM Loss': tensor(-5.1309), 'main_loss': tensor(-5.1309)} VL score: {'Complete Log Likelihood': tensor(-5.1309), 'True Log Likelihood': tensor(-1.1388), 'main_score': tensor(-5.1309)} TE loss: {'CGMM Loss': tensor(-5.1364), 'main_loss': tensor(-5.1364)} TE score: {'Complete Log Likelihood': tensor(-5.1364), 'True Log Likelihood': tensor(-1.1449), 'main_score': tensor(-5.1364)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_training_epoch_end --> Avg: 9.770393371582032e-05 s, Total: 0:00:00.000977 
+	 on_eval_epoch_end --> Avg: 5.9445699055989586e-05 s, Total: 0:00:00.001962 
+	 on_training_batch_end --> Avg: 3.517004159780649e-05 s, Total: 0:00:00.114303 
+	 on_eval_batch_end --> Avg: 3.454014541278325e-05 s, Total: 0:00:00.153116 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 0.0019552744289836614 s, Total: 0:00:15.022373 
+	 on_training_epoch_end --> Avg: 5.934238433837891e-05 s, Total: 0:00:00.000593 
+	 on_eval_epoch_end --> Avg: 3.989537556966146e-05 s, Total: 0:00:00.001317 
+
+CGMMOptimizer 
+ 
+	 on_training_epoch_end --> Avg: 0.0005038022994995117 s, Total: 0:00:00.005038 
+	 on_eval_epoch_end --> Avg: 1.534548672762784e-05 s, Total: 0:00:00.000506 
+
+Plotter 
+ 
+	 on_fit_end --> Avg: 0.0017063617706298828 s, Total: 0:00:00.001706 
+	 on_epoch_end --> Avg: 0.001603555679321289 s, Total: 0:00:00.016036 
+
+EngineCallback 
+ 
+	 on_forward --> Avg: 0.012357998465275246 s, Total: 0:01:34.946502 
+	 on_epoch_end --> Avg: 0.01159684658050537 s, Total: 0:00:00.115968 
+	 on_fetch_data --> Avg: 0.007173391581978103 s, Total: 0:00:55.113168 
+
+Total time of the experiment: 0:02:45.493566 
+ 
+************************************************************
+Epoch: 0, TR loss: {'CGMM Loss': tensor(-5.8410), 'main_loss': tensor(-5.8410)} TR score: {'Complete Log Likelihood': tensor(-5.8410), 'True Log Likelihood': tensor(-1.3179), 'main_score': tensor(-5.8410)}, VL loss: {'CGMM Loss': tensor(-5.8390), 'main_loss': tensor(-5.8390)} VL score: {'Complete Log Likelihood': tensor(-5.8390), 'True Log Likelihood': tensor(-1.3174), 'main_score': tensor(-5.8390)}, TE loss: {'CGMM Loss': tensor(-5.8438), 'main_loss': tensor(-5.8438)} TE score: {'Complete Log Likelihood': tensor(-5.8438), 'True Log Likelihood': tensor(-1.3230), 'main_score': tensor(-5.8438)}
+Epoch: 1, TR loss: {'CGMM Loss': tensor(-5.7692), 'main_loss': tensor(-5.7692)} TR score: {'Complete Log Likelihood': tensor(-5.7692), 'True Log Likelihood': tensor(-1.2704), 'main_score': tensor(-5.7692)}, VL loss: {'CGMM Loss': tensor(-5.7673), 'main_loss': tensor(-5.7673)} VL score: {'Complete Log Likelihood': tensor(-5.7673), 'True Log Likelihood': tensor(-1.2699), 'main_score': tensor(-5.7673)}, TE loss: {'CGMM Loss': tensor(-5.7723), 'main_loss': tensor(-5.7723)} TE score: {'Complete Log Likelihood': tensor(-5.7723), 'True Log Likelihood': tensor(-1.2757), 'main_score': tensor(-5.7723)}
+Epoch: 2, TR loss: {'CGMM Loss': tensor(-5.7205), 'main_loss': tensor(-5.7205)} TR score: {'Complete Log Likelihood': tensor(-5.7205), 'True Log Likelihood': tensor(-1.2441), 'main_score': tensor(-5.7205)}, VL loss: {'CGMM Loss': tensor(-5.7187), 'main_loss': tensor(-5.7187)} VL score: {'Complete Log Likelihood': tensor(-5.7187), 'True Log Likelihood': tensor(-1.2437), 'main_score': tensor(-5.7187)}, TE loss: {'CGMM Loss': tensor(-5.7238), 'main_loss': tensor(-5.7238)} TE score: {'Complete Log Likelihood': tensor(-5.7238), 'True Log Likelihood': tensor(-1.2495), 'main_score': tensor(-5.7238)}
+Epoch: 3, TR loss: {'CGMM Loss': tensor(-5.6848), 'main_loss': tensor(-5.6848)} TR score: {'Complete Log Likelihood': tensor(-5.6848), 'True Log Likelihood': tensor(-1.2276), 'main_score': tensor(-5.6848)}, VL loss: {'CGMM Loss': tensor(-5.6831), 'main_loss': tensor(-5.6831)} VL score: {'Complete Log Likelihood': tensor(-5.6831), 'True Log Likelihood': tensor(-1.2273), 'main_score': tensor(-5.6831)}, TE loss: {'CGMM Loss': tensor(-5.6883), 'main_loss': tensor(-5.6883)} TE score: {'Complete Log Likelihood': tensor(-5.6883), 'True Log Likelihood': tensor(-1.2332), 'main_score': tensor(-5.6883)}
+Epoch: 4, TR loss: {'CGMM Loss': tensor(-5.6551), 'main_loss': tensor(-5.6551)} TR score: {'Complete Log Likelihood': tensor(-5.6551), 'True Log Likelihood': tensor(-1.2156), 'main_score': tensor(-5.6551)}, VL loss: {'CGMM Loss': tensor(-5.6536), 'main_loss': tensor(-5.6536)} VL score: {'Complete Log Likelihood': tensor(-5.6536), 'True Log Likelihood': tensor(-1.2153), 'main_score': tensor(-5.6536)}, TE loss: {'CGMM Loss': tensor(-5.6588), 'main_loss': tensor(-5.6588)} TE score: {'Complete Log Likelihood': tensor(-5.6588), 'True Log Likelihood': tensor(-1.2213), 'main_score': tensor(-5.6588)}
+Epoch: 5, TR loss: {'CGMM Loss': tensor(-5.6293), 'main_loss': tensor(-5.6293)} TR score: {'Complete Log Likelihood': tensor(-5.6293), 'True Log Likelihood': tensor(-1.2069), 'main_score': tensor(-5.6293)}, VL loss: {'CGMM Loss': tensor(-5.6278), 'main_loss': tensor(-5.6278)} VL score: {'Complete Log Likelihood': tensor(-5.6278), 'True Log Likelihood': tensor(-1.2067), 'main_score': tensor(-5.6278)}, TE loss: {'CGMM Loss': tensor(-5.6331), 'main_loss': tensor(-5.6331)} TE score: {'Complete Log Likelihood': tensor(-5.6331), 'True Log Likelihood': tensor(-1.2127), 'main_score': tensor(-5.6331)}
+Epoch: 6, TR loss: {'CGMM Loss': tensor(-5.6051), 'main_loss': tensor(-5.6051)} TR score: {'Complete Log Likelihood': tensor(-5.6051), 'True Log Likelihood': tensor(-1.2005), 'main_score': tensor(-5.6051)}, VL loss: {'CGMM Loss': tensor(-5.6037), 'main_loss': tensor(-5.6037)} VL score: {'Complete Log Likelihood': tensor(-5.6037), 'True Log Likelihood': tensor(-1.2003), 'main_score': tensor(-5.6037)}, TE loss: {'CGMM Loss': tensor(-5.6090), 'main_loss': tensor(-5.6090)} TE score: {'Complete Log Likelihood': tensor(-5.6090), 'True Log Likelihood': tensor(-1.2064), 'main_score': tensor(-5.6090)}
+Epoch: 7, TR loss: {'CGMM Loss': tensor(-5.5804), 'main_loss': tensor(-5.5804)} TR score: {'Complete Log Likelihood': tensor(-5.5804), 'True Log Likelihood': tensor(-1.1954), 'main_score': tensor(-5.5804)}, VL loss: {'CGMM Loss': tensor(-5.5791), 'main_loss': tensor(-5.5791)} VL score: {'Complete Log Likelihood': tensor(-5.5791), 'True Log Likelihood': tensor(-1.1953), 'main_score': tensor(-5.5791)}, TE loss: {'CGMM Loss': tensor(-5.5845), 'main_loss': tensor(-5.5845)} TE score: {'Complete Log Likelihood': tensor(-5.5845), 'True Log Likelihood': tensor(-1.2014), 'main_score': tensor(-5.5845)}
+Epoch: 8, TR loss: {'CGMM Loss': tensor(-5.5537), 'main_loss': tensor(-5.5537)} TR score: {'Complete Log Likelihood': tensor(-5.5537), 'True Log Likelihood': tensor(-1.1910), 'main_score': tensor(-5.5537)}, VL loss: {'CGMM Loss': tensor(-5.5525), 'main_loss': tensor(-5.5525)} VL score: {'Complete Log Likelihood': tensor(-5.5525), 'True Log Likelihood': tensor(-1.1909), 'main_score': tensor(-5.5525)}, TE loss: {'CGMM Loss': tensor(-5.5579), 'main_loss': tensor(-5.5579)} TE score: {'Complete Log Likelihood': tensor(-5.5579), 'True Log Likelihood': tensor(-1.1970), 'main_score': tensor(-5.5579)}
+Epoch: 9, TR loss: {'CGMM Loss': tensor(-5.5242), 'main_loss': tensor(-5.5242)} TR score: {'Complete Log Likelihood': tensor(-5.5242), 'True Log Likelihood': tensor(-1.1868), 'main_score': tensor(-5.5242)}, VL loss: {'CGMM Loss': tensor(-5.5230), 'main_loss': tensor(-5.5230)} VL score: {'Complete Log Likelihood': tensor(-5.5230), 'True Log Likelihood': tensor(-1.1867), 'main_score': tensor(-5.5230)}, TE loss: {'CGMM Loss': tensor(-5.5285), 'main_loss': tensor(-5.5285)} TE score: {'Complete Log Likelihood': tensor(-5.5285), 'True Log Likelihood': tensor(-1.1929), 'main_score': tensor(-5.5285)}
+Chosen is TR loss: {'CGMM Loss': tensor(-5.5242), 'main_loss': tensor(-5.5242)} TR score: {'Complete Log Likelihood': tensor(-5.5242), 'True Log Likelihood': tensor(-1.1868), 'main_score': tensor(-5.5242)}, VL loss: {'CGMM Loss': tensor(-5.5230), 'main_loss': tensor(-5.5230)} VL score: {'Complete Log Likelihood': tensor(-5.5230), 'True Log Likelihood': tensor(-1.1867), 'main_score': tensor(-5.5230)} TE loss: {'CGMM Loss': tensor(-5.5285), 'main_loss': tensor(-5.5285)} TE score: {'Complete Log Likelihood': tensor(-5.5285), 'True Log Likelihood': tensor(-1.1929), 'main_score': tensor(-5.5285)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_training_epoch_end --> Avg: 0.00010857582092285156 s, Total: 0:00:00.001086 
+	 on_eval_epoch_end --> Avg: 6.0934008974017516e-05 s, Total: 0:00:00.002011 
+	 on_training_batch_end --> Avg: 4.3198878948505106e-05 s, Total: 0:00:00.140396 
+	 on_eval_batch_end --> Avg: 3.3076718943720874e-05 s, Total: 0:00:00.146629 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 0.0019319177558300134 s, Total: 0:00:14.842924 
+	 on_training_epoch_end --> Avg: 6.0057640075683595e-05 s, Total: 0:00:00.000601 
+	 on_eval_epoch_end --> Avg: 3.9721980239405774e-05 s, Total: 0:00:00.001311 
+
+CGMMOptimizer 
+ 
+	 on_training_epoch_end --> Avg: 0.0004964113235473633 s, Total: 0:00:00.004964 
+	 on_eval_epoch_end --> Avg: 1.4774727098869555e-05 s, Total: 0:00:00.000488 
+
+Plotter 
+ 
+	 on_fit_end --> Avg: 0.00168609619140625 s, Total: 0:00:00.001686 
+	 on_epoch_end --> Avg: 0.001605653762817383 s, Total: 0:00:00.016057 
+
+EngineCallback 
+ 
+	 on_forward --> Avg: 0.012315154680745856 s, Total: 0:01:34.617333 
+	 on_fetch_data --> Avg: 0.007324413785893486 s, Total: 0:00:56.273471 
+	 on_epoch_end --> Avg: 0.006124186515808106 s, Total: 0:00:00.061242 
+
+Total time of the experiment: 0:02:46.110198 
+ 
+************************************************************
+{
+    "outer_k": 0,
+    "inner_k": 0,
+    "exp_seed": 478163327,
+    "layer_config": {
+        "embeddings_folder": "/home/paras/snap/paras-robust/robust_copy/emd",
+        "checkpoint": true,
+        "batch_size": 16,
+        "shuffle": false,
+        "previous_layers_to_use": "1",
+        "concatenate_on_axis": 1,
+        "max_layers": 15,
+        "C": 10,
+        "A": 1,
+        "predictor": "pydgn.model.predictor.node_predictor.UnsupervisedProbabilisticNodeReadout",
+        "emission": "pydgn.model.distribution.emission.IsotropicGaussian",
+        "unibigram": false,
+        "aggregation": "mean",
+        "infer_with_posterior": false,
+        "epochs": 10,
+        "wrapper": "pydgn.training.engine.IncrementalTrainingEngine",
+        "loss": "pydgn.training.callback.loss.CGMMLoss",
+        "optimizer": "pydgn.training.callback.optimizer.CGMMOptimizer",
+        "scorer": {
+            "class_name": "pydgn.training.callback.score.MultiScore",
+            "args": {
+                "main_scorer": "pydgn.training.callback.score.CGMMCompleteLikelihoodScore",
+                "true_likelihood": "pydgn.training.callback.score.CGMMTrueLikelihoodScore"
+            }
+        },
+        "plotter": "pydgn.training.callback.plotter.Plotter"
+    },
+    "dataset": "CG",
+    "dataset_getter": "pydgn.data.provider.IncrementalDataProvider",
+    "dataset_class": "cnr_dataset.CNRMalwareDataset",
+    "data_root": "DATA_NOFEATS",
+    "model": "pydgn.model.dgn.cgmm.CGMM",
+    "device": "cuda",
+    "num_dataloader_workers": 2,
+    "pin_memory": true,
+    "experiment": "pydgn.experiment.cgmm_embedding_task.EmbeddingCGMMTask",
+    "higher_results_are_better": true,
+    "log_every": 1,
+    "n_tasks": null,
+    "n_rehearsal_patterns_per_task": null
+}
+{
+    "outer_k": 0,
+    "inner_k": 0,
+    "exp_seed": 478163327,
+    "layer_config": {
+        "embeddings_folder": "/home/paras/snap/paras-robust/robust_copy/emd",
+        "checkpoint": true,
+        "batch_size": 16,
+        "shuffle": false,
+        "previous_layers_to_use": "1",
+        "concatenate_on_axis": 1,
+        "max_layers": 15,
+        "C": 10,
+        "A": 1,
+        "predictor": "pydgn.model.predictor.node_predictor.UnsupervisedProbabilisticNodeReadout",
+        "emission": "pydgn.model.distribution.emission.IsotropicGaussian",
+        "unibigram": false,
+        "aggregation": "mean",
+        "infer_with_posterior": false,
+        "epochs": 10,
+        "wrapper": "pydgn.training.engine.IncrementalTrainingEngine",
+        "loss": "pydgn.training.callback.loss.CGMMLoss",
+        "optimizer": "pydgn.training.callback.optimizer.CGMMOptimizer",
+        "scorer": {
+            "class_name": "pydgn.training.callback.score.MultiScore",
+            "args": {
+                "main_scorer": "pydgn.training.callback.score.CGMMCompleteLikelihoodScore",
+                "true_likelihood": "pydgn.training.callback.score.CGMMTrueLikelihoodScore"
+            }
+        },
+        "plotter": "pydgn.training.callback.plotter.Plotter"
+    },
+    "dataset": "CG",
+    "dataset_getter": "pydgn.data.provider.IncrementalDataProvider",
+    "dataset_class": "cnr_dataset.CNRMalwareDataset",
+    "data_root": "DATA_NOFEATS",
+    "model": "pydgn.model.dgn.cgmm.CGMM",
+    "device": "cuda",
+    "num_dataloader_workers": 2,
+    "pin_memory": true,
+    "experiment": "pydgn.experiment.cgmm_embedding_task.EmbeddingCGMMTask",
+    "higher_results_are_better": true,
+    "log_every": 1,
+    "n_tasks": null,
+    "n_rehearsal_patterns_per_task": null
+}
+START AGAIN FROM EPOCH 10
+Chosen is TR loss: {'CGMM Loss': tensor(-5.8639), 'main_loss': tensor(-5.8639)} TR score: {'Complete Log Likelihood': tensor(-5.8639), 'True Log Likelihood': tensor(-1.4850), 'main_score': tensor(-5.8639)}, VL loss: {'CGMM Loss': tensor(-5.8614), 'main_loss': tensor(-5.8614)} VL score: {'Complete Log Likelihood': tensor(-5.8614), 'True Log Likelihood': tensor(-1.4840), 'main_score': tensor(-5.8614)} TE loss: {'CGMM Loss': tensor(-5.8665), 'main_loss': tensor(-5.8665)} TE score: {'Complete Log Likelihood': tensor(-5.8665), 'True Log Likelihood': tensor(-1.4896), 'main_score': tensor(-5.8665)}
+************************* Profiler ************************* 
+ 
+Threshold: 1e-05 
+ 
+CGMMLoss 
+ 
+	 on_eval_epoch_end --> Avg: 0.004219611485799153 s, Total: 0:00:00.012659 
+	 on_eval_batch_end --> Avg: 2.2820148515346327e-05 s, Total: 0:00:00.009197 
+
+MultiScore 
+ 
+	 on_compute_metrics --> Avg: 6.643181699085472e-05 s, Total: 0:00:00.026772 
+	 on_eval_epoch_end --> Avg: 3.830591837565104e-05 s, Total: 0:00:00.000115 
+
+CGMMOptimizer 
+ 
+	 on_eval_epoch_end --> Avg: 1.4940897623697916e-05 s, Total: 0:00:00.000045 
+
+Plotter 
+ 
+	 on_fit_end --> Avg: 0.00031495094299316406 s, Total: 0:00:00.000315 
+
+EngineCallback 
+ 
+	 on_forward --> Avg: 0.03204390073828307 s, Total: 0:00:12.913692 
+	 on_fetch_data --> Avg: 0.0005385130274088743 s, Total: 0:00:00.217021 
+
+Total time of the experiment: 0:00:13.179815 
+ 
+************************************************************
+{
+    "outer_k": 0,
+    "inner_k": 0,
+    "exp_seed": 478163327,
+    "layer_config": {
+        "embeddings_folder": "/home/paras/snap/paras-robust/robust_copy/emd",
+        "checkpoint": true,
+        "batch_size": 16,
+        "shuffle": false,
+        "previous_layers_to_use": "1",
+        "concatenate_on_axis": 1,
+        "max_layers": 15,
+        "C": 10,
+        "A": 1,
+        "predictor": "pydgn.model.predictor.node_predictor.UnsupervisedProbabilisticNodeReadout",
+        "emission": "pydgn.model.distribution.emission.IsotropicGaussian",
+        "unibigram": false,
+        "aggregation": "mean",
+        "infer_with_posterior": false,
+        "epochs": 10,
+        "wrapper": "pydgn.training.engine.IncrementalTrainingEngine",
+        "loss": "pydgn.training.callback.loss.CGMMLoss",
+        "optimizer": "pydgn.training.callback.optimizer.CGMMOptimizer",
+        "scorer": {
+            "class_name": "pydgn.training.callback.score.MultiScore",
+            "args": {
+                "main_scorer": "pydgn.training.callback.score.CGMMCompleteLikelihoodScore",
+                "true_likelihood": "pydgn.training.callback.score.CGMMTrueLikelihoodScore"
+            }
+        },
+        "plotter": "pydgn.training.callback.plotter.Plotter"
+    },
+    "dataset": "CG",
+    "dataset_getter": "pydgn.data.provider.IncrementalDataProvider",
+    "dataset_class": "cnr_dataset.CNRMalwareDataset",
+    "data_root": "DATA_NOFEATS",
+    "model": "pydgn.model.dgn.cgmm.CGMM",
+    "device": "cuda",
+    "num_dataloader_workers": 2,
+    "pin_memory": true,
+    "experiment": "pydgn.experiment.cgmm_embedding_task.EmbeddingCGMMTask",
+    "higher_results_are_better": true,
+    "log_every": 1,
+    "n_tasks": null,
+    "n_rehearsal_patterns_per_task": null
+}
+{
+    "outer_k": 0,
+    "inner_k": 0,
+    "exp_seed": 478163327,
+    "layer_config": {
+        "embeddings_folder": "/home/paras/snap/paras-robust/robust_copy/emd",
+        "checkpoint": true,
+        "batch_size": 16,
+        "shuffle": false,
+        "previous_layers_to_use": "1",
+        "concatenate_on_axis": 1,
+        "max_layers": 15,
+        "C": 10,
+        "A": 1,
+        "predictor": "pydgn.model.predictor.node_predictor.UnsupervisedProbabilisticNodeReadout",
+        "emission": "pydgn.model.distribution.emission.IsotropicGaussian",
+        "unibigram": false,
+        "aggregation": "mean",
+        "infer_with_posterior": false,
+        "epochs": 10,
+        "wrapper": "pydgn.training.engine.IncrementalTrainingEngine",
+        "loss": "pydgn.training.callback.loss.CGMMLoss",
+        "optimizer": "pydgn.training.callback.optimizer.CGMMOptimizer",
+        "scorer": {
+            "class_name": "pydgn.training.callback.score.MultiScore",
+            "args": {
+                "main_scorer": "pydgn.training.callback.score.CGMMCompleteLikelihoodScore",
+                "true_likelihood": "pydgn.training.callback.score.CGMMTrueLikelihoodScore"
+            }
+        },
+        "plotter": "pydgn.training.callback.plotter.Plotter"
+    },
+    "dataset": "CG",
+    "dataset_getter": "pydgn.data.provider.IncrementalDataProvider",
+    "dataset_class": "cnr_dataset.CNRMalwareDataset",
+    "data_root": "DATA_NOFEATS",
+    "model": "pydgn.model.dgn.cgmm.CGMM",
+    "device": "cuda",
+    "num_dataloader_workers": 2,
+    "pin_memory": true,
+    "experiment": "pydgn.experiment.cgmm_embedding_task.EmbeddingCGMMTask",
+    "higher_results_are_better": true,
+    "log_every": 1,
+    "n_tasks": null,
+    "n_rehearsal_patterns_per_task": null
+}
+{
+    "outer_k": 0,
+    "inner_k": 0,
+    "exp_seed": 478163327,
+    "layer_config": {
+        "embeddings_folder": "/home/paras/snap/paras-robust/robust_copy/emd",
+        "checkpoint": true,
+        "batch_size": 16,
+        "shuffle": false,
+        "previous_layers_to_use": "1",
+        "concatenate_on_axis": 1,
+        "max_layers": 15,
+        "C": 10,
+        "A": 1,
+        "predictor": "pydgn.model.predictor.node_predictor.UnsupervisedProbabilisticNodeReadout",
+        "emission": "pydgn.model.distribution.emission.IsotropicGaussian",
+        "unibigram": false,
+        "aggregation": "mean",
+        "infer_with_posterior": false,
+        "epochs": 10,
+        "wrapper": "pydgn.training.engine.IncrementalTrainingEngine",
+        "loss": "pydgn.training.callback.loss.CGMMLoss",
+        "optimizer": "pydgn.training.callback.optimizer.CGMMOptimizer",
+        "scorer": {
+            "class_name": "pydgn.training.callback.score.MultiScore",
+            "args": {
+                "main_scorer": "pydgn.training.callback.score.CGMMCompleteLikelihoodScore",
+                "true_likelihood": "pydgn.training.callback.score.CGMMTrueLikelihoodScore"
+            }
+        },
+        "plotter": "pydgn.training.callback.plotter.Plotter"
+    },
+    "dataset": "CG",
+    "dataset_getter": "pydgn.data.provider.IncrementalDataProvider",
+    "dataset_class": "cnr_dataset.CNRMalwareDataset",
+    "data_root": "DATA_NOFEATS",
+    "model": "pydgn.model.dgn.cgmm.CGMM",
+    "device": "cuda",
+    "num_dataloader_workers": 2,
+    "pin_memory": true,
+    "experiment": "pydgn.experiment.cgmm_embedding_task.EmbeddingCGMMTask",
+    "higher_results_are_better": true,
+    "log_every": 1,
+    "n_tasks": null,
+    "n_rehearsal_patterns_per_task": null
+}

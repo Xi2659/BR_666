@@ -1,0 +1,57 @@
+Call Graph Construction Log
+==================================================
+
+=== Run 1/10 ===
+A3.apk - Run 1: 6.1918 seconds
+A2.apk - Run 1: 41.5342 seconds
+A1.apk - Run 1: 3.1721 seconds
+
+=== Run 2/10 ===
+A3.apk - Run 2: 6.0060 seconds
+A2.apk - Run 2: 41.2650 seconds
+A1.apk - Run 2: 2.7984 seconds
+
+=== Run 3/10 ===
+A3.apk - Run 3: 6.0925 seconds
+A2.apk - Run 3: 42.3783 seconds
+A1.apk - Run 3: 2.7536 seconds
+
+=== Run 4/10 ===
+A3.apk - Run 4: 6.1528 seconds
+A2.apk - Run 4: 42.1973 seconds
+A1.apk - Run 4: 2.9626 seconds
+
+=== Run 5/10 ===
+A3.apk - Run 5: 5.9817 seconds
+A2.apk - Run 5: 38.7317 seconds
+A1.apk - Run 5: 2.8088 seconds
+
+=== Run 6/10 ===
+A3.apk - Run 6: 5.9762 seconds
+A2.apk - Run 6: 42.2378 seconds
+A1.apk - Run 6: 2.8057 seconds
+
+=== Run 7/10 ===
+A3.apk - Run 7: 6.0240 seconds
+A2.apk - Run 7: 41.0182 seconds
+A1.apk - Run 7: 2.7780 seconds
+
+=== Run 8/10 ===
+A3.apk - Run 8: 5.9273 seconds
+A2.apk - Run 8: 41.7293 seconds
+A1.apk - Run 8: 2.8019 seconds
+
+=== Run 9/10 ===
+A3.apk - Run 9: 5.9609 seconds
+A2.apk - Run 9: 40.9505 seconds
+A1.apk - Run 9: 2.7758 seconds
+
+=== Run 10/10 ===
+A3.apk - Run 10: 6.0421 seconds
+A2.apk - Run 10: 41.0097 seconds
+A1.apk - Run 10: 2.7494 seconds
+
+=== Average Execution Times ===
+A3.apk: 6.0355 seconds
+A2.apk: 41.3052 seconds
+A1.apk: 2.8406 seconds

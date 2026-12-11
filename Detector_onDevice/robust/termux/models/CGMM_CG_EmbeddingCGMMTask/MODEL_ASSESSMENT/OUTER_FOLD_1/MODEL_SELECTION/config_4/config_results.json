@@ -1,0 +1,65 @@
+{
+    "config": {
+        "layer_config": {
+            "embeddings_folder": "${HOME}/snap/${PROJECT_DIR}/robust_copy/emd",
+            "checkpoint": true,
+            "batch_size": 16,
+            "shuffle": false,
+            "previous_layers_to_use": "1",
+            "concatenate_on_axis": 1,
+            "max_layers": 15,
+            "C": 10,
+            "A": 1,
+            "predictor": "pydgn.model.predictor.node_predictor.UnsupervisedProbabilisticNodeReadout",
+            "emission": "pydgn.model.distribution.emission.IsotropicGaussian",
+            "unibigram": false,
+            "aggregation": "sum",
+            "infer_with_posterior": false,
+            "epochs": 10,
+            "wrapper": "pydgn.training.engine.IncrementalTrainingEngine",
+            "loss": "pydgn.training.callback.loss.CGMMLoss",
+            "optimizer": "pydgn.training.callback.optimizer.CGMMOptimizer",
+            "scorer": {
+                "class_name": "pydgn.training.callback.score.MultiScore",
+                "args": {
+                    "main_scorer": "pydgn.training.callback.score.CGMMCompleteLikelihoodScore",
+                    "true_likelihood": "pydgn.training.callback.score.CGMMTrueLikelihoodScore"
+                }
+            },
+            "plotter": "pydgn.training.callback.plotter.Plotter",
+            "depth": 15,
+            "prev_outputs_to_consider": [
+                14
+            ]
+        },
+        "dataset": "CG",
+        "dataset_getter": "pydgn.data.provider.IncrementalDataProvider",
+        "dataset_class": "cnr_dataset.CNRMalwareDataset",
+        "data_root": "DATA_NOFEATS",
+        "model": "pydgn.model.dgn.cgmm.CGMM",
+        "device": "cuda",
+        "num_dataloader_workers": 2,
+        "pin_memory": true,
+        "experiment": "pydgn.experiment.cgmm_embedding_task.EmbeddingCGMMTask",
+        "higher_results_are_better": true,
+        "log_every": 1,
+        "n_tasks": null,
+        "n_rehearsal_patterns_per_task": null
+    },
+    "folds": [
+        {
+            "training_main_score": 0.0,
+            "validation_main_score": 0.0,
+            "training_score": 0.0,
+            "validation_score": 0.0
+        }
+    ],
+    "avg_training_score": 0.0,
+    "avg_validation_score": 0.0,
+    "std_training_score": 0.0,
+    "std_validation_score": 0.0,
+    "avg_training_main_score": 0.0,
+    "std_training_main_score": 0.0,
+    "avg_validation_main_score": 0.0,
+    "std_validation_main_score": 0.0
+}

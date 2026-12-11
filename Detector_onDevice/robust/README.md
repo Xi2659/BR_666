@@ -1,0 +1,1 @@
+The file cgextract.py uses Soot and therefore is only able to monitor the entire soot (including decomp, cg extract and data gen) therefore all these values are merged under cg extract phase.
