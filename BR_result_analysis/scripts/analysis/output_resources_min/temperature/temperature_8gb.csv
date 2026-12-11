@@ -1,0 +1,10 @@
+paper name,decompilation_apk_8gb_min,decompilation_server_min,decompilation_termux_8gb_min,feature extraction 1_apk_8gb_min,feature extraction 1_server_min,feature extraction 1_termux_8gb_min,feature saving_apk_8gb_min,feature saving_server_min,feature saving_termux_8gb_min,testing_apk_8gb_min,testing_server_min,testing_termux_8gb_min
+andmaldetect,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dexray,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+drebin,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+droidevolver,0.0,1.8,0.0,0.0,1.4,0.0,0.0,1.8,0.0,0.0,1.4,0.0
+malscan,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,nan
+mamadroid,0.0600000000000008,56.3333333333333,0.0,0.0,0.0,0.0,nan,nan,nan,0.0600000000000008,1.25,0.0
+mapas,0.0,0.0,0.02,0.0,0.0,0.0,nan,nan,nan,0.0,0.0,0.0
+revealdroid,0.0250000000000003,0.0,0.3,nan,nan,nan,0.0,0.0,0.2,0.0,0.0,0.1
+robust,,1.0,0.059999999999998,,0.0,0.0,,0.0,0.0,,0.0,0.0

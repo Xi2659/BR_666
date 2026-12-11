@@ -1,0 +1,641 @@
+file,missing_stage,missing_resource
+andmaldetect\apk\12gb\output.csv,decompilation,disk
+andmaldetect\apk\12gb\output.csv,feature extraction 1,time
+andmaldetect\apk\12gb\output.csv,feature extraction 1,cpu
+andmaldetect\apk\12gb\output.csv,feature extraction 1,memory
+andmaldetect\apk\12gb\output.csv,feature extraction 1,disk
+andmaldetect\apk\12gb\output.csv,feature extraction 1,battery
+andmaldetect\apk\12gb\output.csv,feature extraction 1,temperature
+andmaldetect\apk\12gb\output.csv,feature extraction 1,energy
+andmaldetect\apk\12gb\output.csv,feature extraction 2,time
+andmaldetect\apk\12gb\output.csv,feature extraction 2,cpu
+andmaldetect\apk\12gb\output.csv,feature extraction 2,memory
+andmaldetect\apk\12gb\output.csv,feature extraction 2,disk
+andmaldetect\apk\12gb\output.csv,feature extraction 2,battery
+andmaldetect\apk\12gb\output.csv,feature extraction 2,temperature
+andmaldetect\apk\12gb\output.csv,feature extraction 2,energy
+andmaldetect\apk\12gb\output.csv,testing,disk
+andmaldetect\apk\4gb\output.csv,decompilation,disk
+andmaldetect\apk\4gb\output.csv,feature extraction 1,time
+andmaldetect\apk\4gb\output.csv,feature extraction 1,cpu
+andmaldetect\apk\4gb\output.csv,feature extraction 1,memory
+andmaldetect\apk\4gb\output.csv,feature extraction 1,disk
+andmaldetect\apk\4gb\output.csv,feature extraction 1,battery
+andmaldetect\apk\4gb\output.csv,feature extraction 1,temperature
+andmaldetect\apk\4gb\output.csv,feature extraction 1,energy
+andmaldetect\apk\4gb\output.csv,feature extraction 2,time
+andmaldetect\apk\4gb\output.csv,feature extraction 2,cpu
+andmaldetect\apk\4gb\output.csv,feature extraction 2,memory
+andmaldetect\apk\4gb\output.csv,feature extraction 2,disk
+andmaldetect\apk\4gb\output.csv,feature extraction 2,battery
+andmaldetect\apk\4gb\output.csv,feature extraction 2,temperature
+andmaldetect\apk\4gb\output.csv,feature extraction 2,energy
+andmaldetect\apk\4gb\output.csv,testing,disk
+andmaldetect\apk\6gb\output.csv,decompilation,disk
+andmaldetect\apk\6gb\output.csv,feature extraction 1,time
+andmaldetect\apk\6gb\output.csv,feature extraction 1,cpu
+andmaldetect\apk\6gb\output.csv,feature extraction 1,memory
+andmaldetect\apk\6gb\output.csv,feature extraction 1,disk
+andmaldetect\apk\6gb\output.csv,feature extraction 1,battery
+andmaldetect\apk\6gb\output.csv,feature extraction 1,temperature
+andmaldetect\apk\6gb\output.csv,feature extraction 1,energy
+andmaldetect\apk\6gb\output.csv,feature extraction 2,time
+andmaldetect\apk\6gb\output.csv,feature extraction 2,cpu
+andmaldetect\apk\6gb\output.csv,feature extraction 2,memory
+andmaldetect\apk\6gb\output.csv,feature extraction 2,disk
+andmaldetect\apk\6gb\output.csv,feature extraction 2,battery
+andmaldetect\apk\6gb\output.csv,feature extraction 2,temperature
+andmaldetect\apk\6gb\output.csv,feature extraction 2,energy
+andmaldetect\apk\6gb\output.csv,testing,disk
+andmaldetect\apk\8gb\output.csv,decompilation,disk
+andmaldetect\apk\8gb\output.csv,feature extraction 1,time
+andmaldetect\apk\8gb\output.csv,feature extraction 1,cpu
+andmaldetect\apk\8gb\output.csv,feature extraction 1,memory
+andmaldetect\apk\8gb\output.csv,feature extraction 1,disk
+andmaldetect\apk\8gb\output.csv,feature extraction 1,battery
+andmaldetect\apk\8gb\output.csv,feature extraction 1,temperature
+andmaldetect\apk\8gb\output.csv,feature extraction 1,energy
+andmaldetect\apk\8gb\output.csv,feature extraction 2,time
+andmaldetect\apk\8gb\output.csv,feature extraction 2,cpu
+andmaldetect\apk\8gb\output.csv,feature extraction 2,memory
+andmaldetect\apk\8gb\output.csv,feature extraction 2,disk
+andmaldetect\apk\8gb\output.csv,feature extraction 2,battery
+andmaldetect\apk\8gb\output.csv,feature extraction 2,temperature
+andmaldetect\apk\8gb\output.csv,feature extraction 2,energy
+andmaldetect\apk\8gb\output.csv,testing,disk
+andmaldetect\server\output.csv,feature saving,cpu
+andmaldetect\termux\8gb\output.csv,decompilation,cpu
+andmaldetect\termux\8gb\output.csv,feature saving,cpu
+dexray\apk\12gb\output.csv,feature extraction 2,time
+dexray\apk\12gb\output.csv,feature extraction 2,cpu
+dexray\apk\12gb\output.csv,feature extraction 2,memory
+dexray\apk\12gb\output.csv,feature extraction 2,disk
+dexray\apk\12gb\output.csv,feature extraction 2,battery
+dexray\apk\12gb\output.csv,feature extraction 2,temperature
+dexray\apk\12gb\output.csv,feature extraction 2,energy
+dexray\apk\4gb\output.csv,feature extraction 2,time
+dexray\apk\4gb\output.csv,feature extraction 2,cpu
+dexray\apk\4gb\output.csv,feature extraction 2,memory
+dexray\apk\4gb\output.csv,feature extraction 2,disk
+dexray\apk\4gb\output.csv,feature extraction 2,battery
+dexray\apk\4gb\output.csv,feature extraction 2,temperature
+dexray\apk\4gb\output.csv,feature extraction 2,energy
+dexray\apk\6gb\output.csv,feature extraction 2,time
+dexray\apk\6gb\output.csv,feature extraction 2,cpu
+dexray\apk\6gb\output.csv,feature extraction 2,memory
+dexray\apk\6gb\output.csv,feature extraction 2,disk
+dexray\apk\6gb\output.csv,feature extraction 2,battery
+dexray\apk\6gb\output.csv,feature extraction 2,temperature
+dexray\apk\6gb\output.csv,feature extraction 2,energy
+dexray\apk\8gb\output.csv,feature extraction 2,time
+dexray\apk\8gb\output.csv,feature extraction 2,cpu
+dexray\apk\8gb\output.csv,feature extraction 2,memory
+dexray\apk\8gb\output.csv,feature extraction 2,disk
+dexray\apk\8gb\output.csv,feature extraction 2,battery
+dexray\apk\8gb\output.csv,feature extraction 2,temperature
+dexray\apk\8gb\output.csv,feature extraction 2,energy
+dexray\server\output.csv,decompilation,battery
+dexray\server\output.csv,feature extraction 1,battery
+dexray\server\output.csv,feature extraction 2,time
+dexray\server\output.csv,feature extraction 2,cpu
+dexray\server\output.csv,feature extraction 2,memory
+dexray\server\output.csv,feature extraction 2,disk
+dexray\server\output.csv,feature extraction 2,battery
+dexray\server\output.csv,feature extraction 2,temperature
+dexray\server\output.csv,feature extraction 2,energy
+dexray\server\output.csv,feature saving,battery
+dexray\server\output.csv,testing,battery
+dexray\termux\12gb\output.csv,feature extraction 2,time
+dexray\termux\12gb\output.csv,feature extraction 2,cpu
+dexray\termux\12gb\output.csv,feature extraction 2,memory
+dexray\termux\12gb\output.csv,feature extraction 2,disk
+dexray\termux\12gb\output.csv,feature extraction 2,battery
+dexray\termux\12gb\output.csv,feature extraction 2,temperature
+dexray\termux\12gb\output.csv,feature extraction 2,energy
+dexray\termux\12gb\output.csv,feature saving,memory
+dexray\termux\4gb\output.csv,feature extraction 2,time
+dexray\termux\4gb\output.csv,feature extraction 2,cpu
+dexray\termux\4gb\output.csv,feature extraction 2,memory
+dexray\termux\4gb\output.csv,feature extraction 2,disk
+dexray\termux\4gb\output.csv,feature extraction 2,battery
+dexray\termux\4gb\output.csv,feature extraction 2,temperature
+dexray\termux\4gb\output.csv,feature extraction 2,energy
+dexray\termux\6gb\output.csv,feature extraction 2,time
+dexray\termux\6gb\output.csv,feature extraction 2,cpu
+dexray\termux\6gb\output.csv,feature extraction 2,memory
+dexray\termux\6gb\output.csv,feature extraction 2,disk
+dexray\termux\6gb\output.csv,feature extraction 2,battery
+dexray\termux\6gb\output.csv,feature extraction 2,temperature
+dexray\termux\6gb\output.csv,feature extraction 2,energy
+dexray\termux\8gb\output.csv,feature extraction 2,time
+dexray\termux\8gb\output.csv,feature extraction 2,cpu
+dexray\termux\8gb\output.csv,feature extraction 2,memory
+dexray\termux\8gb\output.csv,feature extraction 2,disk
+dexray\termux\8gb\output.csv,feature extraction 2,battery
+dexray\termux\8gb\output.csv,feature extraction 2,temperature
+dexray\termux\8gb\output.csv,feature extraction 2,energy
+drebin\apk\12gb\output.csv,feature extraction 2,time
+drebin\apk\12gb\output.csv,feature extraction 2,cpu
+drebin\apk\12gb\output.csv,feature extraction 2,memory
+drebin\apk\12gb\output.csv,feature extraction 2,disk
+drebin\apk\12gb\output.csv,feature extraction 2,battery
+drebin\apk\12gb\output.csv,feature extraction 2,temperature
+drebin\apk\12gb\output.csv,feature extraction 2,energy
+drebin\apk\12gb\output.csv,feature saving,cpu
+drebin\apk\12gb\output.csv,testing,disk
+drebin\apk\4gb\output.csv,feature extraction 2,time
+drebin\apk\4gb\output.csv,feature extraction 2,cpu
+drebin\apk\4gb\output.csv,feature extraction 2,memory
+drebin\apk\4gb\output.csv,feature extraction 2,disk
+drebin\apk\4gb\output.csv,feature extraction 2,battery
+drebin\apk\4gb\output.csv,feature extraction 2,temperature
+drebin\apk\4gb\output.csv,feature extraction 2,energy
+drebin\apk\4gb\output.csv,testing,disk
+drebin\apk\6gb\output.csv,feature extraction 1,time
+drebin\apk\6gb\output.csv,feature extraction 2,time
+drebin\apk\6gb\output.csv,feature extraction 2,cpu
+drebin\apk\6gb\output.csv,feature extraction 2,memory
+drebin\apk\6gb\output.csv,feature extraction 2,disk
+drebin\apk\6gb\output.csv,feature extraction 2,battery
+drebin\apk\6gb\output.csv,feature extraction 2,temperature
+drebin\apk\6gb\output.csv,feature extraction 2,energy
+drebin\apk\6gb\output.csv,testing,disk
+drebin\apk\8gb\output.csv,feature extraction 2,time
+drebin\apk\8gb\output.csv,feature extraction 2,cpu
+drebin\apk\8gb\output.csv,feature extraction 2,memory
+drebin\apk\8gb\output.csv,feature extraction 2,disk
+drebin\apk\8gb\output.csv,feature extraction 2,battery
+drebin\apk\8gb\output.csv,feature extraction 2,temperature
+drebin\apk\8gb\output.csv,feature extraction 2,energy
+drebin\apk\8gb\output.csv,testing,disk
+drebin\server\output.csv,decompilation,cpu
+drebin\server\output.csv,decompilation,disk
+drebin\server\output.csv,decompilation,battery
+drebin\server\output.csv,feature extraction 1,cpu
+drebin\server\output.csv,feature extraction 1,disk
+drebin\server\output.csv,feature extraction 1,battery
+drebin\server\output.csv,feature extraction 2,time
+drebin\server\output.csv,feature extraction 2,cpu
+drebin\server\output.csv,feature extraction 2,memory
+drebin\server\output.csv,feature extraction 2,disk
+drebin\server\output.csv,feature extraction 2,battery
+drebin\server\output.csv,feature extraction 2,temperature
+drebin\server\output.csv,feature extraction 2,energy
+drebin\server\output.csv,feature saving,cpu
+drebin\server\output.csv,feature saving,battery
+drebin\server\output.csv,testing,cpu
+drebin\server\output.csv,testing,disk
+drebin\termux\12gb\output.csv,decompilation,disk
+drebin\termux\12gb\output.csv,feature extraction 1,disk
+drebin\termux\12gb\output.csv,feature extraction 2,time
+drebin\termux\12gb\output.csv,feature extraction 2,cpu
+drebin\termux\12gb\output.csv,feature extraction 2,memory
+drebin\termux\12gb\output.csv,feature extraction 2,disk
+drebin\termux\12gb\output.csv,feature extraction 2,battery
+drebin\termux\12gb\output.csv,feature extraction 2,temperature
+drebin\termux\12gb\output.csv,feature extraction 2,energy
+drebin\termux\12gb\output.csv,testing,disk
+drebin\termux\4gb\output.csv,decompilation,disk
+drebin\termux\4gb\output.csv,feature extraction 1,disk
+drebin\termux\4gb\output.csv,feature extraction 2,time
+drebin\termux\4gb\output.csv,feature extraction 2,cpu
+drebin\termux\4gb\output.csv,feature extraction 2,memory
+drebin\termux\4gb\output.csv,feature extraction 2,disk
+drebin\termux\4gb\output.csv,feature extraction 2,battery
+drebin\termux\4gb\output.csv,feature extraction 2,temperature
+drebin\termux\4gb\output.csv,feature extraction 2,energy
+drebin\termux\4gb\output.csv,testing,disk
+drebin\termux\6gb\output.csv,decompilation,disk
+drebin\termux\6gb\output.csv,feature extraction 1,disk
+drebin\termux\6gb\output.csv,feature extraction 2,time
+drebin\termux\6gb\output.csv,feature extraction 2,cpu
+drebin\termux\6gb\output.csv,feature extraction 2,memory
+drebin\termux\6gb\output.csv,feature extraction 2,disk
+drebin\termux\6gb\output.csv,feature extraction 2,battery
+drebin\termux\6gb\output.csv,feature extraction 2,temperature
+drebin\termux\6gb\output.csv,feature extraction 2,energy
+drebin\termux\6gb\output.csv,testing,disk
+drebin\termux\8gb\output.csv,decompilation,disk
+drebin\termux\8gb\output.csv,feature extraction 1,disk
+drebin\termux\8gb\output.csv,feature extraction 2,time
+drebin\termux\8gb\output.csv,feature extraction 2,cpu
+drebin\termux\8gb\output.csv,feature extraction 2,memory
+drebin\termux\8gb\output.csv,feature extraction 2,disk
+drebin\termux\8gb\output.csv,feature extraction 2,battery
+drebin\termux\8gb\output.csv,feature extraction 2,temperature
+drebin\termux\8gb\output.csv,feature extraction 2,energy
+drebin\termux\8gb\output.csv,testing,disk
+droidevolver\apk\4gb\output.csv,decompilation,battery
+droidevolver\server\output.csv,decompilation,battery
+droidevolver\server\output.csv,feature extraction 1,battery
+droidevolver\server\output.csv,feature extraction 2,battery
+droidevolver\server\output.csv,feature saving,battery
+droidevolver\server\output.csv,testing,battery
+malscan\server\output.csv,decompilation,cpu
+malscan\server\output.csv,feature saving,cpu
+malscan\termux\4gb\output.csv,feature extraction 2,temperature
+malscan\termux\4gb\output.csv,testing,temperature
+malscan\termux\8gb\output.csv,feature extraction 2,temperature
+malscan\termux\8gb\output.csv,testing,temperature
+mamadroid\apk\12gb\output.csv,feature extraction 2,time
+mamadroid\apk\12gb\output.csv,feature extraction 2,cpu
+mamadroid\apk\12gb\output.csv,feature extraction 2,memory
+mamadroid\apk\12gb\output.csv,feature extraction 2,disk
+mamadroid\apk\12gb\output.csv,feature extraction 2,battery
+mamadroid\apk\12gb\output.csv,feature extraction 2,temperature
+mamadroid\apk\12gb\output.csv,feature extraction 2,energy
+mamadroid\apk\12gb\output.csv,feature saving,time
+mamadroid\apk\12gb\output.csv,feature saving,cpu
+mamadroid\apk\12gb\output.csv,feature saving,memory
+mamadroid\apk\12gb\output.csv,feature saving,disk
+mamadroid\apk\12gb\output.csv,feature saving,battery
+mamadroid\apk\12gb\output.csv,feature saving,temperature
+mamadroid\apk\12gb\output.csv,feature saving,energy
+mamadroid\apk\4gb\output.csv,feature extraction 2,time
+mamadroid\apk\4gb\output.csv,feature extraction 2,cpu
+mamadroid\apk\4gb\output.csv,feature extraction 2,memory
+mamadroid\apk\4gb\output.csv,feature extraction 2,disk
+mamadroid\apk\4gb\output.csv,feature extraction 2,battery
+mamadroid\apk\4gb\output.csv,feature extraction 2,temperature
+mamadroid\apk\4gb\output.csv,feature extraction 2,energy
+mamadroid\apk\4gb\output.csv,feature saving,time
+mamadroid\apk\4gb\output.csv,feature saving,cpu
+mamadroid\apk\4gb\output.csv,feature saving,memory
+mamadroid\apk\4gb\output.csv,feature saving,disk
+mamadroid\apk\4gb\output.csv,feature saving,battery
+mamadroid\apk\4gb\output.csv,feature saving,temperature
+mamadroid\apk\4gb\output.csv,feature saving,energy
+mamadroid\apk\6gb\output.csv,feature extraction 2,time
+mamadroid\apk\6gb\output.csv,feature extraction 2,cpu
+mamadroid\apk\6gb\output.csv,feature extraction 2,memory
+mamadroid\apk\6gb\output.csv,feature extraction 2,disk
+mamadroid\apk\6gb\output.csv,feature extraction 2,battery
+mamadroid\apk\6gb\output.csv,feature extraction 2,temperature
+mamadroid\apk\6gb\output.csv,feature extraction 2,energy
+mamadroid\apk\6gb\output.csv,feature saving,time
+mamadroid\apk\6gb\output.csv,feature saving,cpu
+mamadroid\apk\6gb\output.csv,feature saving,memory
+mamadroid\apk\6gb\output.csv,feature saving,disk
+mamadroid\apk\6gb\output.csv,feature saving,battery
+mamadroid\apk\6gb\output.csv,feature saving,temperature
+mamadroid\apk\6gb\output.csv,feature saving,energy
+mamadroid\apk\8gb\output.csv,feature extraction 2,time
+mamadroid\apk\8gb\output.csv,feature extraction 2,cpu
+mamadroid\apk\8gb\output.csv,feature extraction 2,memory
+mamadroid\apk\8gb\output.csv,feature extraction 2,disk
+mamadroid\apk\8gb\output.csv,feature extraction 2,battery
+mamadroid\apk\8gb\output.csv,feature extraction 2,temperature
+mamadroid\apk\8gb\output.csv,feature extraction 2,energy
+mamadroid\apk\8gb\output.csv,feature saving,time
+mamadroid\apk\8gb\output.csv,feature saving,cpu
+mamadroid\apk\8gb\output.csv,feature saving,memory
+mamadroid\apk\8gb\output.csv,feature saving,disk
+mamadroid\apk\8gb\output.csv,feature saving,battery
+mamadroid\apk\8gb\output.csv,feature saving,temperature
+mamadroid\apk\8gb\output.csv,feature saving,energy
+mamadroid\server\output.csv,feature extraction 2,disk
+mamadroid\server\output.csv,feature saving,time
+mamadroid\server\output.csv,feature saving,cpu
+mamadroid\server\output.csv,feature saving,memory
+mamadroid\server\output.csv,feature saving,battery
+mamadroid\server\output.csv,feature saving,temperature
+mamadroid\server\output.csv,feature saving,energy
+mamadroid\termux\12gb\output.csv,feature saving,time
+mamadroid\termux\12gb\output.csv,feature saving,cpu
+mamadroid\termux\12gb\output.csv,feature saving,memory
+mamadroid\termux\12gb\output.csv,feature saving,disk
+mamadroid\termux\12gb\output.csv,feature saving,battery
+mamadroid\termux\12gb\output.csv,feature saving,temperature
+mamadroid\termux\12gb\output.csv,feature saving,energy
+mamadroid\termux\4gb\output.csv,feature saving,time
+mamadroid\termux\4gb\output.csv,feature saving,cpu
+mamadroid\termux\4gb\output.csv,feature saving,memory
+mamadroid\termux\4gb\output.csv,feature saving,disk
+mamadroid\termux\4gb\output.csv,feature saving,battery
+mamadroid\termux\4gb\output.csv,feature saving,temperature
+mamadroid\termux\4gb\output.csv,feature saving,energy
+mamadroid\termux\6gb\output.csv,feature saving,time
+mamadroid\termux\6gb\output.csv,feature saving,cpu
+mamadroid\termux\6gb\output.csv,feature saving,memory
+mamadroid\termux\6gb\output.csv,feature saving,disk
+mamadroid\termux\6gb\output.csv,feature saving,battery
+mamadroid\termux\6gb\output.csv,feature saving,temperature
+mamadroid\termux\6gb\output.csv,feature saving,energy
+mamadroid\termux\8gb\output.csv,feature saving,time
+mamadroid\termux\8gb\output.csv,feature saving,cpu
+mamadroid\termux\8gb\output.csv,feature saving,memory
+mamadroid\termux\8gb\output.csv,feature saving,disk
+mamadroid\termux\8gb\output.csv,feature saving,battery
+mamadroid\termux\8gb\output.csv,feature saving,temperature
+mamadroid\termux\8gb\output.csv,feature saving,energy
+mapas\apk\12gb\output.csv,feature extraction 2,time
+mapas\apk\12gb\output.csv,feature extraction 2,cpu
+mapas\apk\12gb\output.csv,feature extraction 2,memory
+mapas\apk\12gb\output.csv,feature extraction 2,disk
+mapas\apk\12gb\output.csv,feature extraction 2,battery
+mapas\apk\12gb\output.csv,feature extraction 2,temperature
+mapas\apk\12gb\output.csv,feature extraction 2,energy
+mapas\apk\12gb\output.csv,feature saving,time
+mapas\apk\12gb\output.csv,feature saving,cpu
+mapas\apk\12gb\output.csv,feature saving,memory
+mapas\apk\12gb\output.csv,feature saving,disk
+mapas\apk\12gb\output.csv,feature saving,battery
+mapas\apk\12gb\output.csv,feature saving,temperature
+mapas\apk\12gb\output.csv,feature saving,energy
+mapas\apk\4gb\output.csv,feature extraction 2,time
+mapas\apk\4gb\output.csv,feature extraction 2,cpu
+mapas\apk\4gb\output.csv,feature extraction 2,memory
+mapas\apk\4gb\output.csv,feature extraction 2,disk
+mapas\apk\4gb\output.csv,feature extraction 2,battery
+mapas\apk\4gb\output.csv,feature extraction 2,temperature
+mapas\apk\4gb\output.csv,feature extraction 2,energy
+mapas\apk\4gb\output.csv,feature saving,time
+mapas\apk\4gb\output.csv,feature saving,cpu
+mapas\apk\4gb\output.csv,feature saving,memory
+mapas\apk\4gb\output.csv,feature saving,disk
+mapas\apk\4gb\output.csv,feature saving,battery
+mapas\apk\4gb\output.csv,feature saving,temperature
+mapas\apk\4gb\output.csv,feature saving,energy
+mapas\apk\6gb\output.csv,feature extraction 2,time
+mapas\apk\6gb\output.csv,feature extraction 2,cpu
+mapas\apk\6gb\output.csv,feature extraction 2,memory
+mapas\apk\6gb\output.csv,feature extraction 2,disk
+mapas\apk\6gb\output.csv,feature extraction 2,battery
+mapas\apk\6gb\output.csv,feature extraction 2,temperature
+mapas\apk\6gb\output.csv,feature extraction 2,energy
+mapas\apk\6gb\output.csv,feature saving,time
+mapas\apk\6gb\output.csv,feature saving,cpu
+mapas\apk\6gb\output.csv,feature saving,memory
+mapas\apk\6gb\output.csv,feature saving,disk
+mapas\apk\6gb\output.csv,feature saving,battery
+mapas\apk\6gb\output.csv,feature saving,temperature
+mapas\apk\6gb\output.csv,feature saving,energy
+mapas\apk\8gb\output.csv,feature extraction 2,time
+mapas\apk\8gb\output.csv,feature extraction 2,cpu
+mapas\apk\8gb\output.csv,feature extraction 2,memory
+mapas\apk\8gb\output.csv,feature extraction 2,disk
+mapas\apk\8gb\output.csv,feature extraction 2,battery
+mapas\apk\8gb\output.csv,feature extraction 2,temperature
+mapas\apk\8gb\output.csv,feature extraction 2,energy
+mapas\apk\8gb\output.csv,feature saving,time
+mapas\apk\8gb\output.csv,feature saving,cpu
+mapas\apk\8gb\output.csv,feature saving,memory
+mapas\apk\8gb\output.csv,feature saving,disk
+mapas\apk\8gb\output.csv,feature saving,battery
+mapas\apk\8gb\output.csv,feature saving,temperature
+mapas\apk\8gb\output.csv,feature saving,energy
+mapas\server\output.csv,decompilation,battery
+mapas\server\output.csv,feature extraction 1,battery
+mapas\server\output.csv,feature extraction 2,time
+mapas\server\output.csv,feature extraction 2,cpu
+mapas\server\output.csv,feature extraction 2,memory
+mapas\server\output.csv,feature extraction 2,disk
+mapas\server\output.csv,feature extraction 2,battery
+mapas\server\output.csv,feature extraction 2,temperature
+mapas\server\output.csv,feature extraction 2,energy
+mapas\server\output.csv,feature saving,time
+mapas\server\output.csv,feature saving,cpu
+mapas\server\output.csv,feature saving,memory
+mapas\server\output.csv,feature saving,disk
+mapas\server\output.csv,feature saving,battery
+mapas\server\output.csv,feature saving,temperature
+mapas\server\output.csv,feature saving,energy
+mapas\server\output.csv,testing,battery
+mapas\termux\12gb\output.csv,feature extraction 2,time
+mapas\termux\12gb\output.csv,feature extraction 2,cpu
+mapas\termux\12gb\output.csv,feature extraction 2,memory
+mapas\termux\12gb\output.csv,feature extraction 2,disk
+mapas\termux\12gb\output.csv,feature extraction 2,battery
+mapas\termux\12gb\output.csv,feature extraction 2,temperature
+mapas\termux\12gb\output.csv,feature extraction 2,energy
+mapas\termux\12gb\output.csv,feature saving,time
+mapas\termux\12gb\output.csv,feature saving,cpu
+mapas\termux\12gb\output.csv,feature saving,memory
+mapas\termux\12gb\output.csv,feature saving,disk
+mapas\termux\12gb\output.csv,feature saving,battery
+mapas\termux\12gb\output.csv,feature saving,temperature
+mapas\termux\12gb\output.csv,feature saving,energy
+mapas\termux\4gb\output.csv,feature extraction 2,time
+mapas\termux\4gb\output.csv,feature extraction 2,cpu
+mapas\termux\4gb\output.csv,feature extraction 2,memory
+mapas\termux\4gb\output.csv,feature extraction 2,disk
+mapas\termux\4gb\output.csv,feature extraction 2,battery
+mapas\termux\4gb\output.csv,feature extraction 2,temperature
+mapas\termux\4gb\output.csv,feature extraction 2,energy
+mapas\termux\4gb\output.csv,feature saving,time
+mapas\termux\4gb\output.csv,feature saving,cpu
+mapas\termux\4gb\output.csv,feature saving,memory
+mapas\termux\4gb\output.csv,feature saving,disk
+mapas\termux\4gb\output.csv,feature saving,battery
+mapas\termux\4gb\output.csv,feature saving,temperature
+mapas\termux\4gb\output.csv,feature saving,energy
+mapas\termux\6gb\output.csv,feature extraction 2,time
+mapas\termux\6gb\output.csv,feature extraction 2,cpu
+mapas\termux\6gb\output.csv,feature extraction 2,memory
+mapas\termux\6gb\output.csv,feature extraction 2,disk
+mapas\termux\6gb\output.csv,feature extraction 2,battery
+mapas\termux\6gb\output.csv,feature extraction 2,temperature
+mapas\termux\6gb\output.csv,feature extraction 2,energy
+mapas\termux\6gb\output.csv,feature saving,time
+mapas\termux\6gb\output.csv,feature saving,cpu
+mapas\termux\6gb\output.csv,feature saving,memory
+mapas\termux\6gb\output.csv,feature saving,disk
+mapas\termux\6gb\output.csv,feature saving,battery
+mapas\termux\6gb\output.csv,feature saving,temperature
+mapas\termux\6gb\output.csv,feature saving,energy
+mapas\termux\8gb\output.csv,feature extraction 2,time
+mapas\termux\8gb\output.csv,feature extraction 2,cpu
+mapas\termux\8gb\output.csv,feature extraction 2,memory
+mapas\termux\8gb\output.csv,feature extraction 2,disk
+mapas\termux\8gb\output.csv,feature extraction 2,battery
+mapas\termux\8gb\output.csv,feature extraction 2,temperature
+mapas\termux\8gb\output.csv,feature extraction 2,energy
+mapas\termux\8gb\output.csv,feature saving,time
+mapas\termux\8gb\output.csv,feature saving,cpu
+mapas\termux\8gb\output.csv,feature saving,memory
+mapas\termux\8gb\output.csv,feature saving,disk
+mapas\termux\8gb\output.csv,feature saving,battery
+mapas\termux\8gb\output.csv,feature saving,temperature
+mapas\termux\8gb\output.csv,feature saving,energy
+mapas\termux\8gb\output.csv,testing,disk
+revealdroid\apk\12gb\output.csv,feature extraction 1,time
+revealdroid\apk\12gb\output.csv,feature extraction 1,cpu
+revealdroid\apk\12gb\output.csv,feature extraction 1,memory
+revealdroid\apk\12gb\output.csv,feature extraction 1,disk
+revealdroid\apk\12gb\output.csv,feature extraction 1,battery
+revealdroid\apk\12gb\output.csv,feature extraction 1,temperature
+revealdroid\apk\12gb\output.csv,feature extraction 1,energy
+revealdroid\apk\12gb\output.csv,feature extraction 2,time
+revealdroid\apk\12gb\output.csv,feature extraction 2,cpu
+revealdroid\apk\12gb\output.csv,feature extraction 2,memory
+revealdroid\apk\12gb\output.csv,feature extraction 2,disk
+revealdroid\apk\12gb\output.csv,feature extraction 2,battery
+revealdroid\apk\12gb\output.csv,feature extraction 2,temperature
+revealdroid\apk\12gb\output.csv,feature extraction 2,energy
+revealdroid\apk\4gb\output.csv,feature extraction 1,time
+revealdroid\apk\4gb\output.csv,feature extraction 1,cpu
+revealdroid\apk\4gb\output.csv,feature extraction 1,memory
+revealdroid\apk\4gb\output.csv,feature extraction 1,disk
+revealdroid\apk\4gb\output.csv,feature extraction 1,battery
+revealdroid\apk\4gb\output.csv,feature extraction 1,temperature
+revealdroid\apk\4gb\output.csv,feature extraction 1,energy
+revealdroid\apk\4gb\output.csv,feature extraction 2,time
+revealdroid\apk\4gb\output.csv,feature extraction 2,cpu
+revealdroid\apk\4gb\output.csv,feature extraction 2,memory
+revealdroid\apk\4gb\output.csv,feature extraction 2,disk
+revealdroid\apk\4gb\output.csv,feature extraction 2,battery
+revealdroid\apk\4gb\output.csv,feature extraction 2,temperature
+revealdroid\apk\4gb\output.csv,feature extraction 2,energy
+revealdroid\apk\6gb\output.csv,feature extraction 1,time
+revealdroid\apk\6gb\output.csv,feature extraction 1,cpu
+revealdroid\apk\6gb\output.csv,feature extraction 1,memory
+revealdroid\apk\6gb\output.csv,feature extraction 1,disk
+revealdroid\apk\6gb\output.csv,feature extraction 1,battery
+revealdroid\apk\6gb\output.csv,feature extraction 1,temperature
+revealdroid\apk\6gb\output.csv,feature extraction 1,energy
+revealdroid\apk\6gb\output.csv,feature extraction 2,time
+revealdroid\apk\6gb\output.csv,feature extraction 2,cpu
+revealdroid\apk\6gb\output.csv,feature extraction 2,memory
+revealdroid\apk\6gb\output.csv,feature extraction 2,disk
+revealdroid\apk\6gb\output.csv,feature extraction 2,battery
+revealdroid\apk\6gb\output.csv,feature extraction 2,temperature
+revealdroid\apk\6gb\output.csv,feature extraction 2,energy
+revealdroid\apk\8gb\output.csv,feature extraction 1,time
+revealdroid\apk\8gb\output.csv,feature extraction 1,cpu
+revealdroid\apk\8gb\output.csv,feature extraction 1,memory
+revealdroid\apk\8gb\output.csv,feature extraction 1,disk
+revealdroid\apk\8gb\output.csv,feature extraction 1,battery
+revealdroid\apk\8gb\output.csv,feature extraction 1,temperature
+revealdroid\apk\8gb\output.csv,feature extraction 1,energy
+revealdroid\apk\8gb\output.csv,feature extraction 2,time
+revealdroid\apk\8gb\output.csv,feature extraction 2,cpu
+revealdroid\apk\8gb\output.csv,feature extraction 2,memory
+revealdroid\apk\8gb\output.csv,feature extraction 2,disk
+revealdroid\apk\8gb\output.csv,feature extraction 2,battery
+revealdroid\apk\8gb\output.csv,feature extraction 2,temperature
+revealdroid\apk\8gb\output.csv,feature extraction 2,energy
+revealdroid\server\output.csv,decompilation,disk
+revealdroid\server\output.csv,decompilation,battery
+revealdroid\server\output.csv,feature extraction 1,time
+revealdroid\server\output.csv,feature extraction 1,cpu
+revealdroid\server\output.csv,feature extraction 1,memory
+revealdroid\server\output.csv,feature extraction 1,disk
+revealdroid\server\output.csv,feature extraction 1,battery
+revealdroid\server\output.csv,feature extraction 1,temperature
+revealdroid\server\output.csv,feature extraction 1,energy
+revealdroid\server\output.csv,feature extraction 2,time
+revealdroid\server\output.csv,feature extraction 2,cpu
+revealdroid\server\output.csv,feature extraction 2,memory
+revealdroid\server\output.csv,feature extraction 2,disk
+revealdroid\server\output.csv,feature extraction 2,battery
+revealdroid\server\output.csv,feature extraction 2,temperature
+revealdroid\server\output.csv,feature extraction 2,energy
+revealdroid\server\output.csv,feature saving,battery
+revealdroid\server\output.csv,testing,battery
+revealdroid\termux\12gb\output.csv,decompilation,disk
+revealdroid\termux\12gb\output.csv,feature extraction 1,time
+revealdroid\termux\12gb\output.csv,feature extraction 1,cpu
+revealdroid\termux\12gb\output.csv,feature extraction 1,memory
+revealdroid\termux\12gb\output.csv,feature extraction 1,disk
+revealdroid\termux\12gb\output.csv,feature extraction 1,battery
+revealdroid\termux\12gb\output.csv,feature extraction 1,temperature
+revealdroid\termux\12gb\output.csv,feature extraction 1,energy
+revealdroid\termux\12gb\output.csv,feature extraction 2,time
+revealdroid\termux\12gb\output.csv,feature extraction 2,cpu
+revealdroid\termux\12gb\output.csv,feature extraction 2,memory
+revealdroid\termux\12gb\output.csv,feature extraction 2,disk
+revealdroid\termux\12gb\output.csv,feature extraction 2,battery
+revealdroid\termux\12gb\output.csv,feature extraction 2,temperature
+revealdroid\termux\12gb\output.csv,feature extraction 2,energy
+revealdroid\termux\12gb\output.csv,feature saving,disk
+revealdroid\termux\12gb\output.csv,testing,disk
+revealdroid\termux\4gb\output.csv,decompilation,disk
+revealdroid\termux\4gb\output.csv,feature extraction 1,time
+revealdroid\termux\4gb\output.csv,feature extraction 1,cpu
+revealdroid\termux\4gb\output.csv,feature extraction 1,memory
+revealdroid\termux\4gb\output.csv,feature extraction 1,disk
+revealdroid\termux\4gb\output.csv,feature extraction 1,battery
+revealdroid\termux\4gb\output.csv,feature extraction 1,temperature
+revealdroid\termux\4gb\output.csv,feature extraction 1,energy
+revealdroid\termux\4gb\output.csv,feature extraction 2,time
+revealdroid\termux\4gb\output.csv,feature extraction 2,cpu
+revealdroid\termux\4gb\output.csv,feature extraction 2,memory
+revealdroid\termux\4gb\output.csv,feature extraction 2,disk
+revealdroid\termux\4gb\output.csv,feature extraction 2,battery
+revealdroid\termux\4gb\output.csv,feature extraction 2,temperature
+revealdroid\termux\4gb\output.csv,feature extraction 2,energy
+revealdroid\termux\4gb\output.csv,feature saving,disk
+revealdroid\termux\4gb\output.csv,testing,disk
+revealdroid\termux\6gb\output.csv,decompilation,disk
+revealdroid\termux\6gb\output.csv,feature extraction 1,time
+revealdroid\termux\6gb\output.csv,feature extraction 1,cpu
+revealdroid\termux\6gb\output.csv,feature extraction 1,memory
+revealdroid\termux\6gb\output.csv,feature extraction 1,disk
+revealdroid\termux\6gb\output.csv,feature extraction 1,battery
+revealdroid\termux\6gb\output.csv,feature extraction 1,temperature
+revealdroid\termux\6gb\output.csv,feature extraction 1,energy
+revealdroid\termux\6gb\output.csv,feature extraction 2,time
+revealdroid\termux\6gb\output.csv,feature extraction 2,cpu
+revealdroid\termux\6gb\output.csv,feature extraction 2,memory
+revealdroid\termux\6gb\output.csv,feature extraction 2,disk
+revealdroid\termux\6gb\output.csv,feature extraction 2,battery
+revealdroid\termux\6gb\output.csv,feature extraction 2,temperature
+revealdroid\termux\6gb\output.csv,feature extraction 2,energy
+revealdroid\termux\6gb\output.csv,feature saving,disk
+revealdroid\termux\6gb\output.csv,testing,disk
+revealdroid\termux\8gb\output.csv,decompilation,disk
+revealdroid\termux\8gb\output.csv,feature extraction 1,time
+revealdroid\termux\8gb\output.csv,feature extraction 1,cpu
+revealdroid\termux\8gb\output.csv,feature extraction 1,memory
+revealdroid\termux\8gb\output.csv,feature extraction 1,disk
+revealdroid\termux\8gb\output.csv,feature extraction 1,battery
+revealdroid\termux\8gb\output.csv,feature extraction 1,temperature
+revealdroid\termux\8gb\output.csv,feature extraction 1,energy
+revealdroid\termux\8gb\output.csv,feature extraction 2,time
+revealdroid\termux\8gb\output.csv,feature extraction 2,cpu
+revealdroid\termux\8gb\output.csv,feature extraction 2,memory
+revealdroid\termux\8gb\output.csv,feature extraction 2,disk
+revealdroid\termux\8gb\output.csv,feature extraction 2,battery
+revealdroid\termux\8gb\output.csv,feature extraction 2,temperature
+revealdroid\termux\8gb\output.csv,feature extraction 2,energy
+revealdroid\termux\8gb\output.csv,feature saving,disk
+revealdroid\termux\8gb\output.csv,testing,disk
+robust\server\output.csv,decompilation,battery
+robust\server\output.csv,feature extraction 1,battery
+robust\server\output.csv,feature extraction 2,time
+robust\server\output.csv,feature extraction 2,cpu
+robust\server\output.csv,feature extraction 2,memory
+robust\server\output.csv,feature extraction 2,disk
+robust\server\output.csv,feature extraction 2,battery
+robust\server\output.csv,feature extraction 2,temperature
+robust\server\output.csv,feature extraction 2,energy
+robust\server\output.csv,feature saving,battery
+robust\server\output.csv,testing,battery
+robust\termux\12gb\output.csv,feature extraction 2,time
+robust\termux\12gb\output.csv,feature extraction 2,cpu
+robust\termux\12gb\output.csv,feature extraction 2,memory
+robust\termux\12gb\output.csv,feature extraction 2,disk
+robust\termux\12gb\output.csv,feature extraction 2,battery
+robust\termux\12gb\output.csv,feature extraction 2,temperature
+robust\termux\12gb\output.csv,feature extraction 2,energy
+robust\termux\4gb\output.csv,feature extraction 2,time
+robust\termux\4gb\output.csv,feature extraction 2,cpu
+robust\termux\4gb\output.csv,feature extraction 2,memory
+robust\termux\4gb\output.csv,feature extraction 2,disk
+robust\termux\4gb\output.csv,feature extraction 2,battery
+robust\termux\4gb\output.csv,feature extraction 2,temperature
+robust\termux\4gb\output.csv,feature extraction 2,energy
+robust\termux\6gb\output.csv,feature extraction 2,time
+robust\termux\6gb\output.csv,feature extraction 2,cpu
+robust\termux\6gb\output.csv,feature extraction 2,memory
+robust\termux\6gb\output.csv,feature extraction 2,disk
+robust\termux\6gb\output.csv,feature extraction 2,battery
+robust\termux\6gb\output.csv,feature extraction 2,temperature
+robust\termux\6gb\output.csv,feature extraction 2,energy
+robust\termux\8gb\output.csv,feature extraction 2,time
+robust\termux\8gb\output.csv,feature extraction 2,cpu
+robust\termux\8gb\output.csv,feature extraction 2,memory
+robust\termux\8gb\output.csv,feature extraction 2,disk
+robust\termux\8gb\output.csv,feature extraction 2,battery
+robust\termux\8gb\output.csv,feature extraction 2,temperature
+robust\termux\8gb\output.csv,feature extraction 2,energy

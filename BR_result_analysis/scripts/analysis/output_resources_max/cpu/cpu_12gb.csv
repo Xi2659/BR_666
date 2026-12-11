@@ -1,0 +1,10 @@
+paper name,decompilation_apk_12gb_max,decompilation_server_max,decompilation_termux_12gb_max,feature extraction 1_apk_12gb_max,feature extraction 1_server_max,feature extraction 1_termux_12gb_max,feature extraction 2_apk_12gb_max,feature extraction 2_server_max,feature extraction 2_termux_12gb_max,feature saving_apk_12gb_max,feature saving_server_max,feature saving_termux_12gb_max,testing_apk_12gb_max,testing_server_max,testing_termux_12gb_max
+andmaldetect,111.0,1713.9,105.56,107.0,1437.58,101.66,519.72,3605.74,104.66,108.96,nan,135.84,0.0,1649.7,620.74
+dexray,101.42,107.859999999999,68.96,108.82,102.26,38.26,nan,nan,nan,130.50000000000003,102.66,103.34,109.78,228.48,156.38
+drebin,111.0,nan,111.1,107.84,nan,101.6,nan,nan,nan,nan,nan,17.9,106.22,nan,0.0
+droidevolver,484.2,11.9599999999999,1.98,106.62,109.7,103.16,116.54,109.7,118.6,60.24,0.0,0.0,114.16,5584.78,329.3
+malscan,109.46,nan,105.3,105.86,1018.29999999999,102.14,110.18,1002.18,174.58,106.58,nan,100.6,111.76,3312.16,161.02
+mamadroid,222.3,109.0,102.02,108.98,86.3333333333333,98.72,nan,0.0,93.8,nan,nan,nan,105.0,0.0,175.8
+mapas,395.575,104.0,85.9,6.0,40.0,0.0,nan,nan,nan,nan,nan,nan,20.0,0.0,0.0
+revealdroid,208.9,121.9,91.9,nan,nan,nan,nan,nan,nan,60.6,129.9,109.5,103.16666666666669,104.74,165.8
+robust,,229.8,113.34,,1038.8249999999998,429.36,,nan,nan,,99.9,97.625,,86.7,84.82000000000001
